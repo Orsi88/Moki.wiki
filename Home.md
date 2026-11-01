@@ -10,6 +10,7 @@ Moki is a local app for the AI tool you already use: it keeps a project on your 
 ### QA work
 
 - [QA skills and agents](QA-skills-and-agents) · [Skills de QA e agentes](Skills-de-QA-e-agentes) (pt-BR)
+- [Activities](Activities) · [Atividades](Atividades) (pt-BR)
 - [Agents and operations](Agents-and-operations)
 
 ### Tools
@@ -42,6 +43,7 @@ O Moki é um app local para a ferramenta de IA que você já usa: guarda um proj
 - [Primeiros passos](Primeiros-passos)
 - [Usando o Moki](Usando-o-Moki)
 - [Skills de QA e agentes](Skills-de-QA-e-agentes)
+- [Atividades](Atividades)
 - [Moki na IDE](Moki-na-IDE)
 - [Problemas comuns](Problemas-comuns)
 - [Testes automatizados](Testes-automatizados)

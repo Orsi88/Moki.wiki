@@ -8,6 +8,7 @@
 **QA work**
 
 - [QA skills and agents](QA-skills-and-agents)
+- [Activities](Activities)
 - [Agents and operations](Agents-and-operations)
 
 **Tools**
@@ -38,6 +39,7 @@
 - [Primeiros passos](Primeiros-passos)
 - [Usando o Moki](Usando-o-Moki)
 - [Skills de QA e agentes](Skills-de-QA-e-agentes)
+- [Atividades](Atividades)
 - [Moki na IDE](Moki-na-IDE)
 - [Problemas comuns](Problemas-comuns)
 - [Testes automatizados](Testes-automatizados)
