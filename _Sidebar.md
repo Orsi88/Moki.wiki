@@ -1,0 +1,44 @@
+**[Home](Home)**
+
+**Start here**
+
+- [Getting started](Getting-started)
+- [Using Moki](Using-Moki)
+
+**QA work**
+
+- [QA skills and agents](QA-skills-and-agents)
+- [Agents and operations](Agents-and-operations)
+
+**Tools**
+
+- [MCP servers](MCP-servers)
+- [Moki in the IDE](Moki-in-the-IDE)
+
+**Help**
+
+- [Troubleshooting](Troubleshooting)
+- [Privacy and isolation](Privacy-and-isolation)
+
+**Reference**
+
+- [Desktop app](Desktop-app)
+- [Compatibility](Compatibility)
+- [Compatibility tests](Compatibility-tests)
+
+**Contributing**
+
+- [Contributing](Contributing)
+- [Automated tests](Automated-tests)
+- [Test catalog](Test-catalog)
+- [Skill standard](Skill-standard)
+
+**Português**
+
+- [Primeiros passos](Primeiros-passos)
+- [Usando o Moki](Usando-o-Moki)
+- [Skills de QA e agentes](Skills-de-QA-e-agentes)
+- [Moki na IDE](Moki-na-IDE)
+- [Problemas comuns](Problemas-comuns)
+- [Testes automatizados](Testes-automatizados)
+- [Catálogo de testes](Catálogo-de-testes)
