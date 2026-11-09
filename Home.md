@@ -12,12 +12,14 @@ Moki is a local app for the AI tool you already use: it keeps a project on your 
 - [QA skills and agents](QA-skills-and-agents) · [Skills de QA e agentes](Skills-de-QA-e-agentes) (pt-BR)
 - [Activities](Activities) · [Atividades](Atividades) (pt-BR)
 - [Agents and operations](Agents-and-operations)
+- [Operation recipes](Operation-recipes) · [Receitas de operação](Receitas-de-operação) (pt-BR)
 
 ### Tools
 
 - [Project links](Project-links) · [Links do projeto](Links-do-projeto) (pt-BR)
 - [Engineering specialists](Engineering-specialists) · [Especialistas de engenharia](Especialistas-de-engenharia) (pt-BR)
 - [MCP servers](MCP-servers)
+- [Azure DevOps and Jira](Azure-DevOps-and-Jira) · [Azure DevOps e Jira](Azure-DevOps-e-Jira) (pt-BR)
 - [Moki in the IDE](Moki-in-the-IDE) · [Moki na IDE](Moki-na-IDE) (pt-BR)
 
 ### Help
@@ -46,8 +48,10 @@ O Moki é um app local para a ferramenta de IA que você já usa: guarda um proj
 - [Usando o Moki](Usando-o-Moki)
 - [Skills de QA e agentes](Skills-de-QA-e-agentes)
 - [Atividades](Atividades)
+- [Receitas de operação](Receitas-de-operação)
 - [Links do projeto](Links-do-projeto)
 - [Especialistas de engenharia](Especialistas-de-engenharia)
+- [Azure DevOps e Jira](Azure-DevOps-e-Jira)
 - [Moki na IDE](Moki-na-IDE)
 - [Problemas comuns](Problemas-comuns)
 - [Testes automatizados](Testes-automatizados)
