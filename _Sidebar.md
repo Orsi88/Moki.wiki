@@ -13,6 +13,8 @@
 
 **Tools**
 
+- [Project links](Project-links)
+- [Engineering specialists](Engineering-specialists)
 - [MCP servers](MCP-servers)
 - [Moki in the IDE](Moki-in-the-IDE)
 
@@ -40,6 +42,8 @@
 - [Usando o Moki](Usando-o-Moki)
 - [Skills de QA e agentes](Skills-de-QA-e-agentes)
 - [Atividades](Atividades)
+- [Links do projeto](Links-do-projeto)
+- [Especialistas de engenharia](Especialistas-de-engenharia)
 - [Moki na IDE](Moki-na-IDE)
 - [Problemas comuns](Problemas-comuns)
 - [Testes automatizados](Testes-automatizados)
