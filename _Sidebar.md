@@ -32,6 +32,7 @@
 - [Azure DevOps and Jira](Azure-DevOps-and-Jira)
 - [MCP servers](MCP-servers)
 - [Moki in the IDE](Moki-in-the-IDE)
+- [ArtCraft apps](ArtCraft-apps)
 
 **Help**
 
@@ -86,6 +87,7 @@
 - [Azure DevOps e Jira](Azure-DevOps-e-Jira)
 - [MCP servers](MCP-servers)
 - [Moki na IDE](Moki-na-IDE)
+- [Apps ArtCraft](Apps-ArtCraft)
 
 **Ajuda**
 
