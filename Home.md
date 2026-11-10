@@ -1,58 +1,89 @@
-# Moki
+> 🇧🇷 [Leia em português](Início)
 
-Moki is a local app for the AI tool you already use: it keeps a project on your computer and opens Claude Code, Cursor, Codex, Gemini or a chat with the request ready. These pages are the full documentation; the [README](https://github.com/Orsi88/moki#readme) is the short introduction.
+# 🐾 Moki
 
-### Start here
+**Your QA desk, on your computer, for the AI you already use.**
 
-- [Getting started](Getting-started) · [Primeiros passos](Primeiros-passos) (pt-BR)
-- [Using Moki](Using-Moki) · [Usando o Moki](Usando-o-Moki) (pt-BR)
+Moki keeps each project — its context, files, notes and deliverables — in a folder on your machine, and opens Claude Code, Codex, Gemini, Cursor or a web chat with the request already written. The AI does the work following Moki's skills; you approve each important step; the files are the memory, so you can stop today and continue tomorrow in any tool.
 
-### QA work
+[![Latest release](https://img.shields.io/github/v/release/Orsi88/moki?label=download&color=c99a22)](https://github.com/Orsi88/moki/releases/latest) [![License](https://img.shields.io/github/license/Orsi88/moki?color=4b8c58)](https://github.com/Orsi88/moki/blob/main/LICENSE)
 
-- [QA skills and agents](QA-skills-and-agents) · [Skills de QA e agentes](Skills-de-QA-e-agentes) (pt-BR)
-- [Activities](Activities) · [Atividades](Atividades) (pt-BR)
-- [Agents and operations](Agents-and-operations)
-- [Operation recipes](Operation-recipes) · [Receitas de operação](Receitas-de-operação) (pt-BR)
+```mermaid
+flowchart LR
+  you([You]) -->|pick what to do| moki[Moki]
+  moki -->|request with project and files| ai[Your AI tool]
+  ai -->|reads skills and context| files[(Project folder)]
+  ai -->|delivers what you asked| files
+  files -->|opens, edits, comments| moki
+```
 
-### Tools
+*Moki prepares the request; your AI does the work in the project folder; Moki shows and edits what it delivered.*
 
-- [Project links](Project-links) · [Links do projeto](Links-do-projeto) (pt-BR)
-- [Engineering specialists](Engineering-specialists) · [Especialistas de engenharia](Especialistas-de-engenharia) (pt-BR)
-- [MCP servers](MCP-servers)
-- [Azure DevOps and Jira](Azure-DevOps-and-Jira) · [Azure DevOps e Jira](Azure-DevOps-e-Jira) (pt-BR)
-- [Moki in the IDE](Moki-in-the-IDE) · [Moki na IDE](Moki-na-IDE) (pt-BR)
+---
 
-### Help
+## 🚀 Start in 5 minutes
 
-- [Troubleshooting](Troubleshooting) · [Problemas comuns](Problemas-comuns) (pt-BR)
-- [Privacy and isolation](Privacy-and-isolation)
+1. **[Install Moki](Getting-started)** — one installer on Windows; macOS and Linux from the source.
+2. **Create a project** — give it a name and drop the story, log or document you are working on.
+3. **Press Call…**, choose what you want (review a story, design tests, analyse an error…) and the AI opens with everything ready.
 
-### Reference
+New here? Read **[What is Moki](What-is-Moki)** and take the **[tour of the screen](A-tour-of-the-screen)**.
 
-- [Desktop app](Desktop-app)
-- [Compatibility](Compatibility)
-- [Compatibility tests](Compatibility-tests)
+---
 
-### Contributing
+## 🧭 What do you want to do?
 
-- [Contributing](Contributing)
-- [Automated tests](Automated-tests) · [Testes automatizados](Testes-automatizados) (pt-BR)
-- [Test catalog](Test-catalog) · [Catálogo de testes](Catálogo-de-testes) (pt-BR)
-- [Skill standard](Skill-standard)
+| | I want to… | Go to |
+|---|---|---|
+| 📝 | Review a user story before development | [QA skills and agents](QA-skills-and-agents) |
+| 🧪 | Map scenarios and write test cases | [QA skills and agents](QA-skills-and-agents) |
+| 🐞 | Pre-analyse an error from a log | [QA skills and agents](QA-skills-and-agents) |
+| 📸 | Build test evidence (spreadsheet and Word) | [QA skills and agents](QA-skills-and-agents) |
+| 🎫 | Open bugs and tasks in Azure DevOps or Jira | [Azure DevOps and Jira](Azure-DevOps-and-Jira) |
+| 🔎 | Research a subject in depth, with sources | [QA skills and agents](QA-skills-and-agents) |
+| ✍️ | Improve a note's writing with one click | [Notes and quick assistants](Notes-and-quick-assistants) |
+| 🧹 | Clean up the files the AI left behind | [Runs and deliverables](Runs-and-deliverables) |
+| 🖥️ | Use Moki inside VS Code or Cursor | [Moki in the IDE](Moki-in-the-IDE) |
+| 🔌 | Give the AI tools such as a browser or a database | [MCP servers](MCP-servers) |
 
-## Em português
+---
 
-O Moki é um app local para a ferramenta de IA que você já usa: guarda um projeto no seu computador e abre o Claude Code, o Cursor, o Codex, o Gemini ou um chat com o pedido pronto. Os guias de uso também estão em português.
+## 👀 A look inside
 
-- [Primeiros passos](Primeiros-passos)
-- [Usando o Moki](Usando-o-Moki)
-- [Skills de QA e agentes](Skills-de-QA-e-agentes)
-- [Atividades](Atividades)
-- [Receitas de operação](Receitas-de-operação)
-- [Links do projeto](Links-do-projeto)
-- [Especialistas de engenharia](Especialistas-de-engenharia)
-- [Azure DevOps e Jira](Azure-DevOps-e-Jira)
-- [Moki na IDE](Moki-na-IDE)
-- [Problemas comuns](Problemas-comuns)
-- [Testes automatizados](Testes-automatizados)
-- [Catálogo de testes](Catálogo-de-testes)
+![The project screen: the project's folders on the left, a user story open in the editor, the project panel with Call… on the right](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/project.png)
+
+*A project: its folders on the left, a story open in the editor (what the editor cannot draw, such as HTML or footnotes, stays exactly as written), and the project panel with **Call…** on the right.*
+
+---
+
+## ❤️ Built with open source
+
+Moki stands on the shoulders of free and open-source projects. **Thank you** to every person who builds and maintains them.
+
+| Project | What it does in Moki | License |
+|---|---|---|
+| [Electron](https://www.electronjs.org) | The desktop app itself, on Windows, macOS and Linux | MIT |
+| [React](https://react.dev) | Every screen of the app | MIT |
+| [TipTap](https://tiptap.dev) and [ProseMirror](https://prosemirror.net) | The Markdown editor of documents and notes | MIT |
+| [marked](https://marked.js.org) | Reading Markdown for the editor | MIT |
+| [xterm.js](https://xtermjs.org) and [node-pty](https://github.com/microsoft/node-pty) | The terminals where the AI tools run | MIT |
+| [PDF.js](https://mozilla.github.io/pdf.js/) and [pdf-lib](https://pdf-lib.js.org) | Reading, highlighting and commenting PDFs | Apache-2.0 · MIT |
+| [Mermaid](https://mermaid.js.org) | Diagrams drawn inside documents | MIT |
+| [Excalidraw](https://excalidraw.com) | Hand-drawn style drawings you can edit | MIT |
+| [Vite](https://vite.dev), [esbuild](https://esbuild.github.io) and [TypeScript](https://www.typescriptlang.org) | Building the app | MIT · MIT · Apache-2.0 |
+| [Playwright](https://playwright.dev) | The automated tests that click through the app | Apache-2.0 |
+| [electron-builder](https://www.electron.build) and [vsce](https://github.com/microsoft/vscode-vsce) | The installers and the VS Code extension | MIT |
+| [Node.js](https://nodejs.org) | Moki's scripts and the app's engine | MIT |
+
+The full list, with what each one does and where its license is: **[Credits and licenses](Credits-and-licenses)**.
+
+---
+
+## 🗺️ Find your way
+
+- **Start here** — [What is Moki](What-is-Moki) · [Getting started](Getting-started) · [A tour of the screen](A-tour-of-the-screen)
+- **Everyday use** — [Projects and workspaces](Projects-and-workspaces) · [Files and the editor](Files-and-the-editor) · [Notes and quick assistants](Notes-and-quick-assistants) · [AI terminals](AI-terminals) · [Calling activities, agents and skills](Calling-activities,-agents-and-skills) · [Runs and deliverables](Runs-and-deliverables) · [Settings](Settings)
+- **QA work** — [QA skills and agents](QA-skills-and-agents) · [Activities](Activities) · [Agents and operations](Agents-and-operations)
+- **Help** — [Troubleshooting](Troubleshooting) · [Privacy and isolation](Privacy-and-isolation)
+
+Something unclear or missing? [Open an issue](https://github.com/Orsi88/moki/issues) — the documentation is part of the product.

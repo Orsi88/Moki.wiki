@@ -1,9 +1,23 @@
-**[Home](Home)**
+**[🏠 Home](Home)** · **[Início](Início)**
+
+**🇺🇸 English**
 
 **Start here**
 
+- [What is Moki](What-is-Moki)
 - [Getting started](Getting-started)
-- [Using Moki](Using-Moki)
+- [A tour of the screen](A-tour-of-the-screen)
+
+**Everyday use**
+
+- [Projects and workspaces](Projects-and-workspaces)
+- [Files and the editor](Files-and-the-editor)
+- [Notes and quick assistants](Notes-and-quick-assistants)
+- [AI terminals](AI-terminals)
+- [Calling activities, agents and skills](Calling-activities,-agents-and-skills)
+- [Runs and deliverables](Runs-and-deliverables)
+- [Settings](Settings)
+- [Project links](Project-links)
 
 **QA work**
 
@@ -11,13 +25,12 @@
 - [Activities](Activities)
 - [Agents and operations](Agents-and-operations)
 - [Operation recipes](Operation-recipes)
-
-**Tools**
-
-- [Project links](Project-links)
 - [Engineering specialists](Engineering-specialists)
-- [MCP servers](MCP-servers)
+
+**Integrations**
+
 - [Azure DevOps and Jira](Azure-DevOps-and-Jira)
+- [MCP servers](MCP-servers)
 - [Moki in the IDE](Moki-in-the-IDE)
 
 **Help**
@@ -25,8 +38,9 @@
 - [Troubleshooting](Troubleshooting)
 - [Privacy and isolation](Privacy-and-isolation)
 
-**Reference**
+**About**
 
+- [Credits and licenses](Credits-and-licenses)
 - [Desktop app](Desktop-app)
 - [Compatibility](Compatibility)
 - [Compatibility tests](Compatibility-tests)
@@ -38,17 +52,56 @@
 - [Test catalog](Test-catalog)
 - [Skill standard](Skill-standard)
 
-**Português**
+---
 
+**🇧🇷 Português**
+
+**Comece por aqui**
+
+- [O que é o Moki](O-que-é-o-Moki)
 - [Primeiros passos](Primeiros-passos)
-- [Usando o Moki](Usando-o-Moki)
+- [Tour pela tela](Tour-pela-tela)
+
+**Dia a dia**
+
+- [Projetos e workspaces](Projetos-e-workspaces)
+- [Arquivos e editor](Arquivos-e-editor)
+- [Notas e assistentes rápidos](Notas-e-assistentes-rápidos)
+- [Terminais de IA](Terminais-de-IA)
+- [Chamar atividades, agentes e skills](Chamar-atividades,-agentes-e-skills)
+- [Execuções e entregas](Execuções-e-entregas)
+- [Configurações](Configurações)
+- [Links do projeto](Links-do-projeto)
+
+**Trabalho de QA**
+
 - [Skills de QA e agentes](Skills-de-QA-e-agentes)
 - [Atividades](Atividades)
+- [Agents and operations](Agents-and-operations)
 - [Receitas de operação](Receitas-de-operação)
-- [Links do projeto](Links-do-projeto)
 - [Especialistas de engenharia](Especialistas-de-engenharia)
+
+**Integrações**
+
 - [Azure DevOps e Jira](Azure-DevOps-e-Jira)
+- [MCP servers](MCP-servers)
 - [Moki na IDE](Moki-na-IDE)
+
+**Ajuda**
+
 - [Problemas comuns](Problemas-comuns)
+- [Privacy and isolation](Privacy-and-isolation)
+
+**Sobre**
+
+- [Créditos e licenças](Créditos-e-licenças)
+- [Desktop app](Desktop-app)
+- [Compatibility](Compatibility)
+- [Compatibility tests](Compatibility-tests)
+
+**Para quem contribui**
+
+- [Contributing](Contributing)
 - [Testes automatizados](Testes-automatizados)
 - [Catálogo de testes](Catálogo-de-testes)
+- [Skill standard](Skill-standard)
