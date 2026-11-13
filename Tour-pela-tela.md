@@ -1,10 +1,12 @@
-> Página gerada a partir de [docs/pt-BR/tour.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/tour.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [A tour of the screen](A-tour-of-the-screen).
+> Página gerada a partir de [docs/pt-BR/tour.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/tour.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [A tour of the screen](A-tour-of-the-screen).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Tour pela tela
 
 É isto que você vê com um projeto aberto, da esquerda para a direita.
 
-![A tela do projeto: a barra de ícones, as pastas do projeto, uma história de usuário aberta no editor e o painel do projeto](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/pt-BR/project.png)
+![A tela do projeto: a barra de ícones, as pastas do projeto, uma história de usuário aberta no editor e o painel do projeto](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/pt-BR/project.png)
 
 ## 1. A barra de ícones (canto esquerdo)
 

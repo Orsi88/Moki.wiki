@@ -1,8 +1,10 @@
-> Generated from [docs/privacy-and-isolation.md](https://github.com/Orsi88/moki/blob/main/docs/privacy-and-isolation.md): edit it there, changes made in the wiki are replaced.
+> Generated from [docs/privacy-and-isolation.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/privacy-and-isolation.md): edit it there, changes made in the wiki are replaced.
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Privacy and isolation
 
-The binding rules are in [core/isolation-policy.md](https://github.com/Orsi88/moki/blob/main/core/isolation-policy.md) (loaded by every skill). This page explains how they are enforced.
+The binding rules are in [core/isolation-policy.md](https://github.com/Orsi88/moki/blob/release/0.5.7/core/isolation-policy.md) (loaded by every skill). This page explains how they are enforced.
 
 ## What this repository versions
 
@@ -25,7 +27,7 @@ Everything under `workspace/` and `workspaces/` (other workspaces created by the
 
 ## Project isolation
 
-- One folder per system: `workspace/projects/<project-id>/` (or `<workspace>/projects/<project-id>/` in another workspace). Workspaces never share anything; inside one, project tags share only the files the activity request lists (see [core/isolation-policy.md](https://github.com/Orsi88/moki/blob/main/core/isolation-policy.md#shared-context-through-tags)).
+- One folder per system: `workspace/projects/<project-id>/` (or `<workspace>/projects/<project-id>/` in another workspace). Workspaces never share anything; inside one, project tags share only the files the activity request lists (see [core/isolation-policy.md](https://github.com/Orsi88/moki/blob/release/0.5.7/core/isolation-policy.md#shared-context-through-tags)).
 - An activity reads only its project's folder; cross-project comparison only when the user explicitly asks and names both projects.
 - No per-project branches in this repository.
 

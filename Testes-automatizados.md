@@ -1,4 +1,6 @@
-> Página gerada a partir de [docs/pt-BR/testing.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/testing.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Automated tests](Automated-tests).
+> Página gerada a partir de [docs/pt-BR/testing.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/testing.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Automated tests](Automated-tests).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Testes automatizados
 

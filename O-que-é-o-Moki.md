@@ -1,4 +1,6 @@
-> Página gerada a partir de [docs/pt-BR/what-is-moki.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/what-is-moki.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [What is Moki](What-is-Moki).
+> Página gerada a partir de [docs/pt-BR/what-is-moki.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/what-is-moki.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [What is Moki](What-is-Moki).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # O que é o Moki
 

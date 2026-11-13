@@ -1,4 +1,6 @@
-> Generated from [docs/testing.md](https://github.com/Orsi88/moki/blob/main/docs/testing.md): edit it there, changes made in the wiki are replaced. Em português: [Testes automatizados](Testes-automatizados).
+> Generated from [docs/testing.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/testing.md): edit it there, changes made in the wiki are replaced. Em português: [Testes automatizados](Testes-automatizados).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Automated tests
 

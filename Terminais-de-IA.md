@@ -1,4 +1,6 @@
-> Página gerada a partir de [docs/pt-BR/ai-terminals.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/ai-terminals.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [AI terminals](AI-terminals).
+> Página gerada a partir de [docs/pt-BR/ai-terminals.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/ai-terminals.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [AI terminals](AI-terminals).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Terminais de IA
 

@@ -1,4 +1,6 @@
-> Generated from [docs/agents.md](https://github.com/Orsi88/moki/blob/main/docs/agents.md): edit it there, changes made in the wiki are replaced.
+> Generated from [docs/agents.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/agents.md): edit it there, changes made in the wiki are replaced.
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Agents
 

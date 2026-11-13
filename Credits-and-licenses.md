@@ -1,11 +1,13 @@
-> Generated from [docs/credits.md](https://github.com/Orsi88/moki/blob/main/docs/credits.md): edit it there, changes made in the wiki are replaced. Em português: [Créditos e licenças](Créditos-e-licenças).
+> Generated from [docs/credits.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/credits.md): edit it there, changes made in the wiki are replaced. Em português: [Créditos e licenças](Créditos-e-licenças).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Credits and licenses
 
-Moki is free software ([MIT](https://github.com/Orsi88/moki/blob/main/LICENSE)) built on top of other free and open-source projects. This page thanks them by name, says what each one does in Moki, and points to its license. If you maintain one of them: thank you. ❤️
+Moki is free software ([MIT](https://github.com/Orsi88/moki/blob/release/0.5.7/LICENSE)) built on top of other free and open-source projects. This page thanks them by name, says what each one does in Moki, and points to its license. If you maintain one of them: thank you. ❤️
 
 > [!TIP]
-> Every package below is a direct dependency in [`package.json`](https://github.com/Orsi88/moki/blob/main/package.json) or comes inside one (marked *through …*). Their full license texts can be read in each package's folder under `node_modules/` after `npm install`.
+> Every package below is a direct dependency in [`package.json`](https://github.com/Orsi88/moki/blob/release/0.5.7/package.json) or comes inside one (marked *through …*). Their full license texts can be read in each package's folder under `node_modules/` after `npm install`.
 
 ## 🏗️ Frameworks
 
@@ -75,7 +77,7 @@ These are not inside Moki, but Moki is designed around them.
 
 ## The images of this wiki
 
-The screenshots are taken from the real app by a Playwright test ([`tests/ui/wiki-shots.spec.ts`](https://github.com/Orsi88/moki/blob/main/tests/ui/wiki-shots.spec.ts)), on a sample project made up for it. The diagrams are Mermaid blocks drawn by GitHub.
+The screenshots are taken from the real app by a Playwright test ([`tests/ui/wiki-shots.spec.ts`](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/wiki-shots.spec.ts)), on a sample project made up for it. The diagrams are Mermaid blocks drawn by GitHub.
 
 ---
 

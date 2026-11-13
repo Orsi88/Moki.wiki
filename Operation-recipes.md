@@ -1,10 +1,12 @@
-> Generated from [docs/operation-recipes.md](https://github.com/Orsi88/moki/blob/main/docs/operation-recipes.md): edit it there, changes made in the wiki are replaced. Em português: [Receitas de operação](Receitas-de-operação).
+> Generated from [docs/operation-recipes.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/operation-recipes.md): edit it there, changes made in the wiki are replaced. Em português: [Receitas de operação](Receitas-de-operação).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Operation recipes
 
 Ready-made designs for **Settings › Operations**. Build one by following its tables: add the steps, draw the arrows with the gate, the map and the result shown, then link the operation to a project. How operations work: [agents.md › Multi-agent operations](Agents-and-operations#multi-agent-operations).
 
-The agents below already declare what they need (inputs), what they deliver (outputs) and the results they end with (outcomes), so the arrows can branch on them. Inside an operation they use the operation's run folder and keep their own approval points ([persistence protocol](https://github.com/Orsi88/moki/blob/main/core/persistence-protocol.md#inside-a-multi-agent-operation)).
+The agents below already declare what they need (inputs), what they deliver (outputs) and the results they end with (outcomes), so the arrows can branch on them. Inside an operation they use the operation's run folder and keep their own approval points ([persistence protocol](https://github.com/Orsi88/moki/blob/release/0.5.7/core/persistence-protocol.md#inside-a-multi-agent-operation)).
 
 ## Pente-fino — MF review with the team
 

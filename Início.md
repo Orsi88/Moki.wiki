@@ -47,13 +47,14 @@ Primeira vez? Leia **[O que é o Moki](O-que-é-o-Moki)** e faça o **[tour pela
 | 🧹 | Limpar os arquivos que a IA deixou para trás | [Execuções e entregas](Execuções-e-entregas) |
 | 🖥️ | Usar o Moki dentro do VS Code ou do Cursor | [Moki na IDE](Moki-na-IDE) |
 | 🎨 | Baixar os apps ArtCraft, ou perguntar sobre um deles | [Apps ArtCraft](Apps-ArtCraft) |
-| 🔌 | Dar ferramentas à IA, como um navegador ou um banco de dados | [Servidores MCP](MCP-servers) |
+| 🔌 | Dar ferramentas à IA, como um navegador ou um banco de dados | [Servidores MCP](Servidores-MCP) |
+| 🔄 | Agendar verificações do projeto e revisar mudanças | [Rotinas e notificações](Rotinas-e-notificações) |
 
 ---
 
 ## 👀 Por dentro
 
-![A tela do projeto: as pastas do projeto à esquerda, uma história de usuário aberta no editor e o painel do projeto com o Chamar… à direita](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/pt-BR/project.png)
+![A tela do projeto: as pastas do projeto à esquerda, uma história de usuário aberta no editor e o painel do projeto com o Chamar… à direita](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/pt-BR/project.png)
 
 *Um projeto: as pastas à esquerda, uma história aberta no editor (o que o editor não desenha, como HTML ou notas de rodapé, fica exatamente como foi escrito) e o painel do projeto com o **Chamar…** à direita.*
 

@@ -1,4 +1,6 @@
-> Página gerada a partir de [docs/pt-BR/getting-started.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/getting-started.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Getting started](Getting-started).
+> Página gerada a partir de [docs/pt-BR/getting-started.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/getting-started.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Getting started](Getting-started).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Primeiros passos
 
@@ -8,7 +10,7 @@ Do zero ao seu primeiro pedido para a IA, em uns cinco minutos.
 
 ### Windows
 
-1. Baixe o [Moki.Setup.0.5.6.exe](https://github.com/Orsi88/moki/releases/download/v0.5.6/Moki.Setup.0.5.6.exe) (ou o arquivo mais recente em [Releases](https://github.com/Orsi88/moki/releases)).
+1. Baixe o [Moki.Setup.0.5.7.exe](https://github.com/Orsi88/moki/releases/download/v0.5.7/Moki.Setup.0.5.7.exe) (ou o arquivo mais recente em [Releases](https://github.com/Orsi88/moki/releases)).
 2. Se o Windows disser que protegeu o computador, escolha **Mais informações → Executar assim mesmo**. O instalador ainda não tem assinatura digital.
 3. Conclua. Um atalho **Moki** aparece na área de trabalho e no menu Iniciar.
 
@@ -72,7 +74,7 @@ Clique em **Chamar…** no painel do projeto, à direita (ou **Ctrl+Shift+K**).
 
 A IA abre numa aba de terminal dentro do Moki com o pedido pronto, segue o procedimento da skill e para sempre que precisa de uma decisão sua. O que ela entrega aparece em **Arquivos de execuções** e abre ao lado do terminal dela.
 
-![A lista do Chamar…: atividades, agentes, skills e operações numa só busca](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/pt-BR/call.png)
+![A lista do Chamar…: atividades, agentes, skills e operações numa só busca](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/pt-BR/call.png)
 
 ## E agora?
 

@@ -1,10 +1,12 @@
-> Página gerada a partir de [docs/pt-BR/operation-recipes.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/operation-recipes.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Operation recipes](Operation-recipes).
+> Página gerada a partir de [docs/pt-BR/operation-recipes.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/operation-recipes.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Operation recipes](Operation-recipes).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Receitas de operação
 
 Desenhos prontos para **Configurações › Operações**. Para montar uma, siga as tabelas dela: adicione os passos, desenhe as setas com o tipo (Direta ou Aprovação), o mapeamento e o resultado indicados e depois vincule a operação a um projeto. Como as operações funcionam: [agents.md › Multi-agent operations](Agents-and-operations#multi-agent-operations).
 
-Os agentes abaixo já declaram o que precisam (entradas), o que entregam (saídas) e os resultados com que terminam, para as setas poderem seguir caminhos diferentes. Dentro de uma operação, eles usam a pasta do run da operação e mantêm os próprios pontos de aprovação ([protocolo de persistência](https://github.com/Orsi88/moki/blob/main/core/persistence-protocol.md#inside-a-multi-agent-operation)).
+Os agentes abaixo já declaram o que precisam (entradas), o que entregam (saídas) e os resultados com que terminam, para as setas poderem seguir caminhos diferentes. Dentro de uma operação, eles usam a pasta do run da operação e mantêm os próprios pontos de aprovação ([protocolo de persistência](https://github.com/Orsi88/moki/blob/release/0.5.7/core/persistence-protocol.md#inside-a-multi-agent-operation)).
 
 ## Pente-fino — revisão de MF com o time
 

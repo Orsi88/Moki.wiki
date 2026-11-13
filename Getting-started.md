@@ -1,4 +1,6 @@
-> Generated from [docs/getting-started.md](https://github.com/Orsi88/moki/blob/main/docs/getting-started.md): edit it there, changes made in the wiki are replaced. Em português: [Primeiros passos](Primeiros-passos).
+> Generated from [docs/getting-started.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/getting-started.md): edit it there, changes made in the wiki are replaced. Em português: [Primeiros passos](Primeiros-passos).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Getting started
 
@@ -8,7 +10,7 @@ From nothing to your first request to the AI, in about five minutes.
 
 ### Windows
 
-1. Download [Moki.Setup.0.5.6.exe](https://github.com/Orsi88/moki/releases/download/v0.5.6/Moki.Setup.0.5.6.exe) (or the latest file on [Releases](https://github.com/Orsi88/moki/releases)).
+1. Download [Moki.Setup.0.5.7.exe](https://github.com/Orsi88/moki/releases/download/v0.5.7/Moki.Setup.0.5.7.exe) (or the latest file on [Releases](https://github.com/Orsi88/moki/releases)).
 2. If Windows says it protected your PC, choose **More info → Run anyway**. The installer is not digitally signed yet.
 3. Finish. A **Moki** shortcut appears on the desktop and in the Start menu.
 
@@ -72,7 +74,7 @@ Press **Call…** in the project panel on the right (or **Ctrl+Shift+K**).
 
 The AI opens in a terminal tab inside Moki with the request ready, follows the skill's procedure and stops whenever it needs your decision. What it delivers shows up in **Execution files** and opens next to its terminal.
 
-![The Call… list: activities, agents, skills and operations in one search](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/call.png)
+![The Call… list: activities, agents, skills and operations in one search](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/en/call.png)
 
 ## What now?
 

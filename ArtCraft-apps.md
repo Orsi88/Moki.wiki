@@ -1,4 +1,6 @@
-> Generated from [docs/artcraft.md](https://github.com/Orsi88/moki/blob/main/docs/artcraft.md): edit it there, changes made in the wiki are replaced. Em português: [Apps ArtCraft](Apps-ArtCraft).
+> Generated from [docs/artcraft.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/artcraft.md): edit it there, changes made in the wiki are replaced. Em português: [Apps ArtCraft](Apps-ArtCraft).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # ArtCraft apps
 

@@ -1,4 +1,6 @@
-> Generated from [docs/engineering-specialists.md](https://github.com/Orsi88/moki/blob/main/docs/engineering-specialists.md): edit it there, changes made in the wiki are replaced. Em português: [Especialistas de engenharia](Especialistas-de-engenharia).
+> Generated from [docs/engineering-specialists.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/engineering-specialists.md): edit it there, changes made in the wiki are replaced. Em português: [Especialistas de engenharia](Especialistas-de-engenharia).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Engineering specialists
 
@@ -6,10 +8,10 @@ Four agents connect solution design, data, interfaces and API validation. They a
 
 | Agent | Activity | Procedure | Access |
 |---|---|---|---|
-| [Cartógrafo](https://github.com/Orsi88/moki/blob/main/agents/engineering/cartografo.md) (`cartografo`) | Model data with Cartógrafo | [data-modeling](https://github.com/Orsi88/moki/blob/main/skills/data-modeling/SKILL.md), [database-engineering](https://github.com/Orsi88/moki/blob/main/skills/database-engineering/SKILL.md) | Project files; approved linked-repository edits; database calls require an approved target plan |
-| [Inventor](https://github.com/Orsi88/moki/blob/main/agents/engineering/inventor.md) (`inventor`) | Design a solution with Inventor | [solution-design](https://github.com/Orsi88/moki/blob/main/skills/solution-design/SKILL.md); formal story review when requested | Project files; design approval does not authorize implementation |
-| [Artesão](https://github.com/Orsi88/moki/blob/main/agents/engineering/artesao.md) (`artesao`) | Prototype an interface with Artesão | [interface-prototyping](https://github.com/Orsi88/moki/blob/main/skills/interface-prototyping/SKILL.md) | Project files and approved linked-repository edits |
-| [Sentinela](https://github.com/Orsi88/moki/blob/main/agents/quality/sentinela.md) (`sentinela`) | Validate an API with Sentinela | [api-assessment](https://github.com/Orsi88/moki/blob/main/skills/api-assessment/SKILL.md), existing [api-testing](https://github.com/Orsi88/moki/blob/main/skills/api-testing/SKILL.md); formal case design when requested | Project files; HTTP calls keep the existing plan/verdict gates |
+| [Cartógrafo](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/engineering/cartografo.md) (`cartografo`) | Model data with Cartógrafo | [data-modeling](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/data-modeling/SKILL.md), [database-engineering](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/database-engineering/SKILL.md) | Project files; approved linked-repository edits; database calls require an approved target plan |
+| [Inventor](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/engineering/inventor.md) (`inventor`) | Design a solution with Inventor | [solution-design](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/solution-design/SKILL.md); formal story review when requested | Project files; design approval does not authorize implementation |
+| [Artesão](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/engineering/artesao.md) (`artesao`) | Prototype an interface with Artesão | [interface-prototyping](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/interface-prototyping/SKILL.md) | Project files and approved linked-repository edits |
+| [Sentinela](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/quality/sentinela.md) (`sentinela`) | Validate an API with Sentinela | [api-assessment](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/api-assessment/SKILL.md), existing [api-testing](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/api-testing/SKILL.md); formal case design when requested | Project files; HTTP calls keep the existing plan/verdict gates |
 
 Pick the activity in **Call…**, or ask the AI to read the agent's file. Input files are optional: a description can start discovery. Missing information becomes a focused question or pending item. The agent agrees on the requested output format instead of producing every possible document. Accents appear in activity labels; machine identifiers have no accents.
 
@@ -41,7 +43,7 @@ Example: "Build one local HTML prototype with filtering, a details modal and a v
 
 Review the actual contract/dialect, business expectations, identity/permissions and relevant workflow risks before execution. Distinguish specification gaps, demonstrated mismatches, execution problems and risks awaiting verification.
 
-Sentinela reuses the existing executor; [api-tester](https://github.com/Orsi88/moki/blob/main/agents/quality/api-tester.md) remains available for focused execution. Documented negative 401/403 cases are evaluated against their expectations. A JSON parser alone does not validate a schema; required incomplete checks prevent a Passed verdict. Mock success is not verification of the real provider.
+Sentinela reuses the existing executor; [api-tester](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/quality/api-tester.md) remains available for focused execution. Documented negative 401/403 cases are evaluated against their expectations. A JSON parser alone does not validate a schema; required incomplete checks prevent a Passed verdict. Mock success is not verification of the real provider.
 
 Example: "Assess this OpenAPI contract and supplied masked responses. Deliver only findings and coverage; do not call the API."
 
@@ -57,4 +59,4 @@ No MCP ids are hard-coded. To use a project connector inside an operation, dupli
 
 Each skill has a focused reference with applicable maintainer documentation and external candidate skills. They are research inputs, not downloaded dependencies or copied instruction bundles. Preserve licensing, project isolation, chosen stack, approval gates and sharing configuration before any future incorporation.
 
-Synthetic acceptance scenarios: [modeling](https://github.com/Orsi88/moki/blob/main/examples/data-modeling/README.md), [database engineering](https://github.com/Orsi88/moki/blob/main/examples/database-engineering/README.md), [solution design](https://github.com/Orsi88/moki/blob/main/examples/solution-design/README.md), [interfaces](https://github.com/Orsi88/moki/blob/main/examples/interface-prototyping/README.md), [API assessment](https://github.com/Orsi88/moki/blob/main/examples/api-assessment/README.md). They cover ambiguity, source changes, partial execution, visual/interaction limits and planted API issues. Execute them with the actual AI tools and record outcomes in [compatibility tests](Compatibility-tests); their presence alone is not a passing pilot.
+Synthetic acceptance scenarios: [modeling](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/data-modeling/README.md), [database engineering](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/database-engineering/README.md), [solution design](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/solution-design/README.md), [interfaces](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/interface-prototyping/README.md), [API assessment](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/api-assessment/README.md). They cover ambiguity, source changes, partial execution, visual/interaction limits and planted API issues. Execute them with the actual AI tools and record outcomes in [compatibility tests](Compatibility-tests); their presence alone is not a passing pilot.

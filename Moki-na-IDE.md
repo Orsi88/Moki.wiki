@@ -1,10 +1,12 @@
-> Página gerada a partir de [docs/pt-BR/ide.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/ide.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Moki in the IDE](Moki-in-the-IDE).
+> Página gerada a partir de [docs/pt-BR/ide.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/ide.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Moki in the IDE](Moki-in-the-IDE).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Moki na IDE (VS Code)
 
 A extensão do Moki para o VS Code (*Moki light*) leva o conhecimento e as ferramentas de um projeto para a IA que você já usa no editor. Ela não substitui essa IA e não precisa do app desktop aberto: entrega ao Claude Code ou ao Copilot Chat o contexto, os agentes, as skills e os servidores MCP do projeto, e permite iniciar atividades e operações multiagente por um painel lateral.
 
-Este guia cobre a instalação, a configuração, todos os caminhos de uso e o que fazer quando algo não funciona. A referência curta da extensão é o [ide/vscode/README.md](https://github.com/Orsi88/moki/blob/main/ide/vscode/README.md); os servidores MCP são gerenciados como descrito em [Servidores MCP](MCP-servers) (em inglês).
+Este guia cobre a instalação, a configuração, todos os caminhos de uso e o que fazer quando algo não funciona. A referência curta da extensão é o [ide/vscode/README.md](https://github.com/Orsi88/moki/blob/release/0.5.7/ide/vscode/README.md); os servidores MCP são gerenciados como descrito em [Servidores MCP](MCP-servers) (em inglês).
 
 Os nomes no painel seguem o idioma do VS Code. Com o VS Code em inglês, o painel mostra os nomes em inglês (por exemplo, *Connect Claude Code* em vez de *Conectar ao Claude Code*). Os comandos da paleta (**Moki: …**) estão sempre em inglês.
 
@@ -15,7 +17,7 @@ São três peças separadas. Saber qual é qual explica quase tudo o que vem dep
 | Peça | O que é | Para que serve |
 |---|---|---|
 | **O painel do Moki** | Uma barra lateral com a cara do app: Atividades, Agentes, Contexto, Execuções | Iniciar uma atividade ou operação, escolher o que a IA lê, acompanhar as execuções |
-| **O servidor MCP do Moki** | Um servidor só de leitura, preso a um projeto ([ide/mcp/server.ts](https://github.com/Orsi88/moki/blob/main/ide/mcp/server.ts)) | A IA da IDE lê o contexto confirmado, as notas, o contexto compartilhado, os agentes e as skills do projeto enquanto você trabalha |
+| **O servidor MCP do Moki** | Um servidor só de leitura, preso a um projeto ([ide/mcp/server.ts](https://github.com/Orsi88/moki/blob/release/0.5.7/ide/mcp/server.ts)) | A IA da IDE lê o contexto confirmado, as notas, o contexto compartilhado, os agentes e as skills do projeto enquanto você trabalha |
 | **Os servidores MCP do projeto** | Os servidores cadastrados no MCP Manager do app (Playwright, Azure DevOps, Jira…) que valem para o projeto e estão ligados | A IA da IDE usa as mesmas ferramentas externas do app e das operações, configuradas uma vez só |
 
 ```text
@@ -38,10 +40,10 @@ Cadastrar uma ferramenta no Moki, em vez de direto na IDE, faz com que os agente
 
 **Pelo app desktop.** O ícone de gato acima de **Nova nota**, na barra fixa, abre **Moki na sua IDE**. Escolha um editor instalado e pressione **Abrir**: o Moki instala ou atualiza a extensão quando necessário e abre a pasta ligada do projeto (ou a pasta do framework). O X fecha a janela. O mesmo instalador fica em **Configurações › Minhas IAs › Instalar a extensão do Moki e abrir**, no cartão do VS Code, instala a extensão da versão do app (baixada da release e conferida por SHA-256) e abre o VS Code na pasta ligada do projeto. O cartão do Cursor faz o mesmo, marcado como *Não verificado*.
 
-**Pela release.** Baixe o [moki-0.5.6.vsix](https://github.com/Orsi88/moki/releases/download/v0.5.6/moki-0.5.6.vsix) da [release mais recente](https://github.com/Orsi88/moki/releases/latest) e rode:
+**Pela release.** Baixe o [moki-0.5.7.vsix](https://github.com/Orsi88/moki/releases/download/v0.5.7/moki-0.5.7.vsix) da [release mais recente](https://github.com/Orsi88/moki/releases/latest) e rode:
 
 ```bash
-code --install-extension moki-0.5.6.vsix --force
+code --install-extension moki-0.5.7.vsix --force
 ```
 
 **A partir do código.** Na raiz do repositório:

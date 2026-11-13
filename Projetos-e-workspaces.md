@@ -1,4 +1,6 @@
-> Página gerada a partir de [docs/pt-BR/projects.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/projects.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Projects and workspaces](Projects-and-workspaces).
+> Página gerada a partir de [docs/pt-BR/projects.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/projects.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Projects and workspaces](Projects-and-workspaces).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Projetos e workspaces
 

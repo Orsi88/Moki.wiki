@@ -1,4 +1,6 @@
-> Generated from [docs/skill-standard.md](https://github.com/Orsi88/moki/blob/main/docs/skill-standard.md): edit it there, changes made in the wiki are replaced.
+> Generated from [docs/skill-standard.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/skill-standard.md): edit it there, changes made in the wiki are replaced.
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # Skill standard
 

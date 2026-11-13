@@ -17,6 +17,7 @@
 - [Calling activities, agents and skills](Calling-activities,-agents-and-skills)
 - [Runs and deliverables](Runs-and-deliverables)
 - [Settings](Settings)
+- [Routines and notifications](Routines-and-notifications)
 - [Project links](Project-links)
 
 **QA work**
@@ -72,6 +73,7 @@
 - [Chamar atividades, agentes e skills](Chamar-atividades,-agentes-e-skills)
 - [Execuções e entregas](Execuções-e-entregas)
 - [Configurações](Configurações)
+- [Rotinas e notificações](Rotinas-e-notificações)
 - [Links do projeto](Links-do-projeto)
 
 **Trabalho de QA**
@@ -85,7 +87,7 @@
 **Integrações**
 
 - [Azure DevOps e Jira](Azure-DevOps-e-Jira)
-- [MCP servers](MCP-servers)
+- [Servidores MCP](Servidores-MCP)
 - [Moki na IDE](Moki-na-IDE)
 - [Apps ArtCraft](Apps-ArtCraft)
 

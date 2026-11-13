@@ -1,4 +1,6 @@
-> Página gerada a partir de [docs/pt-BR/runs.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/runs.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Runs and deliverables](Runs-and-deliverables).
+> Página gerada a partir de [docs/pt-BR/runs.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/runs.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Runs and deliverables](Runs-and-deliverables).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Execuções e entregas
 
@@ -32,7 +34,7 @@ A IA entrega só os arquivos que você pediu, no formato pedido; quando o format
 
 Quando os arquivos se acumulam, use **botão direito em Arquivos de execuções › Organizar com o Hudson**.
 
-![O plano do Hudson: levar para o contexto do projeto, renomear, apagar para a lixeira, manter](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/pt-BR/hudson.png)
+![O plano do Hudson: levar para o contexto do projeto, renomear, apagar para a lixeira, manter](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/pt-BR/hudson.png)
 
 1. A sua IA (Claude Code ou Codex) olha os arquivos que as execuções deixaram — nunca o estado, as entradas ou os diários delas — e propõe, **arquivo por arquivo e com o motivo**:
    - **Levar para o contexto do projeto** — conhecimento confirmado que vale guardar;

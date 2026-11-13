@@ -1,10 +1,12 @@
-> Página gerada a partir de [docs/pt-BR/call.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/call.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Calling activities, agents and skills](Calling-activities,-agents-and-skills).
+> Página gerada a partir de [docs/pt-BR/call.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/call.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Calling activities, agents and skills](Calling-activities,-agents-and-skills).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Chamar atividades, agentes e skills
 
 O **Chamar…** é como você pede algo à IA num projeto. Ele está no painel do projeto, no ▶ da barra de ícones e no **Ctrl+Shift+K** (macOS: Cmd+Shift+K).
 
-![A lista do Chamar…, com uma aba por tipo e a busca contando o que encontra em cada uma](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/pt-BR/call.png)
+![A lista do Chamar…, com uma aba por tipo e a busca contando o que encontra em cada uma](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/pt-BR/call.png)
 
 ## O que dá para chamar
 

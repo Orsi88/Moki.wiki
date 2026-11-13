@@ -1,4 +1,6 @@
-> Generated from [docs/qa-skills.md](https://github.com/Orsi88/moki/blob/main/docs/qa-skills.md): edit it there, changes made in the wiki are replaced. Em português: [Skills de QA e agentes](Skills-de-QA-e-agentes).
+> Generated from [docs/qa-skills.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/qa-skills.md): edit it there, changes made in the wiki are replaced. Em português: [Skills de QA e agentes](Skills-de-QA-e-agentes).
+>
+> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
 
 # QA skills and agents
 
@@ -8,21 +10,21 @@ The activities that ship with Moki:
 
 | Activity | What you get | Status |
 |---|---|---|
-| [Review user stories](https://github.com/Orsi88/moki/blob/main/skills/requirements-review/SKILL.md) | Ambiguities, gaps, one question at a time, a review matrix (Excel) and a final definitions report (PDF). | ready |
-| [Design tests](https://github.com/Orsi88/moki/blob/main/skills/test-design/SKILL.md) | Scenario map, then — after your OK — manual test cases in Excel. | ready |
-| [Failure pre-analysis](https://github.com/Orsi88/moki/blob/main/skills/failure-analysis/SKILL.md) | A short note for developers, from your description and the log. | ready |
-| [Build test evidence](https://github.com/Orsi88/moki/blob/main/skills/qa-orchestrator/references/workflows/test-evidence.md) | The work item and the Jam recordings, then a spreadsheet and a Word document with the prints, in your own models when you have them. | ready |
-| [Investigate with Sherlock](https://github.com/Orsi88/moki/blob/main/agents/research/sherlock.md) | Sherlock researches any topic in depth (web, standards, papers, books, forums) and, after you approve the plan, delivers a structured dossier with references you can check. | ready |
-| [Cross-examine with Moriarty](https://github.com/Orsi88/moki/blob/main/agents/research/moriarty.md) | Moriarty attacks a finished deliverable (a dossier, a review, test cases...): checks the sources, looks for counter-evidence and logical flaws, and gives a verdict with ranked findings, without rewriting the work. | ready |
-| [Write a document with Watson](https://github.com/Orsi88/moki/blob/main/agents/documentation/watson.md) | Watson does any documentation: organizes, writes, designs and checks the deliverable in the format you ask, with the project's template and Mermaid or editable Excalidraw diagrams, faithful to the content. Sherlock calls him for every dossier. | ready |
-| [Review an MF from the tracker](https://github.com/Orsi88/moki/blob/main/skills/requirements-review/references/tracker.md) | The requirements review reads the MF by its number or URL and, with your approval, publishes each round's questions and the report on it. | ready |
-| [Register items with Lestrade](https://github.com/Orsi88/moki/blob/main/agents/quality/lestrade.md) | Lestrade registers items of any type in Azure DevOps or Jira — bugs, impediments, tasks, technical debt, improvements: asks the type, uses your template, asks only what is missing, checks duplicates and creates only after you approve the exact preview. | ready |
-| [Project context](https://github.com/Orsi88/moki/blob/main/skills/project-context/SKILL.md) | Onboarding, updates, and the plan for a blank project. | ready |
-| [Automation](https://github.com/Orsi88/moki/blob/main/skills/automation/SKILL.md) | Build, implement or evolve an automation project. | not available yet |
-| [Documentation](https://github.com/Orsi88/moki/blob/main/skills/documentation/SKILL.md), [smoke test](https://github.com/Orsi88/moki/blob/main/skills/smoke-test/SKILL.md) | Planned. The AI will say so and stop. | not available yet |
+| [Review user stories](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/requirements-review/SKILL.md) | Ambiguities, gaps, one question at a time, a review matrix (Excel) and a final definitions report (PDF). | ready |
+| [Design tests](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/test-design/SKILL.md) | Scenario map, then — after your OK — manual test cases in Excel. | ready |
+| [Failure pre-analysis](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/failure-analysis/SKILL.md) | A short note for developers, from your description and the log. | ready |
+| [Build test evidence](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/qa-orchestrator/references/workflows/test-evidence.md) | The work item and the Jam recordings, then a spreadsheet and a Word document with the prints, in your own models when you have them. | ready |
+| [Investigate with Sherlock](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/research/sherlock.md) | Sherlock researches any topic in depth (web, standards, papers, books, forums) and, after you approve the plan, delivers a structured dossier with references you can check. | ready |
+| [Cross-examine with Moriarty](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/research/moriarty.md) | Moriarty attacks a finished deliverable (a dossier, a review, test cases...): checks the sources, looks for counter-evidence and logical flaws, and gives a verdict with ranked findings, without rewriting the work. | ready |
+| [Write a document with Watson](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/documentation/watson.md) | Watson does any documentation: organizes, writes, designs and checks the deliverable in the format you ask, with the project's template and Mermaid or editable Excalidraw diagrams, faithful to the content. Sherlock calls him for every dossier. | ready |
+| [Review an MF from the tracker](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/requirements-review/references/tracker.md) | The requirements review reads the MF by its number or URL and, with your approval, publishes each round's questions and the report on it. | ready |
+| [Register items with Lestrade](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/quality/lestrade.md) | Lestrade registers items of any type in Azure DevOps or Jira — bugs, impediments, tasks, technical debt, improvements: asks the type, uses your template, asks only what is missing, checks duplicates and creates only after you approve the exact preview. | ready |
+| [Project context](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/project-context/SKILL.md) | Onboarding, updates, and the plan for a blank project. | ready |
+| [Automation](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/automation/SKILL.md) | Build, implement or evolve an automation project. | not available yet |
+| [Documentation](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/documentation/SKILL.md), [smoke test](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/smoke-test/SKILL.md) | Planned. The AI will say so and stop. | not available yet |
 
 **Ready** means usable, still being checked across AI tools. Ask in plain language ("review this story", "map the tests", "here is the log"). The built-in ones identify the project, record a run, and stop when they need a decision. "ok", "approved" or "go ahead" accepts the step in front of you. They do not invent requirements, messages or results: a gap becomes a pending item.
 
-Chains such as "review this, and once I approve it, map the tests" go through the orchestrator, which shows the plan and waits at each gate. The definitions are in [skills/qa-orchestrator/references/workflows/](https://github.com/Orsi88/moki/tree/main/skills/qa-orchestrator/references/workflows).
+Chains such as "review this, and once I approve it, map the tests" go through the orchestrator, which shows the plan and waits at each gate. The definitions are in [skills/qa-orchestrator/references/workflows/](https://github.com/Orsi88/moki/tree/release/0.5.7/skills/qa-orchestrator/references/workflows).
 
 Skills you add live with the project (`<linked folder>/.claude/skills/` and, so Codex and Gemini find them, `<linked folder>/.agents/skills/`; without a linked folder, `workspace/projects/<id>/skills/`) or for every project (`~/.claude/skills/` and `~/.agents/skills/`). Agents you create follow the same split, and Gemini also receives them in `.gemini/agents/` (the linked folder, or `~/.gemini/agents/` when the agent is for every project). A copy of a built-in agent stays in `workspace/library/agents/`. The request names them. Moki does not run a skill by itself. More on agents: [agents.md](Agents-and-operations).

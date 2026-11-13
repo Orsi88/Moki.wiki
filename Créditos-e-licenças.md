@@ -1,11 +1,13 @@
-> Página gerada a partir de [docs/pt-BR/credits.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/credits.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Credits and licenses](Credits-and-licenses).
+> Página gerada a partir de [docs/pt-BR/credits.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/credits.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Credits and licenses](Credits-and-licenses).
+>
+> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
 
 # Créditos e licenças
 
-O Moki é software livre ([MIT](https://github.com/Orsi88/moki/blob/main/LICENSE)) construído sobre outros projetos livres e de código aberto. Esta página agradece a cada um pelo nome, diz o que ele faz no Moki e aponta a licença. Se você mantém algum deles: obrigado. ❤️
+O Moki é software livre ([MIT](https://github.com/Orsi88/moki/blob/release/0.5.7/LICENSE)) construído sobre outros projetos livres e de código aberto. Esta página agradece a cada um pelo nome, diz o que ele faz no Moki e aponta a licença. Se você mantém algum deles: obrigado. ❤️
 
 > [!TIP]
-> Cada pacote abaixo é uma dependência direta no [`package.json`](https://github.com/Orsi88/moki/blob/main/package.json) ou vem dentro de uma (marcado *por meio de …*). O texto completo de cada licença está na pasta do pacote, em `node_modules/`, depois do `npm install`.
+> Cada pacote abaixo é uma dependência direta no [`package.json`](https://github.com/Orsi88/moki/blob/release/0.5.7/package.json) ou vem dentro de uma (marcado *por meio de …*). O texto completo de cada licença está na pasta do pacote, em `node_modules/`, depois do `npm install`.
 
 ## 🏗️ Frameworks
 
@@ -75,7 +77,7 @@ Não estão dentro do Moki, mas o Moki foi feito em torno deles.
 
 ## As imagens desta wiki
 
-Os prints são tirados do app de verdade por um teste do Playwright ([`tests/ui/wiki-shots.spec.ts`](https://github.com/Orsi88/moki/blob/main/tests/ui/wiki-shots.spec.ts)), num projeto de exemplo feito para isso. Os diagramas são blocos Mermaid desenhados pelo GitHub.
+Os prints são tirados do app de verdade por um teste do Playwright ([`tests/ui/wiki-shots.spec.ts`](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/wiki-shots.spec.ts)), num projeto de exemplo feito para isso. Os diagramas são blocos Mermaid desenhados pelo GitHub.
 
 ---
 
