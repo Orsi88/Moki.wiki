@@ -1,6 +1,4 @@
-> Página gerada a partir de [docs/pt-BR/notes.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/notes.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Notes and quick assistants](Notes-and-quick-assistants).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/notes.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/notes.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Notes and quick assistants](Notes-and-quick-assistants).
 
 # Notas e assistentes rápidos
 
@@ -40,7 +38,7 @@ Quatro assistentes ajudam com a nota num clique, **sem abrir terminal**:
 
 Eles são o grupo marcado **✦ IA** na barra da nota. Quando a nota está estreita, o grupo se recolhe em **✦ IA** — clique para abrir os quatro.
 
-![Uma nota com a sugestão do "Melhorar a escrita", mostrando as diferenças](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/pt-BR/note-assistant.png)
+![Uma nota com a sugestão do "Melhorar a escrita", mostrando as diferenças](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/pt-BR/note-assistant.png)
 
 ### Como funciona
 

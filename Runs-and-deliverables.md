@@ -1,6 +1,4 @@
-> Generated from [docs/runs.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/runs.md): edit it there, changes made in the wiki are replaced. Em português: [Execuções e entregas](Execuções-e-entregas).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/runs.md](https://github.com/Orsi88/moki/blob/main/docs/runs.md): edit it there, changes made in the wiki are replaced. Em português: [Execuções e entregas](Execuções-e-entregas).
 
 # Runs and deliverables
 
@@ -34,7 +32,7 @@ The AI delivers only the files you asked for, in the format you asked; when the 
 
 When files pile up, **right-click Execution files › Organize with Hudson**.
 
-![Hudson's plan: take to the project context, rename, delete to the trash, keep](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/en/hudson.png)
+![Hudson's plan: take to the project context, rename, delete to the trash, keep](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/hudson.png)
 
 1. Your AI (Claude Code or Codex) looks at the files the runs left — never their state, inputs or journals — and proposes, **file by file with a reason**:
    - **Take to the project context** — confirmed knowledge worth keeping;

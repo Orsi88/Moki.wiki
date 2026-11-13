@@ -1,6 +1,4 @@
-> Generated from [docs/internal-links.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/internal-links.md): edit it there, changes made in the wiki are replaced. Em português: [Links do projeto](Links-do-projeto).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/internal-links.md](https://github.com/Orsi88/moki/blob/main/docs/internal-links.md): edit it there, changes made in the wiki are replaced. Em português: [Links do projeto](Links-do-projeto).
 
 # Links inside a project
 

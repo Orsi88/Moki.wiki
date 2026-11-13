@@ -1,6 +1,4 @@
-> Página gerada a partir de [docs/pt-BR/mcp-servers.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/mcp-servers.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [MCP servers](MCP-servers).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/mcp-servers.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/mcp-servers.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [MCP servers](MCP-servers).
 
 # Servidores MCP
 

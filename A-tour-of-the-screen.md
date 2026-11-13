@@ -1,12 +1,10 @@
-> Generated from [docs/tour.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/tour.md): edit it there, changes made in the wiki are replaced. Em português: [Tour pela tela](Tour-pela-tela).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/tour.md](https://github.com/Orsi88/moki/blob/main/docs/tour.md): edit it there, changes made in the wiki are replaced. Em português: [Tour pela tela](Tour-pela-tela).
 
 # A tour of the screen
 
 This is what you see with a project open, from left to right.
 
-![The project screen: the icon rail, the project's folders, a user story open in the editor and the project panel](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/en/project.png)
+![The project screen: the icon rail, the project's folders, a user story open in the editor and the project panel](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/project.png)
 
 ## 1. The icon rail (far left)
 

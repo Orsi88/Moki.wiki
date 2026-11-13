@@ -1,6 +1,4 @@
-> Página gerada a partir de [docs/pt-BR/activities.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/activities.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Activities](Activities).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/activities.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/activities.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Activities](Activities).
 
 # Atividades
 
@@ -26,7 +24,7 @@ Uma operação, inclusive uma atividade que aponta para ela, sempre abre seu pr�
 | Origem | Onde | Dá para mudar? |
 |---|---|---|
 | **Ações do Moki** | No código do app: *Só abrir o projeto*, *Contexto do projeto*, *Preparar o projeto*, *Planejar o projeto com a IA*, *Retomar uma execução* | Não: os pedidos delas dependem do app (o plano do projeto, a execução a retomar). Dá para marcar com estrela |
-| **Vem com o Moki** | [activities/](https://github.com/Orsi88/moki/tree/release/0.5.7/activities) no framework: *Revisar histórias de usuário*, *Desenhar testes*, *Revisar e depois desenhar testes*, *Pré-análise de falha*, *Montar evidências de teste*, *Investigar com o Sherlock*, *Contestar com o Moriarty*, *Escrever um documento com o Watson*, *Revisar MF do tracker*, *Registrar itens com o Lestrade*, *Automação* | Só leitura: **Duplicar para editar** cria uma cópia que é sua |
+| **Vem com o Moki** | [activities/](https://github.com/Orsi88/moki/tree/main/activities) no framework: *Revisar histórias de usuário*, *Desenhar testes*, *Revisar e depois desenhar testes*, *Pré-análise de falha*, *Montar evidências de teste*, *Investigar com o Sherlock*, *Contestar com o Moriarty*, *Escrever um documento com o Watson*, *Revisar MF do tracker*, *Registrar itens com o Lestrade*, *Automação* | Só leitura: **Duplicar para editar** cria uma cópia que é sua |
 | **Suas** | `workspace/library/activities/<id>.md` | Sim, em **Configurações › Atividades** |
 
 As suas atividades chegam aos projetos por **tags**, como os agentes e os templates: sem tag, vale para todos os projetos do workspace; a tag de um projeto ou uma tag compartilhada limita a esses projetos.

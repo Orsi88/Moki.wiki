@@ -1,12 +1,10 @@
-> Generated from [docs/call.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/call.md): edit it there, changes made in the wiki are replaced. Em português: [Chamar atividades, agentes e skills](Chamar-atividades,-agentes-e-skills).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/call.md](https://github.com/Orsi88/moki/blob/main/docs/call.md): edit it there, changes made in the wiki are replaced. Em português: [Chamar atividades, agentes e skills](Chamar-atividades,-agentes-e-skills).
 
 # Calling activities, agents and skills
 
 **Call…** is how you ask the AI for something in a project. It is in the project panel, on the ▶ of the icon rail, and on **Ctrl+Shift+K** (macOS: Cmd+Shift+K).
 
-![The Call… list, with one tab per kind and the search counting what it finds in each](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/en/call.png)
+![The Call… list, with one tab per kind and the search counting what it finds in each](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/call.png)
 
 ## What you can call
 

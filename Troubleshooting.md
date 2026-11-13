@@ -1,6 +1,4 @@
-> Generated from [docs/troubleshooting.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/troubleshooting.md): edit it there, changes made in the wiki are replaced. Em português: [Problemas comuns](Problemas-comuns).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/troubleshooting.md](https://github.com/Orsi88/moki/blob/main/docs/troubleshooting.md): edit it there, changes made in the wiki are replaced. Em português: [Problemas comuns](Problemas-comuns).
 
 # Troubleshooting
 

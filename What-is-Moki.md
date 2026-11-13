@@ -1,6 +1,4 @@
-> Generated from [docs/what-is-moki.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/what-is-moki.md): edit it there, changes made in the wiki are replaced. Em português: [O que é o Moki](O-que-é-o-Moki).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/what-is-moki.md](https://github.com/Orsi88/moki/blob/main/docs/what-is-moki.md): edit it there, changes made in the wiki are replaced. Em português: [O que é o Moki](O-que-é-o-Moki).
 
 # What is Moki
 

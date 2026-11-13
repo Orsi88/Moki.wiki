@@ -1,6 +1,4 @@
-> Generated from [docs/getting-started.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/getting-started.md): edit it there, changes made in the wiki are replaced. Em português: [Primeiros passos](Primeiros-passos).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/getting-started.md](https://github.com/Orsi88/moki/blob/main/docs/getting-started.md): edit it there, changes made in the wiki are replaced. Em português: [Primeiros passos](Primeiros-passos).
 
 # Getting started
 
@@ -74,7 +72,7 @@ Press **Call…** in the project panel on the right (or **Ctrl+Shift+K**).
 
 The AI opens in a terminal tab inside Moki with the request ready, follows the skill's procedure and stops whenever it needs your decision. What it delivers shows up in **Execution files** and opens next to its terminal.
 
-![The Call… list: activities, agents, skills and operations in one search](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/en/call.png)
+![The Call… list: activities, agents, skills and operations in one search](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/call.png)
 
 ## What now?
 

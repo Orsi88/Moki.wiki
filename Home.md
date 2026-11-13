@@ -54,7 +54,7 @@ New here? Read **[What is Moki](What-is-Moki)** and take the **[tour of the scre
 
 ## 👀 A look inside
 
-![The project screen: the project's folders on the left, a user story open in the editor, the project panel with Call… on the right](https://raw.githubusercontent.com/Orsi88/moki/release/0.5.7/docs/assets/wiki/en/project.png)
+![The project screen: the project's folders on the left, a user story open in the editor, the project panel with Call… on the right](https://raw.githubusercontent.com/Orsi88/moki/main/docs/assets/wiki/en/project.png)
 
 *A project: its folders on the left, a story open in the editor (what the editor cannot draw, such as HTML or footnotes, stays exactly as written), and the project panel with **Call…** on the right.*
 

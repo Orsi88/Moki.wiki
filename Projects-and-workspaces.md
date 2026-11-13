@@ -1,6 +1,4 @@
-> Generated from [docs/projects.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/projects.md): edit it there, changes made in the wiki are replaced. Em português: [Projetos e workspaces](Projetos-e-workspaces).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/projects.md](https://github.com/Orsi88/moki/blob/main/docs/projects.md): edit it there, changes made in the wiki are replaced. Em português: [Projetos e workspaces](Projetos-e-workspaces).
 
 # Projects and workspaces
 

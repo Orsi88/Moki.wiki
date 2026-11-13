@@ -1,12 +1,10 @@
-> Página gerada a partir de [docs/pt-BR/ide.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/ide.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Moki in the IDE](Moki-in-the-IDE).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/ide.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/ide.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Moki in the IDE](Moki-in-the-IDE).
 
 # Moki na IDE (VS Code)
 
 A extensão do Moki para o VS Code (*Moki light*) leva o conhecimento e as ferramentas de um projeto para a IA que você já usa no editor. Ela não substitui essa IA e não precisa do app desktop aberto: entrega ao Claude Code ou ao Copilot Chat o contexto, os agentes, as skills e os servidores MCP do projeto, e permite iniciar atividades e operações multiagente por um painel lateral.
 
-Este guia cobre a instalação, a configuração, todos os caminhos de uso e o que fazer quando algo não funciona. A referência curta da extensão é o [ide/vscode/README.md](https://github.com/Orsi88/moki/blob/release/0.5.7/ide/vscode/README.md); os servidores MCP são gerenciados como descrito em [Servidores MCP](MCP-servers) (em inglês).
+Este guia cobre a instalação, a configuração, todos os caminhos de uso e o que fazer quando algo não funciona. A referência curta da extensão é o [ide/vscode/README.md](https://github.com/Orsi88/moki/blob/main/ide/vscode/README.md); os servidores MCP são gerenciados como descrito em [Servidores MCP](MCP-servers) (em inglês).
 
 Os nomes no painel seguem o idioma do VS Code. Com o VS Code em inglês, o painel mostra os nomes em inglês (por exemplo, *Connect Claude Code* em vez de *Conectar ao Claude Code*). Os comandos da paleta (**Moki: …**) estão sempre em inglês.
 
@@ -17,7 +15,7 @@ São três peças separadas. Saber qual é qual explica quase tudo o que vem dep
 | Peça | O que é | Para que serve |
 |---|---|---|
 | **O painel do Moki** | Uma barra lateral com a cara do app: Atividades, Agentes, Contexto, Execuções | Iniciar uma atividade ou operação, escolher o que a IA lê, acompanhar as execuções |
-| **O servidor MCP do Moki** | Um servidor só de leitura, preso a um projeto ([ide/mcp/server.ts](https://github.com/Orsi88/moki/blob/release/0.5.7/ide/mcp/server.ts)) | A IA da IDE lê o contexto confirmado, as notas, o contexto compartilhado, os agentes e as skills do projeto enquanto você trabalha |
+| **O servidor MCP do Moki** | Um servidor só de leitura, preso a um projeto ([ide/mcp/server.ts](https://github.com/Orsi88/moki/blob/main/ide/mcp/server.ts)) | A IA da IDE lê o contexto confirmado, as notas, o contexto compartilhado, os agentes e as skills do projeto enquanto você trabalha |
 | **Os servidores MCP do projeto** | Os servidores cadastrados no MCP Manager do app (Playwright, Azure DevOps, Jira…) que valem para o projeto e estão ligados | A IA da IDE usa as mesmas ferramentas externas do app e das operações, configuradas uma vez só |
 
 ```text

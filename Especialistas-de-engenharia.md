@@ -1,6 +1,4 @@
-> Página gerada a partir de [docs/pt-BR/engineering-specialists.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/engineering-specialists.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Engineering specialists](Engineering-specialists).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/engineering-specialists.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/engineering-specialists.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Engineering specialists](Engineering-specialists).
 
 # Especialistas de engenharia
 
@@ -8,10 +6,10 @@ Quatro agentes conectam desenho de soluções, dados, interfaces e validação d
 
 | Agente | Atividade | Skills |
 |---|---|---|
-| [Cartógrafo](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/engineering/cartografo.md) (`cartografo`) | Modelar dados com o Cartógrafo | [data-modeling](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/data-modeling/SKILL.md), [database-engineering](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/database-engineering/SKILL.md) |
-| [Inventor](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/engineering/inventor.md) (`inventor`) | Desenhar uma solução com o Inventor | [solution-design](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/solution-design/SKILL.md); revisão formal de história quando pedida |
-| [Artesão](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/engineering/artesao.md) (`artesao`) | Prototipar uma interface com o Artesão | [interface-prototyping](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/interface-prototyping/SKILL.md) |
-| [Sentinela](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/quality/sentinela.md) (`sentinela`) | Validar uma API com o Sentinela | [api-assessment](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/api-assessment/SKILL.md), [api-testing](https://github.com/Orsi88/moki/blob/release/0.5.7/skills/api-testing/SKILL.md); desenho formal de casos quando pedido |
+| [Cartógrafo](https://github.com/Orsi88/moki/blob/main/agents/engineering/cartografo.md) (`cartografo`) | Modelar dados com o Cartógrafo | [data-modeling](https://github.com/Orsi88/moki/blob/main/skills/data-modeling/SKILL.md), [database-engineering](https://github.com/Orsi88/moki/blob/main/skills/database-engineering/SKILL.md) |
+| [Inventor](https://github.com/Orsi88/moki/blob/main/agents/engineering/inventor.md) (`inventor`) | Desenhar uma solução com o Inventor | [solution-design](https://github.com/Orsi88/moki/blob/main/skills/solution-design/SKILL.md); revisão formal de história quando pedida |
+| [Artesão](https://github.com/Orsi88/moki/blob/main/agents/engineering/artesao.md) (`artesao`) | Prototipar uma interface com o Artesão | [interface-prototyping](https://github.com/Orsi88/moki/blob/main/skills/interface-prototyping/SKILL.md) |
+| [Sentinela](https://github.com/Orsi88/moki/blob/main/agents/quality/sentinela.md) (`sentinela`) | Validar uma API com o Sentinela | [api-assessment](https://github.com/Orsi88/moki/blob/main/skills/api-assessment/SKILL.md), [api-testing](https://github.com/Orsi88/moki/blob/main/skills/api-testing/SKILL.md); desenho formal de casos quando pedido |
 
 Escolha a atividade em **Chamar…** ou peça à IA que leia o agente. Os arquivos de entrada são opcionais: uma descrição pode iniciar a descoberta. O agente pergunta o que falta e combina o formato da entrega, sem produzir uma coleção de documentos por padrão. Os identificadores técnicos não têm acentos; os nomes das atividades têm.
 
@@ -43,7 +41,7 @@ Exemplo: “Construa um único HTML local com filtro, modal de detalhes e formul
 
 Avalia contrato, versão/dialeto, regras, identidade, permissões e riscos dos fluxos. Separa lacuna de especificação, divergência demonstrada, problema de execução e risco ainda não verificado.
 
-Reutiliza o executor existente; o [api-tester](https://github.com/Orsi88/moki/blob/release/0.5.7/agents/quality/api-tester.md) continua disponível para execução focada. Casos negativos documentados com 401/403 são avaliados pelo esperado. Um parser de JSON sozinho não valida schema; checks obrigatórios incompletos impedem Passed. Passar contra mock não comprova o serviço real.
+Reutiliza o executor existente; o [api-tester](https://github.com/Orsi88/moki/blob/main/agents/quality/api-tester.md) continua disponível para execução focada. Casos negativos documentados com 401/403 são avaliados pelo esperado. Um parser de JSON sozinho não valida schema; checks obrigatórios incompletos impedem Passed. Passar contra mock não comprova o serviço real.
 
 Exemplo: “Avalie este OpenAPI e as respostas mascaradas anexadas. Entregue só achados e cobertura; não chame a API.” A execução mantém as aprovações de ambiente/plano e a confirmação dos resultados pelo QA.
 
@@ -59,4 +57,4 @@ Os agentes não fixam ids de MCP. Para usar um conector do projeto numa operaç�
 
 Cada skill aponta para referências técnicas e candidatas externas aplicáveis. Elas orientam o método; não foram instaladas como dependências nem copiadas como pacotes de instruções. Uma incorporação futura precisa respeitar licença, ferramentas, isolamento, aprovações e compartilhamento do projeto.
 
-Há cenários sintéticos de aceitação para [modelagem](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/data-modeling/README.md), [banco](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/database-engineering/README.md), [soluções](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/solution-design/README.md), [interfaces](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/interface-prototyping/README.md) e [APIs](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/api-assessment/README.md), incluindo ambiguidades e erros plantados. Os resultados reais devem ser registrados nos [testes de compatibilidade](Compatibility-tests); criar os exemplos não equivale a executá-los.
+Há cenários sintéticos de aceitação para [modelagem](https://github.com/Orsi88/moki/blob/main/examples/data-modeling/README.md), [banco](https://github.com/Orsi88/moki/blob/main/examples/database-engineering/README.md), [soluções](https://github.com/Orsi88/moki/blob/main/examples/solution-design/README.md), [interfaces](https://github.com/Orsi88/moki/blob/main/examples/interface-prototyping/README.md) e [APIs](https://github.com/Orsi88/moki/blob/main/examples/api-assessment/README.md), incluindo ambiguidades e erros plantados. Os resultados reais devem ser registrados nos [testes de compatibilidade](Compatibility-tests); criar os exemplos não equivale a executá-los.

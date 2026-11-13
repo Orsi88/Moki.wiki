@@ -1,12 +1,10 @@
-> Generated from [docs/ide.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/ide.md): edit it there, changes made in the wiki are replaced. Em português: [Moki na IDE](Moki-na-IDE).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/ide.md](https://github.com/Orsi88/moki/blob/main/docs/ide.md): edit it there, changes made in the wiki are replaced. Em português: [Moki na IDE](Moki-na-IDE).
 
 # Moki in the IDE (VS Code)
 
 The Moki extension for VS Code (*Moki light*) brings a project's knowledge and tools to the AI you already use in the editor. It does not replace that AI and it does not need the desktop app to be open: it gives Claude Code or Copilot Chat the project's context, agents, skills and MCP servers, and lets you start activities and multi-agent operations from a side panel.
 
-This guide covers installing it, configuring it, every way to use it, and what to do when something does not work. The short reference for the extension itself is [ide/vscode/README.md](https://github.com/Orsi88/moki/blob/release/0.5.7/ide/vscode/README.md); MCP servers are managed as described in [mcp-servers.md](MCP-servers).
+This guide covers installing it, configuring it, every way to use it, and what to do when something does not work. The short reference for the extension itself is [ide/vscode/README.md](https://github.com/Orsi88/moki/blob/main/ide/vscode/README.md); MCP servers are managed as described in [mcp-servers.md](MCP-servers).
 
 ## What you get
 
@@ -15,7 +13,7 @@ Three separate pieces arrive in the IDE. Knowing which is which explains most of
 | Piece | What it is | What it is for |
 |---|---|---|
 | **The Moki panel** | A side bar with the app's look: Activities, Agents, Context, Runs | Start an activity or an operation, choose what the AI reads, follow runs |
-| **Moki's MCP server** | A read-only server bound to one project ([ide/mcp/server.ts](https://github.com/Orsi88/moki/blob/release/0.5.7/ide/mcp/server.ts)) | The IDE's AI reads the project's confirmed context, notes, shared context, agents and skills while you work |
+| **Moki's MCP server** | A read-only server bound to one project ([ide/mcp/server.ts](https://github.com/Orsi88/moki/blob/main/ide/mcp/server.ts)) | The IDE's AI reads the project's confirmed context, notes, shared context, agents and skills while you work |
 | **The project's MCP servers** | The servers registered in the app's MCP Manager (Playwright, Azure DevOps, Jira…) that apply to the project and are on | The IDE's AI uses the same external tools as the app and the operations, configured once |
 
 ```text

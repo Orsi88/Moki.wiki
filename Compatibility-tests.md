@@ -1,6 +1,4 @@
-> Generated from [docs/compatibility-tests.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/compatibility-tests.md): edit it there, changes made in the wiki are replaced.
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/compatibility-tests.md](https://github.com/Orsi88/moki/blob/main/docs/compatibility-tests.md): edit it there, changes made in the wiki are replaced.
 
 # Compatibility tests
 
@@ -9,7 +7,7 @@ A skill becomes **stable** only after passing its example's acceptance checklist
 ## Procedure
 
 1. Fresh clone; `npm run setup`; `npm run new-project -- acme-library "Acme Library"`.
-2. For each example in [examples/](https://github.com/Orsi88/moki/blob/release/0.5.7/examples/README.md): run it in the tool, tick the checklist, run the deterministic checks.
+2. For each example in [examples/](https://github.com/Orsi88/moki/blob/main/examples/README.md): run it in the tool, tick the checklist, run the deterministic checks.
 3. Record one row per tool × skill below (tool version and model included). Note every failed item.
 4. Do not paste real project data here — this file is versioned.
 

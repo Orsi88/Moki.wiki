@@ -1,6 +1,4 @@
-> Generated from [docs/mcp-servers.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/mcp-servers.md): edit it there, changes made in the wiki are replaced. Em português: [Servidores MCP](Servidores-MCP).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/mcp-servers.md](https://github.com/Orsi88/moki/blob/main/docs/mcp-servers.md): edit it there, changes made in the wiki are replaced. Em português: [Servidores MCP](Servidores-MCP).
 
 # MCP servers (MCP Manager)
 

@@ -1,6 +1,4 @@
-> Página gerada a partir de [docs/pt-BR/internal-links.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/internal-links.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Project links](Project-links).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/internal-links.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/internal-links.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Project links](Project-links).
 
 # Links dentro de um projeto
 

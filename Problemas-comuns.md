@@ -1,6 +1,4 @@
-> Página gerada a partir de [docs/pt-BR/troubleshooting.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/pt-BR/troubleshooting.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Troubleshooting](Troubleshooting).
->
-> **Versão em desenvolvimento:** publicada da branch `release/0.5.7`; parte do que está aqui ainda não está numa versão publicada.
+> Página gerada a partir de [docs/pt-BR/troubleshooting.md](https://github.com/Orsi88/moki/blob/main/docs/pt-BR/troubleshooting.md): edite lá, porque mudanças feitas na wiki são substituídas. In English: [Troubleshooting](Troubleshooting).
 
 # Problemas comuns
 

@@ -1,6 +1,4 @@
-> Generated from [docs/test-catalog.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/test-catalog.md): edit it there, changes made in the wiki are replaced. Em português: [Catálogo de testes](Catálogo-de-testes).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/test-catalog.md](https://github.com/Orsi88/moki/blob/main/docs/test-catalog.md): edit it there, changes made in the wiki are replaced. Em português: [Catálogo de testes](Catálogo-de-testes).
 
 # Test catalog
 
@@ -92,693 +90,693 @@ Run with `npm test`.
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | projects and project creation | Integration | [desktop.test.ts:91](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L91) |
-| 2 | deleting a project needs the word "delete" and removes only its folder | Integration | [desktop.test.ts:102](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L102) |
-| 3 | tree lists the project, hides dot files and annotates activities | Integration | [desktop.test.ts:119](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L119) |
-| 4 | project name and description updates preserve all other project settings | Integration | [desktop.test.ts:647](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L647) |
-| 5 | project settings keep the name, the description's lines, the defaults and the instructions at start; a default agent is turned on | Integration | [desktop.test.ts:761](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L761) |
-| 6 | an AI opened in the project starts with its defaults: one activity without files runs, anything else waits | Integration | [desktop.test.ts:785](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L785) |
-| 7 | project settings and the workspace settings mirror each other through the project's own tag | Integration | [desktop.test.ts:812](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L812) |
-| 8 | dragging the divider gives the height to the section it moves toward | Unit | [home-sections.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/home-sections.test.ts#L5) |
-| 9 | a section cannot be dragged below its minimum | Unit | [home-sections.test.ts:12](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/home-sections.test.ts#L12) |
-| 10 | defaults are read as a list of kinds and ids; anything else, and repeats, are left out | Unit | [project-defaults.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L8) |
-| 11 | nothing set asks nothing; operations are not part of the start | Unit | [project-defaults.test.ts:14](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L14) |
-| 12 | one agent: the AI takes its role, says what is set up and what it needs, and waits | Unit | [project-defaults.test.ts:19](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L19) |
-| 13 | several agents, skills, activities and the instructions all reach the start | Unit | [project-defaults.test.ts:27](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L27) |
-| 14 | the instructions alone start the AI too; a default that is gone is left out | Unit | [project-defaults.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L42) |
-| 15 | the project's skills and agents start the AI by themselves: where each is and what it is for, none twice, none that are gone | Unit | [project-defaults.test.ts:50](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L50) |
-| 16 | the start prompt stays short: long descriptions are cut, and past 40 items only the names are listed | Unit | [project-defaults.test.ts:63](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L63) |
-| 17 | a skill, an agent or files: one request to type into an AI, with no shared context and no run | Unit | [project-defaults.test.ts:73](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L73) |
-| 18 | the "skill" activity reads the skill where it is: Moki's folder by default, the given path for a project's or a global skill | Unit | [project-defaults.test.ts:87](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-defaults.test.ts#L87) |
+| 1 | projects and project creation | Integration | [desktop.test.ts:91](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L91) |
+| 2 | deleting a project needs the word "delete" and removes only its folder | Integration | [desktop.test.ts:102](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L102) |
+| 3 | tree lists the project, hides dot files and annotates activities | Integration | [desktop.test.ts:119](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L119) |
+| 4 | project name and description updates preserve all other project settings | Integration | [desktop.test.ts:647](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L647) |
+| 5 | project settings keep the name, the description's lines, the defaults and the instructions at start; a default agent is turned on | Integration | [desktop.test.ts:761](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L761) |
+| 6 | an AI opened in the project starts with its defaults: one activity without files runs, anything else waits | Integration | [desktop.test.ts:785](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L785) |
+| 7 | project settings and the workspace settings mirror each other through the project's own tag | Integration | [desktop.test.ts:812](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L812) |
+| 8 | dragging the divider gives the height to the section it moves toward | Unit | [home-sections.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/home-sections.test.ts#L5) |
+| 9 | a section cannot be dragged below its minimum | Unit | [home-sections.test.ts:12](https://github.com/Orsi88/moki/blob/main/tests/home-sections.test.ts#L12) |
+| 10 | defaults are read as a list of kinds and ids; anything else, and repeats, are left out | Unit | [project-defaults.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L8) |
+| 11 | nothing set asks nothing; operations are not part of the start | Unit | [project-defaults.test.ts:14](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L14) |
+| 12 | one agent: the AI takes its role, says what is set up and what it needs, and waits | Unit | [project-defaults.test.ts:19](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L19) |
+| 13 | several agents, skills, activities and the instructions all reach the start | Unit | [project-defaults.test.ts:27](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L27) |
+| 14 | the instructions alone start the AI too; a default that is gone is left out | Unit | [project-defaults.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L42) |
+| 15 | the project's skills and agents start the AI by themselves: where each is and what it is for, none twice, none that are gone | Unit | [project-defaults.test.ts:50](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L50) |
+| 16 | the start prompt stays short: long descriptions are cut, and past 40 items only the names are listed | Unit | [project-defaults.test.ts:63](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L63) |
+| 17 | a skill, an agent or files: one request to type into an AI, with no shared context and no run | Unit | [project-defaults.test.ts:73](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L73) |
+| 18 | the "skill" activity reads the skill where it is: Moki's folder by default, the given path for a project's or a global skill | Unit | [project-defaults.test.ts:87](https://github.com/Orsi88/moki/blob/main/tests/project-defaults.test.ts#L87) |
 
 ### Files and confinement
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | readFile renders each kind of file | Integration | [desktop.test.ts:129](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L129) |
-| 2 | file access never leaves the project folder | Integration | [desktop.test.ts:165](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L165) |
-| 3 | editing is limited to existing Markdown/text files | Integration | [desktop.test.ts:172](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L172) |
-| 4 | a save from the text it started from never overwrites a change made meanwhile (the AI writing the file) | Integration | [desktop.test.ts:180](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L180) |
-| 5 | files dropped on the workspace are copied into the inbox and stay there | Integration | [desktop.test.ts:296](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L296) |
-| 6 | a file moves between folders, and a drop can land in one; execution files stay out | Integration | [desktop.test.ts:314](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L314) |
-| 7 | a file or folder is renamed in place, keeps its extension, tags and PDF notes; Moki’s own items keep their names | Integration | [desktop.test.ts:339](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L339) |
-| 8 | open folder / open with default program are confined and filtered | Integration | [desktop.test.ts:405](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L405) |
-| 9 | delete sends a file to the trash, empties a fixed folder and keeps project.json | Integration | [desktop.test.ts:414](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L414) |
-| 10 | new files and folders: Markdown, text, empty spreadsheet and Word files, safe names, never inside activities | Integration | [desktop.test.ts:432](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L432) |
-| 11 | where an item is on this computer: shown in its folder or its full path, inside the project only | Integration | [desktop.test.ts:463](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L463) |
-| 12 | fs-guard sandbox and file type rules | Unit | [desktop.test.ts:2919](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2919) |
-| 13 | project ids: only a plain folder name with a project.json is a project | Unit | [desktop.test.ts:3321](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3321) |
-| 14 | moki-file serves the whole file with its type, length and Accept-Ranges, and HEAD answers the same without a body | Unit | [file-protocol.test.ts:58](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L58) |
-| 15 | moki-file answers a single Range with 206 and exactly those bytes | Unit | [file-protocol.test.ts:78](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L78) |
-| 16 | moki-file answers an invalid or unsatisfiable Range with 416 and Content-Range */size | Unit | [file-protocol.test.ts:93](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L93) |
-| 17 | moki-file ignores a multiple Range or another unit and sends the whole file (a valid reply) | Unit | [file-protocol.test.ts:103](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L103) |
-| 18 | parseRange covers the forms of a single range and an empty file | Unit | [file-protocol.test.ts:112](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L112) |
-| 19 | moki-file serves an empty file whole, without a body | Unit | [file-protocol.test.ts:123](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L123) |
-| 20 | moki-file refuses to grant anything outside the project: .., absolute paths, symlinks out, other projects | Unit | [file-protocol.test.ts:132](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L132) |
-| 21 | moki-file refuses to grant what is not a PDF or image, not a file, missing or over the size limit | Unit | [file-protocol.test.ts:144](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L144) |
-| 22 | every request that names no servable file gets the same 404 | Unit | [file-protocol.test.ts:150](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L150) |
-| 23 | the path after the token is ignored: it never selects a file | Unit | [file-protocol.test.ts:161](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L161) |
-| 24 | only GET and HEAD are served | Unit | [file-protocol.test.ts:170](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L170) |
-| 25 | a symlink put in the file's place after the grant stops it being served | Unit | [file-protocol.test.ts:180](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L180) |
-| 26 | a file that grew past the limit, became a folder or vanished stops being served | Unit | [file-protocol.test.ts:191](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L191) |
-| 27 | a grant dies with its window, and does not touch another window's | Unit | [file-protocol.test.ts:201](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L201) |
-| 28 | a window that moves to another project loses what it was given for the others | Unit | [file-protocol.test.ts:214](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L214) |
-| 29 | a project that disappears, or another workspace being opened, stops every grant | Unit | [file-protocol.test.ts:226](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L226) |
-| 30 | the same file and stamp keep one token; a changed file gets a new one; a window holds a bounded number | Unit | [file-protocol.test.ts:240](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L240) |
-| 31 | tokens are 192 random bits in hex and never repeat | Unit | [file-protocol.test.ts:255](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/file-protocol.test.ts#L255) |
-| 32 | HTML comment service confines calls to an existing HTML page of its project | Integration | [html-comments.test.ts:53](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/html-comments.test.ts#L53) |
-| 33 | HTML capabilities serve local modules and assets, reject secrets/traversal/writes and expire with scope/workspace/project | Unit | [html-preview.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/html-preview.test.ts#L8) |
-| 34 | a change in a nested folder is reported once per burst, and an ignored folder is not watched | Unit | [project-watch.test.ts:15](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L15) |
-| 35 | past maxDirs the extra folders are silently left unwatched, with no error | Unit | [project-watch.test.ts:33](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L33) |
-| 36 | only a rename re-scans a folder; a plain change just reports | Unit | [project-watch.test.ts:51](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L51) |
-| 37 | a subfolder created after the start is watched | Unit | [project-watch.test.ts:75](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L75) |
-| 38 | a folder created after the start still respects maxDirs | Unit | [project-watch.test.ts:92](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L92) |
-| 39 | continuous changes are reported within maxWaitMs instead of being postponed forever | Unit | [project-watch.test.ts:110](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L110) |
-| 40 | a symlinked folder is not followed | Unit | [project-watch.test.ts:130](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/project-watch.test.ts#L130) |
+| 1 | readFile renders each kind of file | Integration | [desktop.test.ts:129](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L129) |
+| 2 | file access never leaves the project folder | Integration | [desktop.test.ts:165](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L165) |
+| 3 | editing is limited to existing Markdown/text files | Integration | [desktop.test.ts:172](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L172) |
+| 4 | a save from the text it started from never overwrites a change made meanwhile (the AI writing the file) | Integration | [desktop.test.ts:180](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L180) |
+| 5 | files dropped on the workspace are copied into the inbox and stay there | Integration | [desktop.test.ts:296](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L296) |
+| 6 | a file moves between folders, and a drop can land in one; execution files stay out | Integration | [desktop.test.ts:314](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L314) |
+| 7 | a file or folder is renamed in place, keeps its extension, tags and PDF notes; Moki’s own items keep their names | Integration | [desktop.test.ts:339](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L339) |
+| 8 | open folder / open with default program are confined and filtered | Integration | [desktop.test.ts:405](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L405) |
+| 9 | delete sends a file to the trash, empties a fixed folder and keeps project.json | Integration | [desktop.test.ts:414](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L414) |
+| 10 | new files and folders: Markdown, text, empty spreadsheet and Word files, safe names, never inside activities | Integration | [desktop.test.ts:432](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L432) |
+| 11 | where an item is on this computer: shown in its folder or its full path, inside the project only | Integration | [desktop.test.ts:463](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L463) |
+| 12 | fs-guard sandbox and file type rules | Unit | [desktop.test.ts:2919](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2919) |
+| 13 | project ids: only a plain folder name with a project.json is a project | Unit | [desktop.test.ts:3321](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3321) |
+| 14 | moki-file serves the whole file with its type, length and Accept-Ranges, and HEAD answers the same without a body | Unit | [file-protocol.test.ts:58](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L58) |
+| 15 | moki-file answers a single Range with 206 and exactly those bytes | Unit | [file-protocol.test.ts:78](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L78) |
+| 16 | moki-file answers an invalid or unsatisfiable Range with 416 and Content-Range */size | Unit | [file-protocol.test.ts:93](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L93) |
+| 17 | moki-file ignores a multiple Range or another unit and sends the whole file (a valid reply) | Unit | [file-protocol.test.ts:103](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L103) |
+| 18 | parseRange covers the forms of a single range and an empty file | Unit | [file-protocol.test.ts:112](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L112) |
+| 19 | moki-file serves an empty file whole, without a body | Unit | [file-protocol.test.ts:123](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L123) |
+| 20 | moki-file refuses to grant anything outside the project: .., absolute paths, symlinks out, other projects | Unit | [file-protocol.test.ts:132](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L132) |
+| 21 | moki-file refuses to grant what is not a PDF or image, not a file, missing or over the size limit | Unit | [file-protocol.test.ts:144](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L144) |
+| 22 | every request that names no servable file gets the same 404 | Unit | [file-protocol.test.ts:150](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L150) |
+| 23 | the path after the token is ignored: it never selects a file | Unit | [file-protocol.test.ts:161](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L161) |
+| 24 | only GET and HEAD are served | Unit | [file-protocol.test.ts:170](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L170) |
+| 25 | a symlink put in the file's place after the grant stops it being served | Unit | [file-protocol.test.ts:180](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L180) |
+| 26 | a file that grew past the limit, became a folder or vanished stops being served | Unit | [file-protocol.test.ts:191](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L191) |
+| 27 | a grant dies with its window, and does not touch another window's | Unit | [file-protocol.test.ts:201](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L201) |
+| 28 | a window that moves to another project loses what it was given for the others | Unit | [file-protocol.test.ts:214](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L214) |
+| 29 | a project that disappears, or another workspace being opened, stops every grant | Unit | [file-protocol.test.ts:226](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L226) |
+| 30 | the same file and stamp keep one token; a changed file gets a new one; a window holds a bounded number | Unit | [file-protocol.test.ts:240](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L240) |
+| 31 | tokens are 192 random bits in hex and never repeat | Unit | [file-protocol.test.ts:255](https://github.com/Orsi88/moki/blob/main/tests/file-protocol.test.ts#L255) |
+| 32 | HTML comment service confines calls to an existing HTML page of its project | Integration | [html-comments.test.ts:53](https://github.com/Orsi88/moki/blob/main/tests/html-comments.test.ts#L53) |
+| 33 | HTML capabilities serve local modules and assets, reject secrets/traversal/writes and expire with scope/workspace/project | Unit | [html-preview.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/html-preview.test.ts#L8) |
+| 34 | a change in a nested folder is reported once per burst, and an ignored folder is not watched | Unit | [project-watch.test.ts:15](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L15) |
+| 35 | past maxDirs the extra folders are silently left unwatched, with no error | Unit | [project-watch.test.ts:33](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L33) |
+| 36 | only a rename re-scans a folder; a plain change just reports | Unit | [project-watch.test.ts:51](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L51) |
+| 37 | a subfolder created after the start is watched | Unit | [project-watch.test.ts:75](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L75) |
+| 38 | a folder created after the start still respects maxDirs | Unit | [project-watch.test.ts:92](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L92) |
+| 39 | continuous changes are reported within maxWaitMs instead of being postponed forever | Unit | [project-watch.test.ts:110](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L110) |
+| 40 | a symlinked folder is not followed | Unit | [project-watch.test.ts:130](https://github.com/Orsi88/moki/blob/main/tests/project-watch.test.ts#L130) |
 
 ### Open with
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | "open with" lists the system programs and opens only with one of them | Integration | [desktop.test.ts:482](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L482) |
-| 2 | gio mime output: the default program, then the recommended ones | Unit | [desktop.test.ts:501](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L501) |
+| 1 | "open with" lists the system programs and opens only with one of them | Integration | [desktop.test.ts:482](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L482) |
+| 2 | gio mime output: the default program, then the recommended ones | Unit | [desktop.test.ts:501](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L501) |
 
 ### PDF (PdfCraft)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | PDF note associations stay in the project, follow pages and reject invalid paths | Integration | [desktop.test.ts:202](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L202) |
-| 2 | PdfCraft scripts: open, change, save in place or to a copy, list | Integration | [desktop.test.ts:510](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L510) |
-| 3 | pdfcraft-cli off PATH: install folders on Windows, usual bin folders elsewhere | Unit | [desktop.test.ts:538](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L538) |
-| 4 | PDF changes from the UI are checked | Integration | [desktop.test.ts:546](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L546) |
-| 5 | the comment cards beside a PDF: each at its place, pushed down when it would overlap the one above | Unit | [desktop.test.ts:565](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L565) |
-| 6 | a selection on drawn pages becomes quads in points | Unit | [desktop.test.ts:571](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L571) |
-| 7 | PDF comments go through PdfCraft, inside the project, never changing the inbox file | Integration | [desktop.test.ts:581](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L581) |
-| 8 | without PdfCraft, Moki highlights, comments, replies, edits and deletes in the PDF itself | Unit | [pdf-local.test.ts:32](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/pdf-local.test.ts#L32) |
+| 1 | PDF note associations stay in the project, follow pages and reject invalid paths | Integration | [desktop.test.ts:202](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L202) |
+| 2 | PdfCraft scripts: open, change, save in place or to a copy, list | Integration | [desktop.test.ts:510](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L510) |
+| 3 | pdfcraft-cli off PATH: install folders on Windows, usual bin folders elsewhere | Unit | [desktop.test.ts:538](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L538) |
+| 4 | PDF changes from the UI are checked | Integration | [desktop.test.ts:546](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L546) |
+| 5 | the comment cards beside a PDF: each at its place, pushed down when it would overlap the one above | Unit | [desktop.test.ts:565](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L565) |
+| 6 | a selection on drawn pages becomes quads in points | Unit | [desktop.test.ts:571](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L571) |
+| 7 | PDF comments go through PdfCraft, inside the project, never changing the inbox file | Integration | [desktop.test.ts:581](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L581) |
+| 8 | without PdfCraft, Moki highlights, comments, replies, edits and deletes in the PDF itself | Unit | [pdf-local.test.ts:32](https://github.com/Orsi88/moki/blob/main/tests/pdf-local.test.ts#L32) |
 
 ### Notes
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | notes: the section is always listed and new notes get unique names | Integration | [desktop.test.ts:194](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L194) |
-| 2 | notes: one is deleted from the start screen; nothing outside notes/ is | Integration | [desktop.test.ts:228](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L228) |
-| 3 | notes: a selection of a PDF becomes a note titled by file and page, with its source | Integration | [desktop.test.ts:237](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L237) |
-| 4 | notes: exported as md, txt and pdf to the file the save dialog returns; nothing else is exported | Integration | [desktop.test.ts:245](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L245) |
-| 5 | note windows: only notes/<file>.md of a listed project or a loose note id, one window per note | Integration | [desktop.test.ts:2900](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2900) |
-| 6 | note-assist: the request carries the note and its task; the language falls back to the chosen one | Unit | [note-assist.test.ts:6](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/note-assist.test.ts#L6) |
-| 7 | note-assist: no tool that writes or runs commands; only research searches the web | Unit | [note-assist.test.ts:15](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/note-assist.test.ts#L15) |
-| 8 | note-assist: a fence around the whole answer is taken off; the answer goes where its helper puts it | Unit | [note-assist.test.ts:29](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/note-assist.test.ts#L29) |
-| 9 | note-assist: the differences keep the common words and mark what was removed and added | Unit | [note-assist.test.ts:39](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/note-assist.test.ts#L39) |
-| 10 | note-assist: a run reads the note on stdin and answers with Markdown | Unit | [note-assist.test.ts:51](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/note-assist.test.ts#L51) |
-| 11 | note-assist: a failing run reports the tool's last error lines; a cancelled or timed-out run stops | Unit | [note-assist.test.ts:57](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/note-assist.test.ts#L57) |
-| 12 | a slash command replaces only the typed slash | Unit | [slash-apply.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/slash-apply.test.ts#L8) |
+| 1 | notes: the section is always listed and new notes get unique names | Integration | [desktop.test.ts:194](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L194) |
+| 2 | notes: one is deleted from the start screen; nothing outside notes/ is | Integration | [desktop.test.ts:228](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L228) |
+| 3 | notes: a selection of a PDF becomes a note titled by file and page, with its source | Integration | [desktop.test.ts:237](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L237) |
+| 4 | notes: exported as md, txt and pdf to the file the save dialog returns; nothing else is exported | Integration | [desktop.test.ts:245](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L245) |
+| 5 | note windows: only notes/<file>.md of a listed project or a loose note id, one window per note | Integration | [desktop.test.ts:2900](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2900) |
+| 6 | note-assist: the request carries the note and its task; the language falls back to the chosen one | Unit | [note-assist.test.ts:6](https://github.com/Orsi88/moki/blob/main/tests/note-assist.test.ts#L6) |
+| 7 | note-assist: no tool that writes or runs commands; only research searches the web | Unit | [note-assist.test.ts:15](https://github.com/Orsi88/moki/blob/main/tests/note-assist.test.ts#L15) |
+| 8 | note-assist: a fence around the whole answer is taken off; the answer goes where its helper puts it | Unit | [note-assist.test.ts:29](https://github.com/Orsi88/moki/blob/main/tests/note-assist.test.ts#L29) |
+| 9 | note-assist: the differences keep the common words and mark what was removed and added | Unit | [note-assist.test.ts:39](https://github.com/Orsi88/moki/blob/main/tests/note-assist.test.ts#L39) |
+| 10 | note-assist: a run reads the note on stdin and answers with Markdown | Unit | [note-assist.test.ts:51](https://github.com/Orsi88/moki/blob/main/tests/note-assist.test.ts#L51) |
+| 11 | note-assist: a failing run reports the tool's last error lines; a cancelled or timed-out run stops | Unit | [note-assist.test.ts:57](https://github.com/Orsi88/moki/blob/main/tests/note-assist.test.ts#L57) |
+| 12 | a slash command replaces only the typed slash | Unit | [slash-apply.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/slash-apply.test.ts#L8) |
 
 ### Rendering
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | highlighting a line keeps every character and marks the words | Unit | [code-highlight.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/code-highlight.test.ts#L5) |
-| 2 | bash colors the command, a quoted text, a comment and a symbol | Unit | [code-highlight.test.ts:12](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/code-highlight.test.ts#L12) |
-| 3 | sql keywords match in either case | Unit | [code-highlight.test.ts:23](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/code-highlight.test.ts#L23) |
-| 4 | html tags and css comments take a color and the text still joins | Unit | [code-highlight.test.ts:29](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/code-highlight.test.ts#L29) |
-| 5 | a string and a python comment are marked and the text still joins | Unit | [code-highlight.test.ts:39](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/code-highlight.test.ts#L39) |
-| 6 | a debouncer runs once, after the last call of a burst | Unit | [debounce.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/debounce.test.ts#L5) |
-| 7 | flush runs the pending call at once, only once, and does nothing when nothing is pending | Unit | [debounce.test.ts:22](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/debounce.test.ts#L22) |
-| 8 | cancel drops the pending call, and a later call works again | Unit | [debounce.test.ts:38](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/debounce.test.ts#L38) |
-| 9 | flushEdits flushes every registered editor until it unregisters | Unit | [debounce.test.ts:54](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/debounce.test.ts#L54) |
-| 10 | markdown tables draw merged cells (<< and ^^) as one cell | Unit | [desktop.test.ts:2652](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2652) |
-| 11 | markdown rendering escapes HTML and attribute injection | Unit | [desktop.test.ts:2658](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2658) |
-| 12 | markdown relative images are embedded from inside the project only | Unit | [desktop.test.ts:2666](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2666) |
-| 13 | docx extraction keeps headings, lists and tables | Unit | [desktop.test.ts:2684](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2684) |
-| 14 | docx extraction keeps formatting, numbered lists, links, notes, comments and images | Unit | [desktop.test.ts:2695](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2695) |
-| 15 | spreadsheet number formats show values as the spreadsheet programs do | Unit | [desktop.test.ts:2729](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2729) |
-| 16 | a stored diagram is a hit, an unknown one a miss | Unit | [diagram-cache.test.ts:6](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L6) |
-| 17 | language, theme and source make different keys and never share a drawing | Unit | [diagram-cache.test.ts:14](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L14) |
-| 18 | the entry limit drops the least recently used diagram | Unit | [diagram-cache.test.ts:30](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L30) |
-| 19 | the byte limit drops old diagrams, and one that cannot fit is not stored | Unit | [diagram-cache.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L42) |
-| 20 | a hit is served under the id of the new render | Unit | [diagram-cache.test.ts:60](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L60) |
-| 21 | mounting the same diagrams again does not call the renderer | Unit | [diagram-cache.test.ts:82](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L82) |
-| 22 | another theme, an edited source and a failed render are drawn again | Unit | [diagram-cache.test.ts:99](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-cache.test.ts#L99) |
-| 23 | a closed drawing or diagram folds out of the text and joins back | Unit | [diagram-source.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-source.test.ts#L5) |
-| 24 | an embedded image stays a picture and joins back to the same markdown | Unit | [diagram-source.test.ts:12](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-source.test.ts#L12) |
-| 25 | the viewer height stays on the fence line and survives an edit | Unit | [diagram-source.test.ts:19](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-source.test.ts#L19) |
-| 26 | a diagram fence is taken only from the start of the text | Unit | [diagram-source.test.ts:32](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-source.test.ts#L32) |
-| 27 | an unfinished fence and any other code fence stay in the text | Unit | [diagram-source.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-source.test.ts#L42) |
-| 28 | replacing one drawing leaves the other diagram alone | Unit | [diagrams.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L8) |
-| 29 | a drawing is drawn while the diagram under it is still loading | Unit | [diagrams.test.ts:21](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L21) |
-| 30 | a diagram that fails to load does not hide the drawing | Unit | [diagrams.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L42) |
-| 31 | one diagram that cannot be drawn leaves the drawing | Unit | [diagrams.test.ts:56](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L56) |
-| 32 | a drawing that cannot be drawn does not stop the diagram | Unit | [diagrams.test.ts:70](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L70) |
-| 33 | a note with only a drawing never loads Mermaid | Unit | [diagrams.test.ts:84](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L84) |
-| 34 | a diagram picture replaces only the block that was drawn | Unit | [diagrams.test.ts:96](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagrams.test.ts#L96) |
-| 35 | doc-check: a clean document has no problems | Unit | [doc-check.test.mjs:7](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L7) |
-| 36 | doc-check: what Moki shows wrongly is an error (callouts, HTML, links to headings) | Unit | [doc-check.test.mjs:17](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L17) |
-| 37 | doc-check: headings skip a level or repeat the title; text inside code blocks is ignored | Unit | [doc-check.test.mjs:22](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L22) |
-| 38 | doc-check: tables need a separator and the same number of cells; wide tables warn | Unit | [doc-check.test.mjs:27](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L27) |
-| 39 | doc-check: Mermaid blocks name their type, have no HTML or click, and stay small | Unit | [doc-check.test.mjs:35](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L35) |
-| 40 | doc-check: Excalidraw blocks hold a scene; an unclosed block is an error | Unit | [doc-check.test.mjs:43](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L43) |
-| 41 | doc-check: cited sources need a bibliography row; local links and images must exist | Unit | [doc-check.test.mjs:50](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-check.test.mjs#L50) |
-| 42 | doc-render: renders always go to the temporary folder of the document's project, never next to it | Unit | [doc-render.test.mjs:10](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-render.test.mjs#L10) |
-| 43 | doc-render: --clean removes only the renders of that file | Unit | [doc-render.test.mjs:24](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/doc-render.test.mjs#L24) |
-| 44 | excalidraw: a spec becomes a scene Moki accepts (type excalidraw, elements list) | Unit | [excalidraw-spec.test.mjs:19](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/excalidraw-spec.test.mjs#L19) |
-| 45 | excalidraw: labels are bound to their shapes and arrows to both ends | Unit | [excalidraw-spec.test.mjs:28](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/excalidraw-spec.test.mjs#L28) |
-| 46 | excalidraw: ranks follow the edges; a cycle does not loop; the same spec gives the same scene | Unit | [excalidraw-spec.test.mjs:46](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/excalidraw-spec.test.mjs#L46) |
-| 47 | excalidraw: an invalid spec is refused with the reasons | Unit | [excalidraw-spec.test.mjs:56](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/excalidraw-spec.test.mjs#L56) |
-| 48 | excalidraw: the fence is an excalidraw block with the scene JSON | Unit | [excalidraw-spec.test.mjs:67](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/excalidraw-spec.test.mjs#L67) |
-| 49 | Markdown headings get stable, unique anchors from visible text | Unit | [heading-anchors.test.ts:7](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/heading-anchors.test.ts#L7) |
-| 50 | heading IDs are independent of comment rendering and reset per document | Unit | [heading-anchors.test.ts:12](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/heading-anchors.test.ts#L12) |
-| 51 | HTML comments persist independently of source, follow a folder rename and reject invalid anchors | Unit | [html-comments.test.ts:11](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/html-comments.test.ts#L11) |
-| 52 | HTML comment colors, replies and edits survive reopening and moving without changing source or old comments | Unit | [html-comments.test.ts:29](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/html-comments.test.ts#L29) |
-| 53 | a link relative to the document leads to the file it names | Unit | [internal-links.test.ts:9](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L9) |
-| 54 | a project path works from any document, rooted or not (the note @ mention) | Unit | [internal-links.test.ts:15](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L15) |
-| 55 | a path through this project folder, as AIs write it, is cut at the project | Unit | [internal-links.test.ts:21](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L21) |
-| 56 | what is not a place of this project leads nowhere | Unit | [internal-links.test.ts:27](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L27) |
-| 57 | a link to another project is never resolved inside this one | Unit | [internal-links.test.ts:37](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L37) |
-| 58 | a missing file still resolves (to say it was not found), relative to the document first | Unit | [internal-links.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L42) |
-| 59 | anchors: a heading, a comment, a PDF page; # alone is the same document | Unit | [internal-links.test.ts:46](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L46) |
-| 60 | heading slugs follow GitHub: accents kept, punctuation dropped, repeats numbered | Unit | [internal-links.test.ts:55](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L55) |
-| 61 | hrefTo writes a link relative to the document, which resolveInternal reads back | Unit | [internal-links.test.ts:62](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L62) |
-| 62 | findPaths finds file-shaped words, not ordinary ones, without the closing period | Unit | [internal-links.test.ts:82](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/internal-links.test.ts#L82) |
-| 63 | a lazy module runs its import once and caches the module | Unit | [lazy-module.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/lazy-module.test.ts#L5) |
-| 64 | concurrent loads share the same import | Unit | [lazy-module.test.ts:16](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/lazy-module.test.ts#L16) |
-| 65 | a failed import is forgotten, so the next load tries again | Unit | [lazy-module.test.ts:26](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/lazy-module.test.ts#L26) |
-| 66 | warm starts the import early, does not run it again on load and swallows a failure | Unit | [lazy-module.test.ts:35](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/lazy-module.test.ts#L35) |
-| 67 | lazyHeavy imports at once only when the lazy switch is off (eager) | Unit | [lazy-module.test.ts:51](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/lazy-module.test.ts#L51) |
-| 68 | a comment marks its text and goes to the block at the end; any Markdown viewer hides both | Unit | [md-comments.test.ts:20](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-comments.test.ts#L20) |
-| 69 | replies, edits and deletes keep the file's own text | Unit | [md-comments.test.ts:36](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-comments.test.ts#L36) |
-| 70 | comment colors persist across edits and replies, with old comments unchanged | Unit | [md-comments.test.ts:53](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-comments.test.ts#L53) |
-| 71 | the formatted editor keeps a comment when the text around it changes | Unit | [md-comments.test.ts:64](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-comments.test.ts#L64) |
-| 72 | reading the comments of a text with a very long run of blank lines takes linear time and gives the same body as before | Unit | [md-comments.test.ts:80](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-comments.test.ts#L80) |
-| 73 | md-preserve: an edit rewrites only its stretch; Windows line endings and original spacing stay | Unit | [md-preserve.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-preserve.test.ts#L8) |
-| 74 | md-preserve: the file is split into the drawn text, its tail (blank lines, comment block) and its line ending | Unit | [md-preserve.test.ts:16](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-preserve.test.ts#L16) |
-| 75 | md-preserve: when the editor writes the file its own way, an edit rewrites only the blocks it touched | Unit | [md-preserve.test.ts:25](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-preserve.test.ts#L25) |
-| 76 | md-preserve: blocks kept with Windows line endings; added at the end, the file stays whole | Unit | [md-preserve.test.ts:35](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-preserve.test.ts#L35) |
-| 77 | md-raw: the formatted editor writes ${name} back exactly as it was | Unit | [md-raw.test.ts:30](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-raw.test.ts#L30) |
-| 78 | md-raw: <br> in a table cell and a reference definition keep every word and their own text | Unit | [md-raw.test.ts:35](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-raw.test.ts#L35) |
-| 79 | md-raw: a block the editor would lose words of is shielded and comes back unchanged | Unit | [md-raw.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-raw.test.ts#L42) |
-| 80 | md-raw: editing one paragraph of an AI file rewrites only that paragraph | Unit | [md-raw.test.ts:52](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/md-raw.test.ts#L52) |
-| 81 | Word preview keeps run fonts, sizes, colors and paragraph alignment; a text edit keeps other styles and parts | Unit | [office-editor.test.ts:27](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L27) |
-| 82 | Word edits preserve the text when deletions cross runs, when inserting at their boundary, and when the paragraph is empty | Unit | [office-editor.test.ts:40](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L40) |
-| 83 | Word comments are native package parts with an anchor and can be removed without changing the text | Unit | [office-editor.test.ts:48](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L48) |
-| 84 | Word selection comments keep exact native ranges across styled runs, overlapping comments and later text edits | Unit | [office-editor.test.ts:60](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L60) |
-| 85 | Word selection comments preserve line breaks, tabs, XML entities and non-text run content, and reject invalid ranges | Unit | [office-editor.test.ts:79](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L79) |
-| 86 | a paragraph can be marked and a new paragraph can be added after it | Unit | [office-editor.test.ts:93](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L93) |
-| 87 | Word and spreadsheet comments keep a color and replies with the native text | Unit | [office-editor.test.ts:104](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L104) |
-| 88 | Word fields and tracked changes cannot be flattened by an edit; XML entities never expand | Unit | [office-editor.test.ts:125](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L125) |
-| 89 | spreadsheet preview reads fonts and fills; editing a value preserves styles, other cells and sheets | Unit | [office-editor.test.ts:132](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L132) |
-| 90 | spreadsheet notes are native comments and VML, with one note per cell and no sidecar | Unit | [office-editor.test.ts:142](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L142) |
-| 91 | spreadsheet edits add missing cells and formulas in place and request recalculation, without changing the style part | Unit | [office-editor.test.ts:155](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L155) |
-| 92 | Office service refuses stale writes and paths outside the active project | Integration | [office-editor.test.ts:164](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L164) |
-| 93 | protected and signed Office packages cannot be changed | Unit | [office-editor.test.ts:183](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L183) |
-| 94 | opening a legacy document converts once and the next open uses that copy | Unit | [office-editor.test.ts:198](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L198) |
-| 95 | legacy conversion preserves the original and refuses to overwrite an existing destination | Integration | [office-editor.test.ts:220](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-editor.test.ts#L220) |
-| 96 | Word and Excel open edited packages with native comments and convert real legacy copies | Integration | [office-native.test.ts:17](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/office-native.test.ts#L17) |
-| 97 | parse worker: the worker parses a Word file and a spreadsheet exactly as the inline parse does | Unit | [parse-worker.test.ts:39](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L39) |
-| 98 | parse worker: a corrupt file is the file's error, thrown as it is and not parsed twice | Unit | [parse-worker.test.ts:52](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L52) |
-| 99 | parse worker: a worker that cannot start, crashes, answers garbage or never answers falls back to the inline parse | Unit | [parse-worker.test.ts:62](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L62) |
-| 100 | parse worker: no answer in time ends the worker and parses inline; after repeated failures the worker is not tried again | Unit | [parse-worker.test.ts:87](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L87) |
-| 101 | parse worker: an idle worker is ended and the next file starts a new one | Unit | [parse-worker.test.ts:98](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L98) |
-| 102 | parse worker: files wait their turn and each gets its own answer | Unit | [parse-worker.test.ts:110](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L110) |
-| 103 | parse worker: a big file does not block the event loop (inline does) | Unit | [parse-worker.test.ts:121](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/parse-worker.test.ts#L121) |
+| 1 | highlighting a line keeps every character and marks the words | Unit | [code-highlight.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/code-highlight.test.ts#L5) |
+| 2 | bash colors the command, a quoted text, a comment and a symbol | Unit | [code-highlight.test.ts:12](https://github.com/Orsi88/moki/blob/main/tests/code-highlight.test.ts#L12) |
+| 3 | sql keywords match in either case | Unit | [code-highlight.test.ts:23](https://github.com/Orsi88/moki/blob/main/tests/code-highlight.test.ts#L23) |
+| 4 | html tags and css comments take a color and the text still joins | Unit | [code-highlight.test.ts:29](https://github.com/Orsi88/moki/blob/main/tests/code-highlight.test.ts#L29) |
+| 5 | a string and a python comment are marked and the text still joins | Unit | [code-highlight.test.ts:39](https://github.com/Orsi88/moki/blob/main/tests/code-highlight.test.ts#L39) |
+| 6 | a debouncer runs once, after the last call of a burst | Unit | [debounce.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/debounce.test.ts#L5) |
+| 7 | flush runs the pending call at once, only once, and does nothing when nothing is pending | Unit | [debounce.test.ts:22](https://github.com/Orsi88/moki/blob/main/tests/debounce.test.ts#L22) |
+| 8 | cancel drops the pending call, and a later call works again | Unit | [debounce.test.ts:38](https://github.com/Orsi88/moki/blob/main/tests/debounce.test.ts#L38) |
+| 9 | flushEdits flushes every registered editor until it unregisters | Unit | [debounce.test.ts:54](https://github.com/Orsi88/moki/blob/main/tests/debounce.test.ts#L54) |
+| 10 | markdown tables draw merged cells (<< and ^^) as one cell | Unit | [desktop.test.ts:2652](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2652) |
+| 11 | markdown rendering escapes HTML and attribute injection | Unit | [desktop.test.ts:2658](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2658) |
+| 12 | markdown relative images are embedded from inside the project only | Unit | [desktop.test.ts:2666](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2666) |
+| 13 | docx extraction keeps headings, lists and tables | Unit | [desktop.test.ts:2684](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2684) |
+| 14 | docx extraction keeps formatting, numbered lists, links, notes, comments and images | Unit | [desktop.test.ts:2695](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2695) |
+| 15 | spreadsheet number formats show values as the spreadsheet programs do | Unit | [desktop.test.ts:2729](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2729) |
+| 16 | a stored diagram is a hit, an unknown one a miss | Unit | [diagram-cache.test.ts:6](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L6) |
+| 17 | language, theme and source make different keys and never share a drawing | Unit | [diagram-cache.test.ts:14](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L14) |
+| 18 | the entry limit drops the least recently used diagram | Unit | [diagram-cache.test.ts:30](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L30) |
+| 19 | the byte limit drops old diagrams, and one that cannot fit is not stored | Unit | [diagram-cache.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L42) |
+| 20 | a hit is served under the id of the new render | Unit | [diagram-cache.test.ts:60](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L60) |
+| 21 | mounting the same diagrams again does not call the renderer | Unit | [diagram-cache.test.ts:82](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L82) |
+| 22 | another theme, an edited source and a failed render are drawn again | Unit | [diagram-cache.test.ts:99](https://github.com/Orsi88/moki/blob/main/tests/diagram-cache.test.ts#L99) |
+| 23 | a closed drawing or diagram folds out of the text and joins back | Unit | [diagram-source.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/diagram-source.test.ts#L5) |
+| 24 | an embedded image stays a picture and joins back to the same markdown | Unit | [diagram-source.test.ts:12](https://github.com/Orsi88/moki/blob/main/tests/diagram-source.test.ts#L12) |
+| 25 | the viewer height stays on the fence line and survives an edit | Unit | [diagram-source.test.ts:19](https://github.com/Orsi88/moki/blob/main/tests/diagram-source.test.ts#L19) |
+| 26 | a diagram fence is taken only from the start of the text | Unit | [diagram-source.test.ts:32](https://github.com/Orsi88/moki/blob/main/tests/diagram-source.test.ts#L32) |
+| 27 | an unfinished fence and any other code fence stay in the text | Unit | [diagram-source.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/diagram-source.test.ts#L42) |
+| 28 | replacing one drawing leaves the other diagram alone | Unit | [diagrams.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L8) |
+| 29 | a drawing is drawn while the diagram under it is still loading | Unit | [diagrams.test.ts:21](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L21) |
+| 30 | a diagram that fails to load does not hide the drawing | Unit | [diagrams.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L42) |
+| 31 | one diagram that cannot be drawn leaves the drawing | Unit | [diagrams.test.ts:56](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L56) |
+| 32 | a drawing that cannot be drawn does not stop the diagram | Unit | [diagrams.test.ts:70](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L70) |
+| 33 | a note with only a drawing never loads Mermaid | Unit | [diagrams.test.ts:84](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L84) |
+| 34 | a diagram picture replaces only the block that was drawn | Unit | [diagrams.test.ts:96](https://github.com/Orsi88/moki/blob/main/tests/diagrams.test.ts#L96) |
+| 35 | doc-check: a clean document has no problems | Unit | [doc-check.test.mjs:7](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L7) |
+| 36 | doc-check: what Moki shows wrongly is an error (callouts, HTML, links to headings) | Unit | [doc-check.test.mjs:17](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L17) |
+| 37 | doc-check: headings skip a level or repeat the title; text inside code blocks is ignored | Unit | [doc-check.test.mjs:22](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L22) |
+| 38 | doc-check: tables need a separator and the same number of cells; wide tables warn | Unit | [doc-check.test.mjs:27](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L27) |
+| 39 | doc-check: Mermaid blocks name their type, have no HTML or click, and stay small | Unit | [doc-check.test.mjs:35](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L35) |
+| 40 | doc-check: Excalidraw blocks hold a scene; an unclosed block is an error | Unit | [doc-check.test.mjs:43](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L43) |
+| 41 | doc-check: cited sources need a bibliography row; local links and images must exist | Unit | [doc-check.test.mjs:50](https://github.com/Orsi88/moki/blob/main/tests/doc-check.test.mjs#L50) |
+| 42 | doc-render: renders always go to the temporary folder of the document's project, never next to it | Unit | [doc-render.test.mjs:10](https://github.com/Orsi88/moki/blob/main/tests/doc-render.test.mjs#L10) |
+| 43 | doc-render: --clean removes only the renders of that file | Unit | [doc-render.test.mjs:24](https://github.com/Orsi88/moki/blob/main/tests/doc-render.test.mjs#L24) |
+| 44 | excalidraw: a spec becomes a scene Moki accepts (type excalidraw, elements list) | Unit | [excalidraw-spec.test.mjs:19](https://github.com/Orsi88/moki/blob/main/tests/excalidraw-spec.test.mjs#L19) |
+| 45 | excalidraw: labels are bound to their shapes and arrows to both ends | Unit | [excalidraw-spec.test.mjs:28](https://github.com/Orsi88/moki/blob/main/tests/excalidraw-spec.test.mjs#L28) |
+| 46 | excalidraw: ranks follow the edges; a cycle does not loop; the same spec gives the same scene | Unit | [excalidraw-spec.test.mjs:46](https://github.com/Orsi88/moki/blob/main/tests/excalidraw-spec.test.mjs#L46) |
+| 47 | excalidraw: an invalid spec is refused with the reasons | Unit | [excalidraw-spec.test.mjs:56](https://github.com/Orsi88/moki/blob/main/tests/excalidraw-spec.test.mjs#L56) |
+| 48 | excalidraw: the fence is an excalidraw block with the scene JSON | Unit | [excalidraw-spec.test.mjs:67](https://github.com/Orsi88/moki/blob/main/tests/excalidraw-spec.test.mjs#L67) |
+| 49 | Markdown headings get stable, unique anchors from visible text | Unit | [heading-anchors.test.ts:7](https://github.com/Orsi88/moki/blob/main/tests/heading-anchors.test.ts#L7) |
+| 50 | heading IDs are independent of comment rendering and reset per document | Unit | [heading-anchors.test.ts:12](https://github.com/Orsi88/moki/blob/main/tests/heading-anchors.test.ts#L12) |
+| 51 | HTML comments persist independently of source, follow a folder rename and reject invalid anchors | Unit | [html-comments.test.ts:11](https://github.com/Orsi88/moki/blob/main/tests/html-comments.test.ts#L11) |
+| 52 | HTML comment colors, replies and edits survive reopening and moving without changing source or old comments | Unit | [html-comments.test.ts:29](https://github.com/Orsi88/moki/blob/main/tests/html-comments.test.ts#L29) |
+| 53 | a link relative to the document leads to the file it names | Unit | [internal-links.test.ts:9](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L9) |
+| 54 | a project path works from any document, rooted or not (the note @ mention) | Unit | [internal-links.test.ts:15](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L15) |
+| 55 | a path through this project folder, as AIs write it, is cut at the project | Unit | [internal-links.test.ts:21](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L21) |
+| 56 | what is not a place of this project leads nowhere | Unit | [internal-links.test.ts:27](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L27) |
+| 57 | a link to another project is never resolved inside this one | Unit | [internal-links.test.ts:37](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L37) |
+| 58 | a missing file still resolves (to say it was not found), relative to the document first | Unit | [internal-links.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L42) |
+| 59 | anchors: a heading, a comment, a PDF page; # alone is the same document | Unit | [internal-links.test.ts:46](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L46) |
+| 60 | heading slugs follow GitHub: accents kept, punctuation dropped, repeats numbered | Unit | [internal-links.test.ts:55](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L55) |
+| 61 | hrefTo writes a link relative to the document, which resolveInternal reads back | Unit | [internal-links.test.ts:62](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L62) |
+| 62 | findPaths finds file-shaped words, not ordinary ones, without the closing period | Unit | [internal-links.test.ts:82](https://github.com/Orsi88/moki/blob/main/tests/internal-links.test.ts#L82) |
+| 63 | a lazy module runs its import once and caches the module | Unit | [lazy-module.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/lazy-module.test.ts#L5) |
+| 64 | concurrent loads share the same import | Unit | [lazy-module.test.ts:16](https://github.com/Orsi88/moki/blob/main/tests/lazy-module.test.ts#L16) |
+| 65 | a failed import is forgotten, so the next load tries again | Unit | [lazy-module.test.ts:26](https://github.com/Orsi88/moki/blob/main/tests/lazy-module.test.ts#L26) |
+| 66 | warm starts the import early, does not run it again on load and swallows a failure | Unit | [lazy-module.test.ts:35](https://github.com/Orsi88/moki/blob/main/tests/lazy-module.test.ts#L35) |
+| 67 | lazyHeavy imports at once only when the lazy switch is off (eager) | Unit | [lazy-module.test.ts:51](https://github.com/Orsi88/moki/blob/main/tests/lazy-module.test.ts#L51) |
+| 68 | a comment marks its text and goes to the block at the end; any Markdown viewer hides both | Unit | [md-comments.test.ts:20](https://github.com/Orsi88/moki/blob/main/tests/md-comments.test.ts#L20) |
+| 69 | replies, edits and deletes keep the file's own text | Unit | [md-comments.test.ts:36](https://github.com/Orsi88/moki/blob/main/tests/md-comments.test.ts#L36) |
+| 70 | comment colors persist across edits and replies, with old comments unchanged | Unit | [md-comments.test.ts:53](https://github.com/Orsi88/moki/blob/main/tests/md-comments.test.ts#L53) |
+| 71 | the formatted editor keeps a comment when the text around it changes | Unit | [md-comments.test.ts:64](https://github.com/Orsi88/moki/blob/main/tests/md-comments.test.ts#L64) |
+| 72 | reading the comments of a text with a very long run of blank lines takes linear time and gives the same body as before | Unit | [md-comments.test.ts:80](https://github.com/Orsi88/moki/blob/main/tests/md-comments.test.ts#L80) |
+| 73 | md-preserve: an edit rewrites only its stretch; Windows line endings and original spacing stay | Unit | [md-preserve.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/md-preserve.test.ts#L8) |
+| 74 | md-preserve: the file is split into the drawn text, its tail (blank lines, comment block) and its line ending | Unit | [md-preserve.test.ts:16](https://github.com/Orsi88/moki/blob/main/tests/md-preserve.test.ts#L16) |
+| 75 | md-preserve: when the editor writes the file its own way, an edit rewrites only the blocks it touched | Unit | [md-preserve.test.ts:25](https://github.com/Orsi88/moki/blob/main/tests/md-preserve.test.ts#L25) |
+| 76 | md-preserve: blocks kept with Windows line endings; added at the end, the file stays whole | Unit | [md-preserve.test.ts:35](https://github.com/Orsi88/moki/blob/main/tests/md-preserve.test.ts#L35) |
+| 77 | md-raw: the formatted editor writes ${name} back exactly as it was | Unit | [md-raw.test.ts:30](https://github.com/Orsi88/moki/blob/main/tests/md-raw.test.ts#L30) |
+| 78 | md-raw: <br> in a table cell and a reference definition keep every word and their own text | Unit | [md-raw.test.ts:35](https://github.com/Orsi88/moki/blob/main/tests/md-raw.test.ts#L35) |
+| 79 | md-raw: a block the editor would lose words of is shielded and comes back unchanged | Unit | [md-raw.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/md-raw.test.ts#L42) |
+| 80 | md-raw: editing one paragraph of an AI file rewrites only that paragraph | Unit | [md-raw.test.ts:52](https://github.com/Orsi88/moki/blob/main/tests/md-raw.test.ts#L52) |
+| 81 | Word preview keeps run fonts, sizes, colors and paragraph alignment; a text edit keeps other styles and parts | Unit | [office-editor.test.ts:27](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L27) |
+| 82 | Word edits preserve the text when deletions cross runs, when inserting at their boundary, and when the paragraph is empty | Unit | [office-editor.test.ts:40](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L40) |
+| 83 | Word comments are native package parts with an anchor and can be removed without changing the text | Unit | [office-editor.test.ts:48](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L48) |
+| 84 | Word selection comments keep exact native ranges across styled runs, overlapping comments and later text edits | Unit | [office-editor.test.ts:60](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L60) |
+| 85 | Word selection comments preserve line breaks, tabs, XML entities and non-text run content, and reject invalid ranges | Unit | [office-editor.test.ts:79](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L79) |
+| 86 | a paragraph can be marked and a new paragraph can be added after it | Unit | [office-editor.test.ts:93](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L93) |
+| 87 | Word and spreadsheet comments keep a color and replies with the native text | Unit | [office-editor.test.ts:104](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L104) |
+| 88 | Word fields and tracked changes cannot be flattened by an edit; XML entities never expand | Unit | [office-editor.test.ts:125](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L125) |
+| 89 | spreadsheet preview reads fonts and fills; editing a value preserves styles, other cells and sheets | Unit | [office-editor.test.ts:132](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L132) |
+| 90 | spreadsheet notes are native comments and VML, with one note per cell and no sidecar | Unit | [office-editor.test.ts:142](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L142) |
+| 91 | spreadsheet edits add missing cells and formulas in place and request recalculation, without changing the style part | Unit | [office-editor.test.ts:155](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L155) |
+| 92 | Office service refuses stale writes and paths outside the active project | Integration | [office-editor.test.ts:164](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L164) |
+| 93 | protected and signed Office packages cannot be changed | Unit | [office-editor.test.ts:183](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L183) |
+| 94 | opening a legacy document converts once and the next open uses that copy | Unit | [office-editor.test.ts:198](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L198) |
+| 95 | legacy conversion preserves the original and refuses to overwrite an existing destination | Integration | [office-editor.test.ts:220](https://github.com/Orsi88/moki/blob/main/tests/office-editor.test.ts#L220) |
+| 96 | Word and Excel open edited packages with native comments and convert real legacy copies | Integration | [office-native.test.ts:17](https://github.com/Orsi88/moki/blob/main/tests/office-native.test.ts#L17) |
+| 97 | parse worker: the worker parses a Word file and a spreadsheet exactly as the inline parse does | Unit | [parse-worker.test.ts:39](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L39) |
+| 98 | parse worker: a corrupt file is the file's error, thrown as it is and not parsed twice | Unit | [parse-worker.test.ts:52](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L52) |
+| 99 | parse worker: a worker that cannot start, crashes, answers garbage or never answers falls back to the inline parse | Unit | [parse-worker.test.ts:62](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L62) |
+| 100 | parse worker: no answer in time ends the worker and parses inline; after repeated failures the worker is not tried again | Unit | [parse-worker.test.ts:87](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L87) |
+| 101 | parse worker: an idle worker is ended and the next file starts a new one | Unit | [parse-worker.test.ts:98](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L98) |
+| 102 | parse worker: files wait their turn and each gets its own answer | Unit | [parse-worker.test.ts:110](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L110) |
+| 103 | parse worker: a big file does not block the event loop (inline does) | Unit | [parse-worker.test.ts:121](https://github.com/Orsi88/moki/blob/main/tests/parse-worker.test.ts#L121) |
 
 ### Search
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | search: projects by name, files by name and text, filters by tag | Integration | [desktop.test.ts:2986](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2986) |
-| 2 | expanded search: prefixes distinguish projects, file names and contents | Integration | [desktop.test.ts:3016](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3016) |
-| 3 | extracted text is reused only for the same version of the file | Unit | [search-cache.test.ts:6](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/search-cache.test.ts#L6) |
-| 4 | the least recently used text leaves first when the limit is passed | Unit | [search-cache.test.ts:13](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/search-cache.test.ts#L13) |
-| 5 | expanded search: finds by name and content, reads a PDF, does not follow symlinks | Integration | [search.test.ts:11](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/search.test.ts#L11) |
-| 6 | search: file size limit is kept (at the limit, above it) | Integration | [search.test.ts:40](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/search.test.ts#L40) |
-| 7 | search: the event loop is not held while many files are read | Integration | [search.test.ts:62](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/search.test.ts#L62) |
-| 8 | search: the yielder gives the event loop a turn only after its slice of work | Integration | [search.test.ts:85](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/search.test.ts#L85) |
+| 1 | search: projects by name, files by name and text, filters by tag | Integration | [desktop.test.ts:2986](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2986) |
+| 2 | expanded search: prefixes distinguish projects, file names and contents | Integration | [desktop.test.ts:3016](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3016) |
+| 3 | extracted text is reused only for the same version of the file | Unit | [search-cache.test.ts:6](https://github.com/Orsi88/moki/blob/main/tests/search-cache.test.ts#L6) |
+| 4 | the least recently used text leaves first when the limit is passed | Unit | [search-cache.test.ts:13](https://github.com/Orsi88/moki/blob/main/tests/search-cache.test.ts#L13) |
+| 5 | expanded search: finds by name and content, reads a PDF, does not follow symlinks | Integration | [search.test.ts:11](https://github.com/Orsi88/moki/blob/main/tests/search.test.ts#L11) |
+| 6 | search: file size limit is kept (at the limit, above it) | Integration | [search.test.ts:40](https://github.com/Orsi88/moki/blob/main/tests/search.test.ts#L40) |
+| 7 | search: the event loop is not held while many files are read | Integration | [search.test.ts:62](https://github.com/Orsi88/moki/blob/main/tests/search.test.ts#L62) |
+| 8 | search: the yielder gives the event loop a turn only after its slice of work | Integration | [search.test.ts:85](https://github.com/Orsi88/moki/blob/main/tests/search.test.ts#L85) |
 
 ### Workspaces
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | workspaces: each one has its own projects; requests name a workspace outside the default | Integration | [desktop.test.ts:2939](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2939) |
-| 2 | an open tab is read again only when its file size or modification time changed | Unit | [tab-refresh.test.ts:6](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-refresh.test.ts#L6) |
-| 3 | a tab without a known stamp, or a file missing from the tree, is read again (the safe side) | Unit | [tab-refresh.test.ts:13](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-refresh.test.ts#L13) |
-| 4 | an image or PDF tab takes its stamp from its content, any other tab from the tree stamp it kept | Unit | [tab-refresh.test.ts:20](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-refresh.test.ts#L20) |
-| 5 | a PDF tab keeps no bytes: its stamp is the size and time of the stat taken before its URL was granted | Unit | [tab-refresh.test.ts:30](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-refresh.test.ts#L30) |
-| 6 | throttle calls at once, then collapses a burst into one call at the end of the window | Unit | [tab-refresh.test.ts:39](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-refresh.test.ts#L39) |
+| 1 | workspaces: each one has its own projects; requests name a workspace outside the default | Integration | [desktop.test.ts:2939](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2939) |
+| 2 | an open tab is read again only when its file size or modification time changed | Unit | [tab-refresh.test.ts:6](https://github.com/Orsi88/moki/blob/main/tests/tab-refresh.test.ts#L6) |
+| 3 | a tab without a known stamp, or a file missing from the tree, is read again (the safe side) | Unit | [tab-refresh.test.ts:13](https://github.com/Orsi88/moki/blob/main/tests/tab-refresh.test.ts#L13) |
+| 4 | an image or PDF tab takes its stamp from its content, any other tab from the tree stamp it kept | Unit | [tab-refresh.test.ts:20](https://github.com/Orsi88/moki/blob/main/tests/tab-refresh.test.ts#L20) |
+| 5 | a PDF tab keeps no bytes: its stamp is the size and time of the stat taken before its URL was granted | Unit | [tab-refresh.test.ts:30](https://github.com/Orsi88/moki/blob/main/tests/tab-refresh.test.ts#L30) |
+| 6 | throttle calls at once, then collapses a burst into one call at the end of the window | Unit | [tab-refresh.test.ts:39](https://github.com/Orsi88/moki/blob/main/tests/tab-refresh.test.ts#L39) |
 
 ### Tabs and views
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | each terminal opens its own group, with its own color; a file opened by hand joins the focused view's group | Unit | [tab-groups.test.ts:10](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L10) |
-| 2 | a deliverable opens in its terminal's group without taking the screen, marked new until seen | Unit | [tab-groups.test.ts:23](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L23) |
-| 3 | split: the same group in two views (terminal \| file), or another group in each | Unit | [tab-groups.test.ts:35](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L35) |
-| 4 | dragging a terminal into a view of another group takes its group along; a file joins the view's group | Unit | [tab-groups.test.ts:59](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L59) |
-| 5 | groups: rename, color, move a file by hand, new group; closing tabs and dropping an empty group | Unit | [tab-groups.test.ts:72](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L72) |
-| 6 | closing the active tab shows its neighbour; a renamed file keeps its place | Unit | [tab-groups.test.ts:91](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L91) |
-| 7 | a saved board comes back checked, and loses what no longer exists | Unit | [tab-groups.test.ts:103](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tab-groups.test.ts#L103) |
-| 8 | view state preserves tab order, active file and scroll without crossing workspace/project boundaries | Unit | [workspace-view-state.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/workspace-view-state.test.ts#L42) |
-| 9 | malformed or newer storage and unavailable localStorage safely fall back to empty tabs | Unit | [workspace-view-state.test.ts:52](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/workspace-view-state.test.ts#L52) |
-| 10 | invalid paths and duplicate tabs are discarded, scroll is bounded and a missing active tab falls back | Unit | [workspace-view-state.test.ts:63](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/workspace-view-state.test.ts#L63) |
-| 11 | only view metadata is written: no content, drafts or stale fields are persisted | Unit | [workspace-view-state.test.ts:82](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/workspace-view-state.test.ts#L82) |
+| 1 | each terminal opens its own group, with its own color; a file opened by hand joins the focused view's group | Unit | [tab-groups.test.ts:10](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L10) |
+| 2 | a deliverable opens in its terminal's group without taking the screen, marked new until seen | Unit | [tab-groups.test.ts:23](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L23) |
+| 3 | split: the same group in two views (terminal \| file), or another group in each | Unit | [tab-groups.test.ts:35](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L35) |
+| 4 | dragging a terminal into a view of another group takes its group along; a file joins the view's group | Unit | [tab-groups.test.ts:59](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L59) |
+| 5 | groups: rename, color, move a file by hand, new group; closing tabs and dropping an empty group | Unit | [tab-groups.test.ts:72](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L72) |
+| 6 | closing the active tab shows its neighbour; a renamed file keeps its place | Unit | [tab-groups.test.ts:91](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L91) |
+| 7 | a saved board comes back checked, and loses what no longer exists | Unit | [tab-groups.test.ts:103](https://github.com/Orsi88/moki/blob/main/tests/tab-groups.test.ts#L103) |
+| 8 | view state preserves tab order, active file and scroll without crossing workspace/project boundaries | Unit | [workspace-view-state.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/workspace-view-state.test.ts#L42) |
+| 9 | malformed or newer storage and unavailable localStorage safely fall back to empty tabs | Unit | [workspace-view-state.test.ts:52](https://github.com/Orsi88/moki/blob/main/tests/workspace-view-state.test.ts#L52) |
+| 10 | invalid paths and duplicate tabs are discarded, scroll is bounded and a missing active tab falls back | Unit | [workspace-view-state.test.ts:63](https://github.com/Orsi88/moki/blob/main/tests/workspace-view-state.test.ts#L63) |
+| 11 | only view metadata is written: no content, drafts or stale fields are persisted | Unit | [workspace-view-state.test.ts:82](https://github.com/Orsi88/moki/blob/main/tests/workspace-view-state.test.ts#L82) |
 
 ### Theme
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | theme settings keep the Moki palette and the CLI/document modes independent | Unit | [theme.test.ts:46](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/theme.test.ts#L46) |
-| 2 | the old Moki theme preference is migrated and other settings use their safe defaults | Unit | [theme.test.ts:54](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/theme.test.ts#L54) |
-| 3 | already-open windows follow theme changes from another window, including reset | Unit | [theme.test.ts:60](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/theme.test.ts#L60) |
+| 1 | theme settings keep the Moki palette and the CLI/document modes independent | Unit | [theme.test.ts:46](https://github.com/Orsi88/moki/blob/main/tests/theme.test.ts#L46) |
+| 2 | the old Moki theme preference is migrated and other settings use their safe defaults | Unit | [theme.test.ts:54](https://github.com/Orsi88/moki/blob/main/tests/theme.test.ts#L54) |
+| 3 | already-open windows follow theme changes from another window, including reset | Unit | [theme.test.ts:60](https://github.com/Orsi88/moki/blob/main/tests/theme.test.ts#L60) |
 
 ### Dialogs
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | confirmations wait for an explicit decision and cancellation does not run the action | Unit | [dialogs.test.ts:11](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/dialogs.test.ts#L11) |
-| 2 | accepting one confirmation resolves it once, without accepting the next queued request | Unit | [dialogs.test.ts:27](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/dialogs.test.ts#L27) |
-| 3 | a notice is queued like a confirmation, and its message stays plain text | Unit | [dialogs.test.ts:44](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/dialogs.test.ts#L44) |
-| 4 | subscribers see queue changes and stop receiving them after unsubscribe | Unit | [dialogs.test.ts:55](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/dialogs.test.ts#L55) |
+| 1 | confirmations wait for an explicit decision and cancellation does not run the action | Unit | [dialogs.test.ts:11](https://github.com/Orsi88/moki/blob/main/tests/dialogs.test.ts#L11) |
+| 2 | accepting one confirmation resolves it once, without accepting the next queued request | Unit | [dialogs.test.ts:27](https://github.com/Orsi88/moki/blob/main/tests/dialogs.test.ts#L27) |
+| 3 | a notice is queued like a confirmation, and its message stays plain text | Unit | [dialogs.test.ts:44](https://github.com/Orsi88/moki/blob/main/tests/dialogs.test.ts#L44) |
+| 4 | subscribers see queue changes and stop receiving them after unsubscribe | Unit | [dialogs.test.ts:55](https://github.com/Orsi88/moki/blob/main/tests/dialogs.test.ts#L55) |
 
 ### Tags
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | tags share context between projects; launch lists it and applies exclusions | Integration | [desktop.test.ts:892](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L892) |
-| 2 | one rule: no tag = every project; the project's own tag; a shared tag | Unit | [tags.test.ts:39](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tags.test.ts#L39) |
-| 3 | agents: the old per-project lists become tags, each project keeps exactly what it had | Unit | [tags.test.ts:46](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tags.test.ts#L46) |
-| 4 | templates: the old styles become a list; each project uses its default, else the one without tags | Unit | [tags.test.ts:67](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tags.test.ts#L67) |
-| 5 | a base file: kept next to its template, never the look, replaced in place and removed with it | Unit | [tags.test.ts:97](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tags.test.ts#L97) |
-| 6 | seen from one project: how an item reaches it, and turning it on or off there through the project's own tag | Unit | [tags.test.ts:123](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tags.test.ts#L123) |
+| 1 | tags share context between projects; launch lists it and applies exclusions | Integration | [desktop.test.ts:892](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L892) |
+| 2 | one rule: no tag = every project; the project's own tag; a shared tag | Unit | [tags.test.ts:39](https://github.com/Orsi88/moki/blob/main/tests/tags.test.ts#L39) |
+| 3 | agents: the old per-project lists become tags, each project keeps exactly what it had | Unit | [tags.test.ts:46](https://github.com/Orsi88/moki/blob/main/tests/tags.test.ts#L46) |
+| 4 | templates: the old styles become a list; each project uses its default, else the one without tags | Unit | [tags.test.ts:67](https://github.com/Orsi88/moki/blob/main/tests/tags.test.ts#L67) |
+| 5 | a base file: kept next to its template, never the look, replaced in place and removed with it | Unit | [tags.test.ts:97](https://github.com/Orsi88/moki/blob/main/tests/tags.test.ts#L97) |
+| 6 | seen from one project: how an item reaches it, and turning it on or off there through the project's own tag | Unit | [tags.test.ts:123](https://github.com/Orsi88/moki/blob/main/tests/tags.test.ts#L123) |
 
 ### Launching AI tools
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | no default switch is on in this release, and none may turn the GPU off | Unit | [chromium-switches.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L8) |
-| 2 | without QA_ELECTRON_ARGS nothing is applied, so the GPU is left on | Unit | [chromium-switches.test.ts:14](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L14) |
-| 3 | main.ts never turns the GPU off on its own | Unit | [chromium-switches.test.ts:19](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L19) |
-| 4 | with the shipped (empty) defaults nothing is applied unless the user asks, exactly as QA_ELECTRON_ARGS alone | Unit | [chromium-switches.test.ts:24](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L24) |
-| 5 | defaults are applied, and the user adds switches with other names | Unit | [chromium-switches.test.ts:38](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L38) |
-| 6 | the value of the user overrides the default with the same name, one entry per name | Unit | [chromium-switches.test.ts:44](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L44) |
-| 7 | QA_NO_DEFAULT_SWITCHES=1, or a QA_ELECTRON_ARGS that exists but is blank, turns the defaults off | Unit | [chromium-switches.test.ts:49](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L49) |
-| 8 | a default that is not allowed is rejected and reported, never applied | Unit | [chromium-switches.test.ts:63](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L63) |
-| 9 | --in-process-gpu is allowed; --disable-gpu-compositing and --no-sandbox are not | Unit | [chromium-switches.test.ts:71](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L71) |
-| 10 | the QA_PERF line lists what was applied and whether the defaults were on | Unit | [chromium-switches.test.ts:77](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/chromium-switches.test.ts#L77) |
-| 11 | launch validates every choice against fixed lists | Integration | [desktop.test.ts:635](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L635) |
-| 12 | calling into a terminal uses the validated launch request without launching another tool | Integration | [desktop.test.ts:682](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L682) |
-| 13 | launch builds the request; Word files are extracted | Integration | [desktop.test.ts:879](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L879) |
-| 14 | plugins per project: caveman is saved in project.json and reaches only that project's launches | Integration | [desktop.test.ts:1560](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1560) |
-| 15 | non-ASCII prompts reach Windows tools through a UTF-8 request file | Integration | [desktop.test.ts:2522](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2522) |
-| 16 | app plugins load only in app sessions: Claude by folder, Codex as one line of instructions *(skipped on Windows)* | Integration | [desktop.test.ts:2533](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2533) |
-| 17 | launcher keeps user text out of any shell command line | Unit | [desktop.test.ts:2564](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2564) |
-| 18 | install plans: fixed vendor commands per system for every terminal AI; editors are downloaded, not installed | Integration | [desktop.test.ts:2572](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2572) |
-| 19 | a missing installable tool opens run-tool in the tab; the request carries the tool and one prompt argument *(skipped on Windows)* | Integration | [desktop.test.ts:2589](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2589) |
-| 20 | run-tool: a missing tool shows the instructions and asks; anything but y installs nothing *(skipped on Windows)* | Integration | [desktop.test.ts:2615](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2615) |
-| 21 | terminal tabs start only the chosen tool, in the framework root, with the prompt as one argument *(skipped on Windows)* | Integration | [desktop.test.ts:2631](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2631) |
-| 22 | QA_ELECTRON_ARGS: unset, empty or blank applies nothing | Unit | [electron-args.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L5) |
-| 23 | QA_ELECTRON_ARGS: allowed switches are returned without the leading dashes, with extra spaces ignored | Unit | [electron-args.test.ts:9](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L9) |
-| 24 | QA_ELECTRON_ARGS: switches with a value keep it, including a value that has its own = (--js-flags) | Unit | [electron-args.test.ts:15](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L15) |
-| 25 | QA_ELECTRON_ARGS: --in-process-gpu is allowed without a value, and not with one | Unit | [electron-args.test.ts:25](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L25) |
-| 26 | QA_ELECTRON_ARGS: an injected unsafe switch is dropped and reported while the allowed one stays | Unit | [electron-args.test.ts:30](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L30) |
-| 27 | QA_ELECTRON_ARGS: a token without -- is rejected | Unit | [electron-args.test.ts:38](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L38) |
-| 28 | QA_ELECTRON_ARGS: a value-less or valued mismatch, an empty value and an unsafe value are rejected | Unit | [electron-args.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L42) |
-| 29 | QA_ELECTRON_ARGS: a token over the size limit and tokens past the count limit are rejected | Unit | [electron-args.test.ts:47](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/electron-args.test.ts#L47) |
-| 30 | terminal-drop: paths are typed as a terminal types dropped files, quoted when needed, with a space after | Unit | [terminal-drop.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminal-drop.test.ts#L5) |
-| 31 | terminal-drop: Codex receives an image path as a paste; Claude still receives it typed | Unit | [terminal-drop.test.ts:13](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminal-drop.test.ts#L13) |
-| 32 | terminal-drop: only a paste with images and no text is taken as images | Unit | [terminal-drop.test.ts:23](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminal-drop.test.ts#L23) |
-| 33 | terminal links span wrapped lines after a wide glyph and stay on the requested row | Unit | [terminal-links.test.ts:7](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminal-links.test.ts#L7) |
-| 34 | printed project paths include Windows, Unix and encoded Markdown destinations, not URLs | Unit | [terminal-links.test.ts:25](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminal-links.test.ts#L25) |
-| 35 | copied links escape labels and paths, retaining comment identity from any document | Unit | [terminal-links.test.ts:32](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminal-links.test.ts#L32) |
-| 36 | terminal output tail keeps only the last characters, across chunks | Unit | [terminals.test.ts:6](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L6) |
-| 37 | calling into an AI terminal preserves the draft and never sends Enter or terminal controls | Unit | [terminals.test.ts:28](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L28) |
-| 38 | calling refuses other projects, shells, editors, closed terminals and invalid text | Unit | [terminals.test.ts:45](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L45) |
-| 39 | terminal output tail keeps the order over many small and large chunks | Unit | [terminals.test.ts:65](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L65) |
-| 40 | terminal output batcher groups chunks into one send, in order | Unit | [terminals.test.ts:73](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L73) |
-| 41 | terminal output batcher flush sends at once and cancel drops what waits | Unit | [terminals.test.ts:85](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L85) |
-| 42 | terminal flow control pauses once above the high mark and resumes below the low mark | Unit | [terminals.test.ts:105](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L105) |
-| 43 | terminal flow control never counts below zero and ignores untrusted acks | Unit | [terminals.test.ts:122](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L122) |
-| 44 | terminal flow control resumes on reset, release and dispose, and stays free afterwards | Unit | [terminals.test.ts:135](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L135) |
-| 45 | terminal flow control resumes a window that confirms nothing, and counts again after it confirms | Unit | [terminals.test.ts:151](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L151) |
-| 46 | terminal flow control keeps a slow but confirming window paused without the stall timeout | Unit | [terminals.test.ts:165](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L165) |
-| 47 | terminal flow control survives a process that cannot pause or resume | Unit | [terminals.test.ts:173](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L173) |
-| 48 | every terminal gets its own id as QA_TERMINAL, on top of the environment it was prepared with | Unit | [terminals.test.ts:183](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/terminals.test.ts#L183) |
+| 1 | no default switch is on in this release, and none may turn the GPU off | Unit | [chromium-switches.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L8) |
+| 2 | without QA_ELECTRON_ARGS nothing is applied, so the GPU is left on | Unit | [chromium-switches.test.ts:14](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L14) |
+| 3 | main.ts never turns the GPU off on its own | Unit | [chromium-switches.test.ts:19](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L19) |
+| 4 | with the shipped (empty) defaults nothing is applied unless the user asks, exactly as QA_ELECTRON_ARGS alone | Unit | [chromium-switches.test.ts:24](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L24) |
+| 5 | defaults are applied, and the user adds switches with other names | Unit | [chromium-switches.test.ts:38](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L38) |
+| 6 | the value of the user overrides the default with the same name, one entry per name | Unit | [chromium-switches.test.ts:44](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L44) |
+| 7 | QA_NO_DEFAULT_SWITCHES=1, or a QA_ELECTRON_ARGS that exists but is blank, turns the defaults off | Unit | [chromium-switches.test.ts:49](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L49) |
+| 8 | a default that is not allowed is rejected and reported, never applied | Unit | [chromium-switches.test.ts:63](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L63) |
+| 9 | --in-process-gpu is allowed; --disable-gpu-compositing and --no-sandbox are not | Unit | [chromium-switches.test.ts:71](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L71) |
+| 10 | the QA_PERF line lists what was applied and whether the defaults were on | Unit | [chromium-switches.test.ts:77](https://github.com/Orsi88/moki/blob/main/tests/chromium-switches.test.ts#L77) |
+| 11 | launch validates every choice against fixed lists | Integration | [desktop.test.ts:635](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L635) |
+| 12 | calling into a terminal uses the validated launch request without launching another tool | Integration | [desktop.test.ts:682](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L682) |
+| 13 | launch builds the request; Word files are extracted | Integration | [desktop.test.ts:879](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L879) |
+| 14 | plugins per project: caveman is saved in project.json and reaches only that project's launches | Integration | [desktop.test.ts:1560](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1560) |
+| 15 | non-ASCII prompts reach Windows tools through a UTF-8 request file | Integration | [desktop.test.ts:2522](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2522) |
+| 16 | app plugins load only in app sessions: Claude by folder, Codex as one line of instructions *(skipped on Windows)* | Integration | [desktop.test.ts:2533](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2533) |
+| 17 | launcher keeps user text out of any shell command line | Unit | [desktop.test.ts:2564](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2564) |
+| 18 | install plans: fixed vendor commands per system for every terminal AI; editors are downloaded, not installed | Integration | [desktop.test.ts:2572](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2572) |
+| 19 | a missing installable tool opens run-tool in the tab; the request carries the tool and one prompt argument *(skipped on Windows)* | Integration | [desktop.test.ts:2589](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2589) |
+| 20 | run-tool: a missing tool shows the instructions and asks; anything but y installs nothing *(skipped on Windows)* | Integration | [desktop.test.ts:2615](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2615) |
+| 21 | terminal tabs start only the chosen tool, in the framework root, with the prompt as one argument *(skipped on Windows)* | Integration | [desktop.test.ts:2631](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2631) |
+| 22 | QA_ELECTRON_ARGS: unset, empty or blank applies nothing | Unit | [electron-args.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L5) |
+| 23 | QA_ELECTRON_ARGS: allowed switches are returned without the leading dashes, with extra spaces ignored | Unit | [electron-args.test.ts:9](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L9) |
+| 24 | QA_ELECTRON_ARGS: switches with a value keep it, including a value that has its own = (--js-flags) | Unit | [electron-args.test.ts:15](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L15) |
+| 25 | QA_ELECTRON_ARGS: --in-process-gpu is allowed without a value, and not with one | Unit | [electron-args.test.ts:25](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L25) |
+| 26 | QA_ELECTRON_ARGS: an injected unsafe switch is dropped and reported while the allowed one stays | Unit | [electron-args.test.ts:30](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L30) |
+| 27 | QA_ELECTRON_ARGS: a token without -- is rejected | Unit | [electron-args.test.ts:38](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L38) |
+| 28 | QA_ELECTRON_ARGS: a value-less or valued mismatch, an empty value and an unsafe value are rejected | Unit | [electron-args.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L42) |
+| 29 | QA_ELECTRON_ARGS: a token over the size limit and tokens past the count limit are rejected | Unit | [electron-args.test.ts:47](https://github.com/Orsi88/moki/blob/main/tests/electron-args.test.ts#L47) |
+| 30 | terminal-drop: paths are typed as a terminal types dropped files, quoted when needed, with a space after | Unit | [terminal-drop.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/terminal-drop.test.ts#L5) |
+| 31 | terminal-drop: Codex receives an image path as a paste; Claude still receives it typed | Unit | [terminal-drop.test.ts:13](https://github.com/Orsi88/moki/blob/main/tests/terminal-drop.test.ts#L13) |
+| 32 | terminal-drop: only a paste with images and no text is taken as images | Unit | [terminal-drop.test.ts:23](https://github.com/Orsi88/moki/blob/main/tests/terminal-drop.test.ts#L23) |
+| 33 | terminal links span wrapped lines after a wide glyph and stay on the requested row | Unit | [terminal-links.test.ts:7](https://github.com/Orsi88/moki/blob/main/tests/terminal-links.test.ts#L7) |
+| 34 | printed project paths include Windows, Unix and encoded Markdown destinations, not URLs | Unit | [terminal-links.test.ts:25](https://github.com/Orsi88/moki/blob/main/tests/terminal-links.test.ts#L25) |
+| 35 | copied links escape labels and paths, retaining comment identity from any document | Unit | [terminal-links.test.ts:32](https://github.com/Orsi88/moki/blob/main/tests/terminal-links.test.ts#L32) |
+| 36 | terminal output tail keeps only the last characters, across chunks | Unit | [terminals.test.ts:6](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L6) |
+| 37 | calling into an AI terminal preserves the draft and never sends Enter or terminal controls | Unit | [terminals.test.ts:28](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L28) |
+| 38 | calling refuses other projects, shells, editors, closed terminals and invalid text | Unit | [terminals.test.ts:45](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L45) |
+| 39 | terminal output tail keeps the order over many small and large chunks | Unit | [terminals.test.ts:65](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L65) |
+| 40 | terminal output batcher groups chunks into one send, in order | Unit | [terminals.test.ts:73](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L73) |
+| 41 | terminal output batcher flush sends at once and cancel drops what waits | Unit | [terminals.test.ts:85](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L85) |
+| 42 | terminal flow control pauses once above the high mark and resumes below the low mark | Unit | [terminals.test.ts:105](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L105) |
+| 43 | terminal flow control never counts below zero and ignores untrusted acks | Unit | [terminals.test.ts:122](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L122) |
+| 44 | terminal flow control resumes on reset, release and dispose, and stays free afterwards | Unit | [terminals.test.ts:135](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L135) |
+| 45 | terminal flow control resumes a window that confirms nothing, and counts again after it confirms | Unit | [terminals.test.ts:151](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L151) |
+| 46 | terminal flow control keeps a slow but confirming window paused without the stall timeout | Unit | [terminals.test.ts:165](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L165) |
+| 47 | terminal flow control survives a process that cannot pause or resume | Unit | [terminals.test.ts:173](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L173) |
+| 48 | every terminal gets its own id as QA_TERMINAL, on top of the environment it was prepared with | Unit | [terminals.test.ts:183](https://github.com/Orsi88/moki/blob/main/tests/terminals.test.ts#L183) |
 
 ### Finding the AI tools
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | my AIs: path and version of the installed tools, nothing run for the missing ones | Integration | [desktop.test.ts:3256](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3256) |
-| 2 | my AIs: the Moki extension of the app version is downloaded, verified, installed and the editor opens | Integration | [desktop.test.ts:3269](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3269) |
-| 3 | IDE shortcut installs once and reuses the matching companion on later opens | Integration | [desktop.test.ts:3283](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3283) |
-| 4 | my AIs: only installed editors that take the extension, and only a vsix GitHub vouches for | Integration | [desktop.test.ts:3294](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3294) |
-| 5 | my AIs: in a checkout, the vsix built in release/ is installed without downloading | Integration | [desktop.test.ts:3307](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3307) |
-| 6 | my AIs: tools are found through PATH, kept while it is the same, and aiTools looks again | Integration | [desktop.test.ts:3352](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3352) |
-| 7 | PATH: the fresher PATH and the usual tool folders join the current one, without repeats | Unit | [tool-path.test.ts:17](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tool-path.test.ts#L17) |
-| 8 | PATH: npm global and the installers' folders are among the usual ones | Unit | [tool-path.test.ts:26](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tool-path.test.ts#L26) |
-| 9 | which: the first executable file on PATH, resolved in JS (sync and async agree) | Unit | [tool-path.test.ts:34](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tool-path.test.ts#L34) |
-| 10 | which: Windows adds PATHEXT unless the name already has one (simulated on a POSIX folder) | Unit | [tool-path.test.ts:52](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tool-path.test.ts#L52) |
-| 11 | detectTools: sync and async find the same AI tools through PATH, without starting a process | Unit | [tool-path.test.ts:66](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tool-path.test.ts#L66) |
-| 12 | PATH: the shell is read asynchronously and the same way as the blocking read, markers and noise included | Unit | [tool-path.test.ts:82](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/tool-path.test.ts#L82) |
+| 1 | my AIs: path and version of the installed tools, nothing run for the missing ones | Integration | [desktop.test.ts:3256](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3256) |
+| 2 | my AIs: the Moki extension of the app version is downloaded, verified, installed and the editor opens | Integration | [desktop.test.ts:3269](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3269) |
+| 3 | IDE shortcut installs once and reuses the matching companion on later opens | Integration | [desktop.test.ts:3283](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3283) |
+| 4 | my AIs: only installed editors that take the extension, and only a vsix GitHub vouches for | Integration | [desktop.test.ts:3294](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3294) |
+| 5 | my AIs: in a checkout, the vsix built in release/ is installed without downloading | Integration | [desktop.test.ts:3307](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3307) |
+| 6 | my AIs: tools are found through PATH, kept while it is the same, and aiTools looks again | Integration | [desktop.test.ts:3352](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3352) |
+| 7 | PATH: the fresher PATH and the usual tool folders join the current one, without repeats | Unit | [tool-path.test.ts:17](https://github.com/Orsi88/moki/blob/main/tests/tool-path.test.ts#L17) |
+| 8 | PATH: npm global and the installers' folders are among the usual ones | Unit | [tool-path.test.ts:26](https://github.com/Orsi88/moki/blob/main/tests/tool-path.test.ts#L26) |
+| 9 | which: the first executable file on PATH, resolved in JS (sync and async agree) | Unit | [tool-path.test.ts:34](https://github.com/Orsi88/moki/blob/main/tests/tool-path.test.ts#L34) |
+| 10 | which: Windows adds PATHEXT unless the name already has one (simulated on a POSIX folder) | Unit | [tool-path.test.ts:52](https://github.com/Orsi88/moki/blob/main/tests/tool-path.test.ts#L52) |
+| 11 | detectTools: sync and async find the same AI tools through PATH, without starting a process | Unit | [tool-path.test.ts:66](https://github.com/Orsi88/moki/blob/main/tests/tool-path.test.ts#L66) |
+| 12 | PATH: the shell is read asynchronously and the same way as the blocking read, markers and noise included | Unit | [tool-path.test.ts:82](https://github.com/Orsi88/moki/blob/main/tests/tool-path.test.ts#L82) |
 
 ### Activities
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the app's actions and the activities that come with Moki: one list, the same ids as before | Unit | [activities.test.ts:37](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L37) |
-| 2 | the request text: {files} lines only with files, {no-files} lines only without, {project}; an empty text asks for its target | Unit | [activities.test.ts:46](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L46) |
-| 3 | a file is checked: what it uses, its files rule, its id and its name | Unit | [activities.test.ts:56](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L56) |
-| 4 | your own activities: saved in the library, reach projects by tags, never take an id of Moki; favorites | Unit | [activities.test.ts:65](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L65) |
-| 5 | service: Settings lists, creates, duplicates and deletes; a target that does not exist is refused | Integration | [activities.test.ts:81](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L81) |
-| 6 | launching: your activity's text, an agent's activity acts as it, an operation's activity opens its form instead | Integration | [activities.test.ts:103](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L103) |
-| 7 | launching: "talk" is a conversation with one agent, never listed where an activity is picked | Integration | [activities.test.ts:121](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L121) |
-| 8 | launching: "skill" names one usable skill and stays out of the activity list | Integration | [activities.test.ts:137](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L137) |
-| 9 | text-only activities need a request, round-trip without uses, and keep files and project substitutions | Unit | [activities.test.ts:147](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L147) |
-| 10 | several skills round-trip in uses, all reach the request even with custom text, and invalid combinations are refused | Unit | [activities.test.ts:169](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L169) |
-| 11 | service validates every selected skill, preserves them when copying and editing, and makes the same request for the CLI | Unit | [activities.test.ts:181](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L181) |
-| 12 | a planned second skill makes the whole activity unavailable in the app and terminal menu | Unit | [activities.test.ts:197](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L197) |
-| 13 | an agent may have no skills: validation, profile saving and activities still retain its role | Unit | [activities.test.ts:208](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activities.test.ts#L208) |
-| 14 | activity requests are restored honestly and correlated only by exact identifier | Unit | [activity-launches.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/activity-launches.test.ts#L5) |
+| 1 | the app's actions and the activities that come with Moki: one list, the same ids as before | Unit | [activities.test.ts:37](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L37) |
+| 2 | the request text: {files} lines only with files, {no-files} lines only without, {project}; an empty text asks for its target | Unit | [activities.test.ts:46](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L46) |
+| 3 | a file is checked: what it uses, its files rule, its id and its name | Unit | [activities.test.ts:56](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L56) |
+| 4 | your own activities: saved in the library, reach projects by tags, never take an id of Moki; favorites | Unit | [activities.test.ts:65](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L65) |
+| 5 | service: Settings lists, creates, duplicates and deletes; a target that does not exist is refused | Integration | [activities.test.ts:81](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L81) |
+| 6 | launching: your activity's text, an agent's activity acts as it, an operation's activity opens its form instead | Integration | [activities.test.ts:103](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L103) |
+| 7 | launching: "talk" is a conversation with one agent, never listed where an activity is picked | Integration | [activities.test.ts:121](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L121) |
+| 8 | launching: "skill" names one usable skill and stays out of the activity list | Integration | [activities.test.ts:137](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L137) |
+| 9 | text-only activities need a request, round-trip without uses, and keep files and project substitutions | Unit | [activities.test.ts:147](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L147) |
+| 10 | several skills round-trip in uses, all reach the request even with custom text, and invalid combinations are refused | Unit | [activities.test.ts:169](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L169) |
+| 11 | service validates every selected skill, preserves them when copying and editing, and makes the same request for the CLI | Unit | [activities.test.ts:181](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L181) |
+| 12 | a planned second skill makes the whole activity unavailable in the app and terminal menu | Unit | [activities.test.ts:197](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L197) |
+| 13 | an agent may have no skills: validation, profile saving and activities still retain its role | Unit | [activities.test.ts:208](https://github.com/Orsi88/moki/blob/main/tests/activities.test.ts#L208) |
+| 14 | activity requests are restored honestly and correlated only by exact identifier | Unit | [activity-launches.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/activity-launches.test.ts#L5) |
 
 ### Favorites
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | one list per kind, kept apart, in the order they were starred; unstarring removes one | Unit | [favorites.test.ts:14](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/favorites.test.ts#L14) |
-| 2 | only the known kinds and safe ids | Integration | [favorites.test.ts:31](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/favorites.test.ts#L31) |
-| 3 | most used: counted per kind, the top 5, ties by id, unsafe ids ignored | Unit | [favorites.test.ts:41](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/favorites.test.ts#L41) |
+| 1 | one list per kind, kept apart, in the order they were starred; unstarring removes one | Unit | [favorites.test.ts:14](https://github.com/Orsi88/moki/blob/main/tests/favorites.test.ts#L14) |
+| 2 | only the known kinds and safe ids | Integration | [favorites.test.ts:31](https://github.com/Orsi88/moki/blob/main/tests/favorites.test.ts#L31) |
+| 3 | most used: counted per kind, the top 5, ties by id, unsafe ids ignored | Unit | [favorites.test.ts:41](https://github.com/Orsi88/moki/blob/main/tests/favorites.test.ts#L41) |
 
 ### Activities and runs
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | run details and open activities | Integration | [desktop.test.ts:628](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L628) |
-| 2 | activity tracking is optional, validated and never creates a run | Integration | [desktop.test.ts:669](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L669) |
-| 3 | a run records the activity it came from; the requests and the tree show it, and its scenario | Integration | [desktop.test.ts:711](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L711) |
-| 4 | a run shows its title and only its deliverables in the tree: outputs come up, its state, inputs, logs and empty folders stay out | Integration | [desktop.test.ts:739](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L739) |
-| 5 | npm run new-run records --activity, and refuses an activity the project does not see | Integration | [desktop.test.ts:850](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L850) |
-| 6 | leftovers: old scratch files and finished runs' helper files go when the project opens; outputs not delivered are cleaned on request | Integration | [desktop.test.ts:2232](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2232) |
-| 7 | cleanup after context: a finished run's outputs go to the trash only when the project asks and every deliverable is in context/ | Integration | [desktop.test.ts:2272](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2272) |
-| 8 | hudson: a new name keeps the extension and holds no folder | Integration | [hudson.test.ts:13](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/hudson.test.ts#L13) |
-| 9 | hudson: the request lists every file with its run and preview, and asks for JSON only | Integration | [hudson.test.ts:21](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/hudson.test.ts#L21) |
-| 10 | hudson: only listed files with a known action are taken; what is unclear is kept | Integration | [hudson.test.ts:30](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/hudson.test.ts#L30) |
-| 11 | hudson: the service offers the files runs left, not their state, inputs or journals, and applies only offered files | Integration | [hudson.test.ts:53](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/hudson.test.ts#L53) |
-| 12 | a run from an activity is named by it and by the words of its slug | Unit | [run-origin.test.ts:8](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/run-origin.test.ts#L8) |
-| 13 | a request made straight to the AI has no activity; the app's tracking slug names no scenario | Unit | [run-origin.test.ts:15](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/run-origin.test.ts#L15) |
-| 14 | an activity that is gone still names its runs (its id); odd ids are left as they are | Unit | [run-origin.test.ts:21](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/run-origin.test.ts#L21) |
+| 1 | run details and open activities | Integration | [desktop.test.ts:628](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L628) |
+| 2 | activity tracking is optional, validated and never creates a run | Integration | [desktop.test.ts:669](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L669) |
+| 3 | a run records the activity it came from; the requests and the tree show it, and its scenario | Integration | [desktop.test.ts:711](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L711) |
+| 4 | a run shows its title and only its deliverables in the tree: outputs come up, its state, inputs, logs and empty folders stay out | Integration | [desktop.test.ts:739](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L739) |
+| 5 | npm run new-run records --activity, and refuses an activity the project does not see | Integration | [desktop.test.ts:850](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L850) |
+| 6 | leftovers: old scratch files and finished runs' helper files go when the project opens; outputs not delivered are cleaned on request | Integration | [desktop.test.ts:2232](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2232) |
+| 7 | cleanup after context: a finished run's outputs go to the trash only when the project asks and every deliverable is in context/ | Integration | [desktop.test.ts:2272](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2272) |
+| 8 | hudson: a new name keeps the extension and holds no folder | Integration | [hudson.test.ts:13](https://github.com/Orsi88/moki/blob/main/tests/hudson.test.ts#L13) |
+| 9 | hudson: the request lists every file with its run and preview, and asks for JSON only | Integration | [hudson.test.ts:21](https://github.com/Orsi88/moki/blob/main/tests/hudson.test.ts#L21) |
+| 10 | hudson: only listed files with a known action are taken; what is unclear is kept | Integration | [hudson.test.ts:30](https://github.com/Orsi88/moki/blob/main/tests/hudson.test.ts#L30) |
+| 11 | hudson: the service offers the files runs left, not their state, inputs or journals, and applies only offered files | Integration | [hudson.test.ts:53](https://github.com/Orsi88/moki/blob/main/tests/hudson.test.ts#L53) |
+| 12 | a run from an activity is named by it and by the words of its slug | Unit | [run-origin.test.ts:8](https://github.com/Orsi88/moki/blob/main/tests/run-origin.test.ts#L8) |
+| 13 | a request made straight to the AI has no activity; the app's tracking slug names no scenario | Unit | [run-origin.test.ts:15](https://github.com/Orsi88/moki/blob/main/tests/run-origin.test.ts#L15) |
+| 14 | an activity that is gone still names its runs (its id); odd ids are left as they are | Unit | [run-origin.test.ts:21](https://github.com/Orsi88/moki/blob/main/tests/run-origin.test.ts#L21) |
 
 ### Agents
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | agent library: built-in agents are read-only, copies are editable and validated | Integration | [desktop.test.ts:938](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L938) |
-| 2 | agents in operations: inputs, outputs, MCP servers and AI are read, validated and saved | Integration | [desktop.test.ts:966](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L966) |
-| 3 | agents per project: enabled list in project.json gates the launch | Integration | [desktop.test.ts:1540](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1540) |
-| 4 | agents created from Skills & agents only use skills installed in their own folder | Integration | [desktop.test.ts:1768](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1768) |
-| 5 | ${agent}: activity starts discovery without a file and CLI selects the same role | Integration | [specialists.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/specialists.test.ts#L42) |
-| 6 | ${agent}: selected sources stay in the active project | Integration | [specialists.test.ts:54](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/specialists.test.ts#L54) |
-| 7 | api-tester remains usable independently of Sentinela | Integration | [specialists.test.ts:62](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/specialists.test.ts#L62) |
-| 8 | explicit specialist selection respects the project agent configuration | Integration | [specialists.test.ts:68](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/specialists.test.ts#L68) |
+| 1 | agent library: built-in agents are read-only, copies are editable and validated | Integration | [desktop.test.ts:938](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L938) |
+| 2 | agents in operations: inputs, outputs, MCP servers and AI are read, validated and saved | Integration | [desktop.test.ts:966](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L966) |
+| 3 | agents per project: enabled list in project.json gates the launch | Integration | [desktop.test.ts:1540](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1540) |
+| 4 | agents created from Skills & agents only use skills installed in their own folder | Integration | [desktop.test.ts:1768](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1768) |
+| 5 | ${agent}: activity starts discovery without a file and CLI selects the same role | Integration | [specialists.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/specialists.test.ts#L42) |
+| 6 | ${agent}: selected sources stay in the active project | Integration | [specialists.test.ts:54](https://github.com/Orsi88/moki/blob/main/tests/specialists.test.ts#L54) |
+| 7 | api-tester remains usable independently of Sentinela | Integration | [specialists.test.ts:62](https://github.com/Orsi88/moki/blob/main/tests/specialists.test.ts#L62) |
+| 8 | explicit specialist selection respects the project agent configuration | Integration | [specialists.test.ts:68](https://github.com/Orsi88/moki/blob/main/tests/specialists.test.ts#L68) |
 
 ### Multi-agent operations
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | operations: a line of agents; arrows pass outputs, the rest goes to the initial form; saved in the library | Integration | [desktop.test.ts:1036](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1036) |
-| 2 | operation recipe Pente-fino: the round reviewer and Wiggins chain with no error, asking only the MF at the start | Integration | [desktop.test.ts:1095](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1095) |
-| 3 | operations in a project: linked, started with the initial form, run step by step through files | Integration | [desktop.test.ts:1116](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1116) |
-| 4 | operations branch on the result of an agent, loop back up to a limit, and ask the user when nothing fits | Integration | [desktop.test.ts:1225](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1225) |
-| 5 | operations: a step whose terminal closes fails until tried again, a rejected step goes back with the reasons, cancelling closes the terminal | Integration | [desktop.test.ts:1325](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1325) |
-| 6 | operations: the question of a step is answered from Moki, in its terminal or by reopening it when its terminal is gone | Integration | [desktop.test.ts:1424](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1424) |
-| 7 | operations: a step whose AI tool cannot open fails once (no retry loop) and is tried again with another AI | Integration | [desktop.test.ts:1484](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1484) |
-| 8 | operations: the first time, an example in the app language; deleted, it does not come back | Integration | [desktop.test.ts:1524](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1524) |
+| 1 | operations: a line of agents; arrows pass outputs, the rest goes to the initial form; saved in the library | Integration | [desktop.test.ts:1036](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1036) |
+| 2 | operation recipe Pente-fino: the round reviewer and Wiggins chain with no error, asking only the MF at the start | Integration | [desktop.test.ts:1095](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1095) |
+| 3 | operations in a project: linked, started with the initial form, run step by step through files | Integration | [desktop.test.ts:1116](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1116) |
+| 4 | operations branch on the result of an agent, loop back up to a limit, and ask the user when nothing fits | Integration | [desktop.test.ts:1225](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1225) |
+| 5 | operations: a step whose terminal closes fails until tried again, a rejected step goes back with the reasons, cancelling closes the terminal | Integration | [desktop.test.ts:1325](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1325) |
+| 6 | operations: the question of a step is answered from Moki, in its terminal or by reopening it when its terminal is gone | Integration | [desktop.test.ts:1424](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1424) |
+| 7 | operations: a step whose AI tool cannot open fails once (no retry loop) and is tried again with another AI | Integration | [desktop.test.ts:1484](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1484) |
+| 8 | operations: the first time, an example in the app language; deleted, it does not come back | Integration | [desktop.test.ts:1524](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1524) |
 
 ### Skills and set up
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | skill registry: paged search, verified install per project or global, prompt names project skills | Integration | [desktop.test.ts:1723](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1723) |
-| 2 | create skill: the AI tool drafts a proposal in the project; installing copies the reviewed proposal | Integration | [desktop.test.ts:1810](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1810) |
-| 3 | global tab and start screen: lists, opens and removes (to the trash) only what is installed for all projects | Integration | [desktop.test.ts:1841](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1841) |
-| 4 | set up: description and global skills linked by reference; requests name them | Integration | [desktop.test.ts:1888](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1888) |
-| 5 | set up: ArtCraft skills of the framework can be linked; requests name them from the framework root | Integration | [desktop.test.ts:1913](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1913) |
-| 6 | set up: the project panel lists the skills and agents the project uses, from its own folder, the global ones it links and Moki's defaults | Integration | [desktop.test.ts:1947](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1947) |
-| 7 | set up: a skill or an agent is typed into the AI terminal without Enter, from the project's list only, with no shared context and no run | Integration | [desktop.test.ts:1961](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1961) |
-| 8 | set up: files of the project go to the AI, context first; folders, hidden names, credentials and paths outside are refused | Integration | [desktop.test.ts:1984](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1984) |
-| 9 | set up: an AI opened without a choice is told about the project's skills and agents; the tab says nothing when only they are there | Integration | [desktop.test.ts:2015](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2015) |
-| 10 | blank project: no QA context files; the AI plan is filtered and approved from Set up | Integration | [desktop.test.ts:2036](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2036) |
-| 11 | upload of skills and agents: preview writes nothing, blocks per item, installs only what is confirmed | Integration | [desktop.test.ts:2133](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2133) |
-| 12 | bring to a project: one upload finds skills, agents and activities, puts them in the workspace for all projects and links them to the project | Integration | [desktop.test.ts:2303](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2303) |
-| 13 | bring to a project: kept only for the project, the skill and the agent stay in the project folder, with no link, no tag and no record | Integration | [desktop.test.ts:2360](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2360) |
-| 14 | set up: the project panel lists a general agent brought by this project, and not one brought by another | Integration | [desktop.test.ts:2391](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2391) |
-| 15 | upload from a zip: layouts, limits, unsafe paths, and a failure undoes everything | Integration | [desktop.test.ts:2417](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2417) |
-| 16 | upload of skills and agents: agents in subfolders of .claude/agents are each offered, same names are blocked and all chosen are installed | Integration | [desktop.test.ts:2454](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2454) |
-| 17 | upload of skills and agents: select all and clear work per group and never mark a blocked item | Integration | [desktop.test.ts:2509](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2509) |
-| 18 | set up: a skill or an agent dragged from the panel is accepted only by a terminal of its own project, and only as { kind, name } | Integration | [desktop.test.ts:3333](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3333) |
+| 1 | skill registry: paged search, verified install per project or global, prompt names project skills | Integration | [desktop.test.ts:1723](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1723) |
+| 2 | create skill: the AI tool drafts a proposal in the project; installing copies the reviewed proposal | Integration | [desktop.test.ts:1810](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1810) |
+| 3 | global tab and start screen: lists, opens and removes (to the trash) only what is installed for all projects | Integration | [desktop.test.ts:1841](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1841) |
+| 4 | set up: description and global skills linked by reference; requests name them | Integration | [desktop.test.ts:1888](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1888) |
+| 5 | set up: ArtCraft skills of the framework can be linked; requests name them from the framework root | Integration | [desktop.test.ts:1913](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1913) |
+| 6 | set up: the project panel lists the skills and agents the project uses, from its own folder, the global ones it links and Moki's defaults | Integration | [desktop.test.ts:1947](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1947) |
+| 7 | set up: a skill or an agent is typed into the AI terminal without Enter, from the project's list only, with no shared context and no run | Integration | [desktop.test.ts:1961](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1961) |
+| 8 | set up: files of the project go to the AI, context first; folders, hidden names, credentials and paths outside are refused | Integration | [desktop.test.ts:1984](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1984) |
+| 9 | set up: an AI opened without a choice is told about the project's skills and agents; the tab says nothing when only they are there | Integration | [desktop.test.ts:2015](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2015) |
+| 10 | blank project: no QA context files; the AI plan is filtered and approved from Set up | Integration | [desktop.test.ts:2036](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2036) |
+| 11 | upload of skills and agents: preview writes nothing, blocks per item, installs only what is confirmed | Integration | [desktop.test.ts:2133](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2133) |
+| 12 | bring to a project: one upload finds skills, agents and activities, puts them in the workspace for all projects and links them to the project | Integration | [desktop.test.ts:2303](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2303) |
+| 13 | bring to a project: kept only for the project, the skill and the agent stay in the project folder, with no link, no tag and no record | Integration | [desktop.test.ts:2360](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2360) |
+| 14 | set up: the project panel lists a general agent brought by this project, and not one brought by another | Integration | [desktop.test.ts:2391](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2391) |
+| 15 | upload from a zip: layouts, limits, unsafe paths, and a failure undoes everything | Integration | [desktop.test.ts:2417](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2417) |
+| 16 | upload of skills and agents: agents in subfolders of .claude/agents are each offered, same names are blocked and all chosen are installed | Integration | [desktop.test.ts:2454](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2454) |
+| 17 | upload of skills and agents: select all and clear work per group and never mark a blocked item | Integration | [desktop.test.ts:2509](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2509) |
+| 18 | set up: a skill or an agent dragged from the panel is accepted only by a terminal of its own project, and only as { kind, name } | Integration | [desktop.test.ts:3333](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3333) |
 
 ### Linked folder
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | linked folder: linking records it and backs up its AI settings inside it | Integration | [desktop.test.ts:1571](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1571) |
-| 2 | open a folder: the name is yours, the folder shows live in the tree as @folder, and opens in an IDE | Integration | [desktop.test.ts:1624](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1624) |
-| 3 | linked folder: a project can be created from an existing folder chosen in the dialog | Integration | [desktop.test.ts:1683](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L1683) |
-| 4 | repository tab: installs, agents and removals in a linked .claude need confirmation and a backup; writeAllowed: false refuses | Integration | [desktop.test.ts:2077](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2077) |
+| 1 | linked folder: linking records it and backs up its AI settings inside it | Integration | [desktop.test.ts:1571](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1571) |
+| 2 | open a folder: the name is yours, the folder shows live in the tree as @folder, and opens in an IDE | Integration | [desktop.test.ts:1624](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1624) |
+| 3 | linked folder: a project can be created from an existing folder chosen in the dialog | Integration | [desktop.test.ts:1683](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L1683) |
+| 4 | repository tab: installs, agents and removals in a linked .claude need confirmation and a backup; writeAllowed: false refuses | Integration | [desktop.test.ts:2077](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2077) |
 
 ### MCP servers
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | MCPs: the last section lists the servers configured where the AI tools start | Integration | [desktop.test.ts:284](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L284) |
-| 2 | one catalog: ids are stable and unique, names may repeat | Unit | [mcp.test.ts:55](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L55) |
-| 3 | credentials are never stored: ${VARIABLE} only | Unit | [mcp.test.ts:67](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L67) |
-| 4 | where a server applies: global, or only the projects chosen; off reaches no project | Unit | [mcp.test.ts:80](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L80) |
-| 5 | an agent gets only the servers its contract names and the project has on | Unit | [mcp.test.ts:95](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L95) |
-| 6 | import: Claude/Cursor, VS Code and bare maps; credentials become variables | Unit | [mcp.test.ts:101](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L101) |
-| 7 | configurations for Claude Code and Cursor; merging keeps the person's entries | Unit | [mcp.test.ts:113](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L113) |
-| 8 | OAuth: an HTTP server keeps its public client for Claude Code; never a secret; nothing changes without it | Unit | [mcp.test.ts:126](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L126) |
-| 9 | OAuth: import keeps the client of a Claude Code configuration and leaves a client secret out | Unit | [mcp.test.ts:146](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L146) |
-| 10 | variables are read only when a server starts; a missing one says which, never a value | Unit | [mcp.test.ts:154](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L154) |
-| 11 | Claude Code started by Moki gets --mcp-config with the project servers and Moki's own | Integration | [mcp.test.ts:162](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L162) |
-| 12 | Codex started by Moki gets -c overrides for this project and does not write a variable as a value | Unit | [mcp.test.ts:176](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L176) |
-| 13 | Gemini and Antigravity started by Moki get this project's servers in <root>/.gemini/settings.json | Unit | [mcp.test.ts:188](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L188) |
-| 14 | Gemini started by Moki gets this project's agents in <root>/.gemini/agents and keeps a file the person wrote | Unit | [mcp.test.ts:204](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L204) |
-| 15 | a project skill already in .claude/skills is copied to .agents/skills once | Unit | [mcp.test.ts:222](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L222) |
-| 16 | Cursor started by Moki: the moki entries of <root>/.cursor/mcp.json, the person's kept | Integration | [mcp.test.ts:233](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L233) |
-| 17 | sync with Cursor in the linked folder: asks first, honours writeAllowed, backs up | Integration | [mcp.test.ts:241](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L241) |
-| 18 | Codex: Moki writes its own region of .codex/config.toml; the person's tables stay; a variable is never written as a value | Unit | [mcp.test.ts:256](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L256) |
-| 19 | service: one catalog with where each server applies, test results kept without values | Integration | [mcp.test.ts:284](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L284) |
-| 20 | an operation run keeps the servers it started with | Integration | [mcp.test.ts:303](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L303) |
-| 21 | the IDE Companion lists the servers that are on, without command or variables | Integration | [mcp.test.ts:314](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L314) |
-| 22 | probe: a real stdio server (Moki's own) and an HTTP one | Integration | [mcp.test.ts:320](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/mcp.test.ts#L320) |
+| 1 | MCPs: the last section lists the servers configured where the AI tools start | Integration | [desktop.test.ts:284](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L284) |
+| 2 | one catalog: ids are stable and unique, names may repeat | Unit | [mcp.test.ts:55](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L55) |
+| 3 | credentials are never stored: ${VARIABLE} only | Unit | [mcp.test.ts:67](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L67) |
+| 4 | where a server applies: global, or only the projects chosen; off reaches no project | Unit | [mcp.test.ts:80](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L80) |
+| 5 | an agent gets only the servers its contract names and the project has on | Unit | [mcp.test.ts:95](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L95) |
+| 6 | import: Claude/Cursor, VS Code and bare maps; credentials become variables | Unit | [mcp.test.ts:101](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L101) |
+| 7 | configurations for Claude Code and Cursor; merging keeps the person's entries | Unit | [mcp.test.ts:113](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L113) |
+| 8 | OAuth: an HTTP server keeps its public client for Claude Code; never a secret; nothing changes without it | Unit | [mcp.test.ts:126](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L126) |
+| 9 | OAuth: import keeps the client of a Claude Code configuration and leaves a client secret out | Unit | [mcp.test.ts:146](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L146) |
+| 10 | variables are read only when a server starts; a missing one says which, never a value | Unit | [mcp.test.ts:154](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L154) |
+| 11 | Claude Code started by Moki gets --mcp-config with the project servers and Moki's own | Integration | [mcp.test.ts:162](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L162) |
+| 12 | Codex started by Moki gets -c overrides for this project and does not write a variable as a value | Unit | [mcp.test.ts:176](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L176) |
+| 13 | Gemini and Antigravity started by Moki get this project's servers in <root>/.gemini/settings.json | Unit | [mcp.test.ts:188](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L188) |
+| 14 | Gemini started by Moki gets this project's agents in <root>/.gemini/agents and keeps a file the person wrote | Unit | [mcp.test.ts:204](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L204) |
+| 15 | a project skill already in .claude/skills is copied to .agents/skills once | Unit | [mcp.test.ts:222](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L222) |
+| 16 | Cursor started by Moki: the moki entries of <root>/.cursor/mcp.json, the person's kept | Integration | [mcp.test.ts:233](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L233) |
+| 17 | sync with Cursor in the linked folder: asks first, honours writeAllowed, backs up | Integration | [mcp.test.ts:241](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L241) |
+| 18 | Codex: Moki writes its own region of .codex/config.toml; the person's tables stay; a variable is never written as a value | Unit | [mcp.test.ts:256](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L256) |
+| 19 | service: one catalog with where each server applies, test results kept without values | Integration | [mcp.test.ts:284](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L284) |
+| 20 | an operation run keeps the servers it started with | Integration | [mcp.test.ts:303](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L303) |
+| 21 | the IDE Companion lists the servers that are on, without command or variables | Integration | [mcp.test.ts:314](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L314) |
+| 22 | probe: a real stdio server (Moki's own) and an HTTP one | Integration | [mcp.test.ts:320](https://github.com/Orsi88/moki/blob/main/tests/mcp.test.ts#L320) |
 
 ### App bridge (IPC)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | UI requests run only service methods and return their errors as messages | Integration | [desktop.test.ts:2889](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2889) |
+| 1 | UI requests run only service methods and return their errors as messages | Integration | [desktop.test.ts:2889](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2889) |
 
 ### Installer
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | installer framework sync refreshes framework files and never touches workspace/ | Integration | [desktop.test.ts:2751](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2751) |
-| 2 | installed copies keep the framework in QA_ROOT, the legacy folder or <Documents>/Moki | Integration | [desktop.test.ts:2782](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2782) |
-| 3 | installer framework sync rejects Git checkouts and worktrees before touching their files | Integration | [desktop.test.ts:2798](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2798) |
-| 4 | installed copies sync separately from Git and keep the existing default workspace and registry | Integration | [desktop.test.ts:2825](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L2825) |
+| 1 | installer framework sync refreshes framework files and never touches workspace/ | Integration | [desktop.test.ts:2751](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2751) |
+| 2 | installed copies keep the framework in QA_ROOT, the legacy folder or <Documents>/Moki | Integration | [desktop.test.ts:2782](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2782) |
+| 3 | installer framework sync rejects Git checkouts and worktrees before touching their files | Integration | [desktop.test.ts:2798](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2798) |
+| 4 | installed copies sync separately from Git and keep the existing default workspace and registry | Integration | [desktop.test.ts:2825](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L2825) |
 
 ### Status bar usage
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | Claude plan windows come from limits[], with the model of a scoped limit | Unit | [usage.test.ts:9](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L9) |
-| 2 | Codex plan windows are labeled by their length | Unit | [usage.test.ts:28](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L28) |
-| 3 | a terminal counts the memory of everything it started, once | Unit | [usage.test.ts:35](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L35) |
-| 4 | memory is listed per project and, inside it, per terminal | Unit | [usage.test.ts:42](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L42) |
-| 5 | the process list is read once per ttl, not at every poll | Unit | [usage.test.ts:56](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L56) |
-| 6 | PSS is read from the Pss line of smaps_rollup, not from Rss or Pss_Anon | Unit | [usage.test.ts:82](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L82) |
-| 7 | PSS of several pids is read in parallel; a pid that cannot be read keeps its RSS | Unit | [usage.test.ts:88](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L88) |
-| 8 | the PSS reader is asynchronous: it waits for a reader that has not answered yet | Unit | [usage.test.ts:100](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L100) |
-| 9 | on Linux the bar measures PSS for Moki and for the terminals, and keeps the RSS next to it | Unit | [usage.test.ts:109](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L109) |
-| 10 | on macOS the numbers stay RSS from the same sources, and no smaps_rollup is read | Unit | [usage.test.ts:128](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L128) |
-| 11 | on Windows the bar measures private bytes, the RSS stays the working set, and no smaps_rollup is read | Unit | [usage.test.ts:141](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L141) |
-| 12 | the private kilobytes column is read when present and left out otherwise | Unit | [usage.test.ts:155](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L155) |
-| 13 | Moki is listed by role apart from the AI tools, each in the bar measure | Unit | [usage.test.ts:161](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L161) |
-| 14 | a plain number of bytes for Moki is still accepted | Unit | [usage.test.ts:182](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L182) |
-| 15 | the tree of a terminal lists its processes once, only the ones that exist | Unit | [usage.test.ts:187](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L187) |
-| 16 | on Linux the real smaps_rollup of this process gives a positive PSS no larger than its RSS | Unit | [usage.test.ts:193](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/usage.test.ts#L193) |
+| 1 | Claude plan windows come from limits[], with the model of a scoped limit | Unit | [usage.test.ts:9](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L9) |
+| 2 | Codex plan windows are labeled by their length | Unit | [usage.test.ts:28](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L28) |
+| 3 | a terminal counts the memory of everything it started, once | Unit | [usage.test.ts:35](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L35) |
+| 4 | memory is listed per project and, inside it, per terminal | Unit | [usage.test.ts:42](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L42) |
+| 5 | the process list is read once per ttl, not at every poll | Unit | [usage.test.ts:56](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L56) |
+| 6 | PSS is read from the Pss line of smaps_rollup, not from Rss or Pss_Anon | Unit | [usage.test.ts:82](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L82) |
+| 7 | PSS of several pids is read in parallel; a pid that cannot be read keeps its RSS | Unit | [usage.test.ts:88](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L88) |
+| 8 | the PSS reader is asynchronous: it waits for a reader that has not answered yet | Unit | [usage.test.ts:100](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L100) |
+| 9 | on Linux the bar measures PSS for Moki and for the terminals, and keeps the RSS next to it | Unit | [usage.test.ts:109](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L109) |
+| 10 | on macOS the numbers stay RSS from the same sources, and no smaps_rollup is read | Unit | [usage.test.ts:128](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L128) |
+| 11 | on Windows the bar measures private bytes, the RSS stays the working set, and no smaps_rollup is read | Unit | [usage.test.ts:141](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L141) |
+| 12 | the private kilobytes column is read when present and left out otherwise | Unit | [usage.test.ts:155](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L155) |
+| 13 | Moki is listed by role apart from the AI tools, each in the bar measure | Unit | [usage.test.ts:161](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L161) |
+| 14 | a plain number of bytes for Moki is still accepted | Unit | [usage.test.ts:182](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L182) |
+| 15 | the tree of a terminal lists its processes once, only the ones that exist | Unit | [usage.test.ts:187](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L187) |
+| 16 | on Linux the real smaps_rollup of this process gives a positive PSS no larger than its RSS | Unit | [usage.test.ts:193](https://github.com/Orsi88/moki/blob/main/tests/usage.test.ts#L193) |
 
 ### Translations
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | every text of the app has a ${lang} translation | Unit | [i18n.test.ts:36](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/i18n.test.ts#L36) |
-| 2 | ${lang} translations keep the {placeholders} of the English text | Unit | [i18n.test.ts:46](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/i18n.test.ts#L46) |
-| 3 | ${expected.lang} is selected, persisted and restored with the right conversation default | Unit | [i18n.test.ts:83](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/i18n.test.ts#L83) |
-| 4 | switching between all interface languages replaces the dictionary and preserves an explicit conversation language | Unit | [i18n.test.ts:100](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/i18n.test.ts#L100) |
-| 5 | an absent or unsupported stored language still defaults to English | Unit | [i18n.test.ts:111](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/i18n.test.ts#L111) |
+| 1 | every text of the app has a ${lang} translation | Unit | [i18n.test.ts:36](https://github.com/Orsi88/moki/blob/main/tests/i18n.test.ts#L36) |
+| 2 | ${lang} translations keep the {placeholders} of the English text | Unit | [i18n.test.ts:46](https://github.com/Orsi88/moki/blob/main/tests/i18n.test.ts#L46) |
+| 3 | ${expected.lang} is selected, persisted and restored with the right conversation default | Unit | [i18n.test.ts:83](https://github.com/Orsi88/moki/blob/main/tests/i18n.test.ts#L83) |
+| 4 | switching between all interface languages replaces the dictionary and preserves an explicit conversation language | Unit | [i18n.test.ts:100](https://github.com/Orsi88/moki/blob/main/tests/i18n.test.ts#L100) |
+| 5 | an absent or unsupported stored language still defaults to English | Unit | [i18n.test.ts:111](https://github.com/Orsi88/moki/blob/main/tests/i18n.test.ts#L111) |
 
 ### IDE: panel API
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | only the calls of the panel exist; the service as a whole is never reachable | Integration | [companion-api.test.ts:81](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L81) |
-| 2 | state: the connected project, the list to switch, the MCP servers that are on | Integration | [companion-api.test.ts:88](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L88) |
-| 3 | agents: only the ones the project uses | Integration | [companion-api.test.ts:96](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L96) |
-| 4 | context: switching a file off leaves it out of requests and of what the AI reads | Integration | [companion-api.test.ts:101](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L101) |
-| 5 | launch: Claude Code with the request, the exclusions and --mcp-config, for the active project only | Integration | [companion-api.test.ts:117](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L117) |
-| 6 | favorites and most used: stars are shared, a launch counts as a use, resuming does not | Integration | [companion-api.test.ts:130](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L130) |
-| 7 | copy for the chat: the same request copied, nothing started | Integration | [companion-api.test.ts:141](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L141) |
-| 8 | connect Claude Code: asks first, writes only Moki's entries, backs up and hides from Git | Integration | [companion-api.test.ts:150](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L150) |
-| 9 | connect Cursor and Codex from the same menu: each in its own file of the folder | Integration | [companion-api.test.ts:169](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L169) |
-| 10 | without a project the panel asks for one | Integration | [companion-api.test.ts:181](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L181) |
-| 11 | operations from the panel: started, each step in its own terminal, moved on by the loop | Integration | [companion-api.test.ts:189](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion-api.test.ts#L189) |
+| 1 | only the calls of the panel exist; the service as a whole is never reachable | Integration | [companion-api.test.ts:81](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L81) |
+| 2 | state: the connected project, the list to switch, the MCP servers that are on | Integration | [companion-api.test.ts:88](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L88) |
+| 3 | agents: only the ones the project uses | Integration | [companion-api.test.ts:96](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L96) |
+| 4 | context: switching a file off leaves it out of requests and of what the AI reads | Integration | [companion-api.test.ts:101](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L101) |
+| 5 | launch: Claude Code with the request, the exclusions and --mcp-config, for the active project only | Integration | [companion-api.test.ts:117](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L117) |
+| 6 | favorites and most used: stars are shared, a launch counts as a use, resuming does not | Integration | [companion-api.test.ts:130](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L130) |
+| 7 | copy for the chat: the same request copied, nothing started | Integration | [companion-api.test.ts:141](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L141) |
+| 8 | connect Claude Code: asks first, writes only Moki's entries, backs up and hides from Git | Integration | [companion-api.test.ts:150](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L150) |
+| 9 | connect Cursor and Codex from the same menu: each in its own file of the folder | Integration | [companion-api.test.ts:169](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L169) |
+| 10 | without a project the panel asks for one | Integration | [companion-api.test.ts:181](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L181) |
+| 11 | operations from the panel: started, each step in its own terminal, moved on by the loop | Integration | [companion-api.test.ts:189](https://github.com/Orsi88/moki/blob/main/tests/companion-api.test.ts#L189) |
 
 ### IDE: context and MCP server
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the open folder finds its project: linked folder first, subfolders too | Integration | [companion.test.ts:47](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L47) |
-| 2 | resources: own context and notes, shared context waits for the person, no secrets | Integration | [companion.test.ts:56](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L56) |
-| 3 | isolation: ids of other projects or paths outside are refused | Integration | [companion.test.ts:75](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L75) |
-| 4 | diagram sources are readable context resources while shared selection and sensitive-file rules stay in force | Integration | [companion.test.ts:84](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L84) |
-| 5 | manual resources are hidden until selected; modes are saved in companion.json | Integration | [companion.test.ts:124](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L124) |
-| 6 | context pack: selected text first within the budget, then related references | Integration | [companion.test.ts:141](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L141) |
-| 7 | MCP: initialize, tools/list, tools/call, and every call is logged | Integration | [companion.test.ts:155](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L155) |
-| 8 | MCP: the session is bound to one project, or explains why not | Integration | [companion.test.ts:175](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L175) |
-| 9 | MCP server over stdio | Integration | [companion.test.ts:187](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L187) |
-| 10 | a PDF and a file outside the standard folders stay readable, and context stays ahead of them | Integration | [companion.test.ts:203](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/companion.test.ts#L203) |
+| 1 | the open folder finds its project: linked folder first, subfolders too | Integration | [companion.test.ts:47](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L47) |
+| 2 | resources: own context and notes, shared context waits for the person, no secrets | Integration | [companion.test.ts:56](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L56) |
+| 3 | isolation: ids of other projects or paths outside are refused | Integration | [companion.test.ts:75](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L75) |
+| 4 | diagram sources are readable context resources while shared selection and sensitive-file rules stay in force | Integration | [companion.test.ts:84](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L84) |
+| 5 | manual resources are hidden until selected; modes are saved in companion.json | Integration | [companion.test.ts:124](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L124) |
+| 6 | context pack: selected text first within the budget, then related references | Integration | [companion.test.ts:141](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L141) |
+| 7 | MCP: initialize, tools/list, tools/call, and every call is logged | Integration | [companion.test.ts:155](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L155) |
+| 8 | MCP: the session is bound to one project, or explains why not | Integration | [companion.test.ts:175](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L175) |
+| 9 | MCP server over stdio | Integration | [companion.test.ts:187](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L187) |
+| 10 | a PDF and a file outside the standard folders stay readable, and context stays ahead of them | Integration | [companion.test.ts:203](https://github.com/Orsi88/moki/blob/main/tests/companion.test.ts#L203) |
 
 ### IDE icon
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the status bar cat: one glyph at U+E000, in the codicon metrics | Unit | [icon-font.test.mjs:24](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/icon-font.test.mjs#L24) |
-| 2 | path flattening: lines, curves and arcs end where the SVG does | Unit | [icon-font.test.mjs:39](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/icon-font.test.mjs#L39) |
+| 1 | the status bar cat: one glyph at U+E000, in the codicon metrics | Unit | [icon-font.test.mjs:24](https://github.com/Orsi88/moki/blob/main/tests/icon-font.test.mjs#L24) |
+| 2 | path flattening: lines, curves and arcs end where the SVG does | Unit | [icon-font.test.mjs:39](https://github.com/Orsi88/moki/blob/main/tests/icon-font.test.mjs#L39) |
 
 ### Framework
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | real repository passes validation | Integration | [framework.test.mjs:36](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L36) |
-| 2 | fixture passes validation, including mirrors | Integration | [framework.test.mjs:40](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L40) |
-| 3 | validator rejects structural problems | Unit | [framework.test.mjs:45](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L45) |
-| 4 | validator checks workflows | Unit | [framework.test.mjs:71](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L71) |
-| 5 | validator accepts text-only activities and checks every skill of a combined activity | Unit | [framework.test.mjs:92](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L92) |
-| 6 | build drift is detected | Unit | [framework.test.mjs:106](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L106) |
-| 7 | frontmatter parser | Unit | [framework.test.mjs:117](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L117) |
-| 8 | read-only agents become Claude Code subagents without the editing tools | Unit | [framework.test.mjs:125](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L125) |
-| 9 | framework agents are for developing Moki only: no project can use them | Unit | [framework.test.mjs:133](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L133) |
-| 10 | artifact check | Unit | [framework.test.mjs:140](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L140) |
-| 11 | secret check | Unit | [framework.test.mjs:157](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L157) |
-| 12 | state schema | Unit | [framework.test.mjs:170](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L170) |
-| 13 | xlsx round trip and missing sheet warning | Unit | [framework.test.mjs:191](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L191) |
-| 14 | xlsx fill keeps the model, clears example rows and maps headers | Unit | [framework.test.mjs:203](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L203) |
-| 15 | docx: images, links, placeholders and example models | Unit | [framework.test.mjs:217](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L217) |
-| 16 | output checks | Unit | [framework.test.mjs:241](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L241) |
-| 17 | qa assistant: activities, prompts, paths, inbox copies | Integration | [framework.test.mjs:259](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L259) |
-| 18 | markdown: deep lists, setext headings, rules and autolinks | Unit | [framework.test.mjs:287](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L287) |
-| 19 | markdown diagrams stay escaped until the app draws them | Unit | [framework.test.mjs:303](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L303) |
-| 20 | markdown to html | Unit | [framework.test.mjs:312](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/framework.test.mjs#L312) |
-| 21 | memory battery: smaps_rollup gives RSS, PSS and USS (private clean + dirty) in kB | Unit | [perf-proc-stats.test.ts:16](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L16) |
-| 22 | memory battery: a text without a Pss line is not a reading | Unit | [perf-proc-stats.test.ts:20](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L20) |
-| 23 | memory battery: readProc falls back to the RSS of statm (pss and uss unknown) and to zero when nothing is readable | Unit | [perf-proc-stats.test.ts:25](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L25) |
-| 24 | memory battery: Electron process types map to the groups of the report, anything else is other | Unit | [perf-proc-stats.test.ts:33](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L33) |
-| 25 | memory battery: processes are summed per group and in total, a field nobody had stays null | Unit | [perf-proc-stats.test.ts:37](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L37) |
-| 26 | memory battery: the median of several readings is taken per group and field, and flattens to bt_<group>_<field>_mb | Unit | [perf-proc-stats.test.ts:49](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L49) |
-| 27 | memory battery: the compare breakdown lists each group and field with the change in MB and % | Unit | [perf-proc-stats.test.ts:57](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/perf-proc-stats.test.ts#L57) |
+| 1 | real repository passes validation | Integration | [framework.test.mjs:36](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L36) |
+| 2 | fixture passes validation, including mirrors | Integration | [framework.test.mjs:40](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L40) |
+| 3 | validator rejects structural problems | Unit | [framework.test.mjs:45](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L45) |
+| 4 | validator checks workflows | Unit | [framework.test.mjs:71](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L71) |
+| 5 | validator accepts text-only activities and checks every skill of a combined activity | Unit | [framework.test.mjs:92](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L92) |
+| 6 | build drift is detected | Unit | [framework.test.mjs:106](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L106) |
+| 7 | frontmatter parser | Unit | [framework.test.mjs:117](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L117) |
+| 8 | read-only agents become Claude Code subagents without the editing tools | Unit | [framework.test.mjs:125](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L125) |
+| 9 | framework agents are for developing Moki only: no project can use them | Unit | [framework.test.mjs:133](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L133) |
+| 10 | artifact check | Unit | [framework.test.mjs:140](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L140) |
+| 11 | secret check | Unit | [framework.test.mjs:157](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L157) |
+| 12 | state schema | Unit | [framework.test.mjs:170](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L170) |
+| 13 | xlsx round trip and missing sheet warning | Unit | [framework.test.mjs:191](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L191) |
+| 14 | xlsx fill keeps the model, clears example rows and maps headers | Unit | [framework.test.mjs:203](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L203) |
+| 15 | docx: images, links, placeholders and example models | Unit | [framework.test.mjs:217](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L217) |
+| 16 | output checks | Unit | [framework.test.mjs:241](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L241) |
+| 17 | qa assistant: activities, prompts, paths, inbox copies | Integration | [framework.test.mjs:259](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L259) |
+| 18 | markdown: deep lists, setext headings, rules and autolinks | Unit | [framework.test.mjs:287](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L287) |
+| 19 | markdown diagrams stay escaped until the app draws them | Unit | [framework.test.mjs:303](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L303) |
+| 20 | markdown to html | Unit | [framework.test.mjs:312](https://github.com/Orsi88/moki/blob/main/tests/framework.test.mjs#L312) |
+| 21 | memory battery: smaps_rollup gives RSS, PSS and USS (private clean + dirty) in kB | Unit | [perf-proc-stats.test.ts:16](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L16) |
+| 22 | memory battery: a text without a Pss line is not a reading | Unit | [perf-proc-stats.test.ts:20](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L20) |
+| 23 | memory battery: readProc falls back to the RSS of statm (pss and uss unknown) and to zero when nothing is readable | Unit | [perf-proc-stats.test.ts:25](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L25) |
+| 24 | memory battery: Electron process types map to the groups of the report, anything else is other | Unit | [perf-proc-stats.test.ts:33](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L33) |
+| 25 | memory battery: processes are summed per group and in total, a field nobody had stays null | Unit | [perf-proc-stats.test.ts:37](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L37) |
+| 26 | memory battery: the median of several readings is taken per group and field, and flattens to bt_<group>_<field>_mb | Unit | [perf-proc-stats.test.ts:49](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L49) |
+| 27 | memory battery: the compare breakdown lists each group and field with the change in MB and % | Unit | [perf-proc-stats.test.ts:57](https://github.com/Orsi88/moki/blob/main/tests/perf-proc-stats.test.ts#L57) |
 
 ### Documentation
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | every page of docs/wiki.json is built, with Home, the sidebar and the footer | Unit | [wiki.test.mjs:12](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/wiki.test.mjs#L12) |
-| 2 | the front page comes from docs/home.md in both languages, with the open-source credits; the sidebar has both languages | Unit | [wiki.test.mjs:20](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/wiki.test.mjs#L20) |
-| 3 | links become wiki pages or GitHub links; a page says where it is edited and links its translation | Unit | [wiki.test.mjs:33](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/wiki.test.mjs#L33) |
-| 4 | another branch gets the in-development note; a broken link stops the build | Unit | [wiki.test.mjs:49](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/wiki.test.mjs#L49) |
+| 1 | every page of docs/wiki.json is built, with Home, the sidebar and the footer | Unit | [wiki.test.mjs:12](https://github.com/Orsi88/moki/blob/main/tests/wiki.test.mjs#L12) |
+| 2 | the front page comes from docs/home.md in both languages, with the open-source credits; the sidebar has both languages | Unit | [wiki.test.mjs:20](https://github.com/Orsi88/moki/blob/main/tests/wiki.test.mjs#L20) |
+| 3 | links become wiki pages or GitHub links; a page says where it is edited and links its translation | Unit | [wiki.test.mjs:33](https://github.com/Orsi88/moki/blob/main/tests/wiki.test.mjs#L33) |
+| 4 | another branch gets the in-development note; a broken link stops the build | Unit | [wiki.test.mjs:49](https://github.com/Orsi88/moki/blob/main/tests/wiki.test.mjs#L49) |
 
 ### Configurador
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the plan keeps only known kinds with object data; routine and project steps need a project | Unit | [configurator.test.ts:29](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/configurator.test.ts#L29) |
-| 2 | applying uses the app checks: valid steps are made, an invalid one fails alone with its reason | Integration | [configurator.test.ts:49](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/configurator.test.ts#L49) |
-| 3 | npm run configure applies a plan file from a terminal the same way | Integration | [configurator.test.ts:64](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/configurator.test.ts#L64) |
+| 1 | the plan keeps only known kinds with object data; routine and project steps need a project | Unit | [configurator.test.ts:29](https://github.com/Orsi88/moki/blob/main/tests/configurator.test.ts#L29) |
+| 2 | applying uses the app checks: valid steps are made, an invalid one fails alone with its reason | Integration | [configurator.test.ts:49](https://github.com/Orsi88/moki/blob/main/tests/configurator.test.ts#L49) |
+| 3 | npm run configure applies a plan file from a terminal the same way | Integration | [configurator.test.ts:64](https://github.com/Orsi88/moki/blob/main/tests/configurator.test.ts#L64) |
 
 ### ArtCraft apps download
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | craft apps: fixed list with unique ids and a storytold repo | Unit | [desktop.test.ts:3049](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3049) |
-| 2 | craft apps: Linux package family from os-release | Unit | [desktop.test.ts:3056](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3056) |
-| 3 | craft apps: the files for each system, recommended first, and exact names only | Unit | [desktop.test.ts:3068](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3068) |
-| 4 | craft download: lists the 16 apps and shows what would be downloaded | Integration | [desktop.test.ts:3123](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3123) |
-| 5 | craft download: GitHub digest verifies and the folder is revealed | Integration | [desktop.test.ts:3134](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3134) |
-| 6 | craft download: SHA256SUMS.txt is used when there is no digest | Integration | [desktop.test.ts:3145](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3145) |
-| 7 | craft download: no digest and no listed checksum is refused before the dialog | Integration | [desktop.test.ts:3151](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3151) |
-| 8 | craft download: a hash that does not match removes the file | Integration | [desktop.test.ts:3159](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3159) |
-| 9 | craft download: GitHub errors and no network say what to do | Integration | [desktop.test.ts:3165](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3165) |
-| 10 | craft download: no file for this system, and unsafe names are ignored | Integration | [desktop.test.ts:3175](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3175) |
-| 11 | craft download: Fedora is offered rpm first, AppImage second, never deb or unknown names | Integration | [desktop.test.ts:3181](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3181) |
-| 12 | craft download: a newer release after the review, and a cancelled dialog | Integration | [desktop.test.ts:3200](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3200) |
-| 13 | craft download: the URL is built by Moki, the extension is added, a failed write leaves nothing | Integration | [desktop.test.ts:3210](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/desktop.test.ts#L3210) |
+| 1 | craft apps: fixed list with unique ids and a storytold repo | Unit | [desktop.test.ts:3049](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3049) |
+| 2 | craft apps: Linux package family from os-release | Unit | [desktop.test.ts:3056](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3056) |
+| 3 | craft apps: the files for each system, recommended first, and exact names only | Unit | [desktop.test.ts:3068](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3068) |
+| 4 | craft download: lists the 16 apps and shows what would be downloaded | Integration | [desktop.test.ts:3123](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3123) |
+| 5 | craft download: GitHub digest verifies and the folder is revealed | Integration | [desktop.test.ts:3134](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3134) |
+| 6 | craft download: SHA256SUMS.txt is used when there is no digest | Integration | [desktop.test.ts:3145](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3145) |
+| 7 | craft download: no digest and no listed checksum is refused before the dialog | Integration | [desktop.test.ts:3151](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3151) |
+| 8 | craft download: a hash that does not match removes the file | Integration | [desktop.test.ts:3159](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3159) |
+| 9 | craft download: GitHub errors and no network say what to do | Integration | [desktop.test.ts:3165](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3165) |
+| 10 | craft download: no file for this system, and unsafe names are ignored | Integration | [desktop.test.ts:3175](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3175) |
+| 11 | craft download: Fedora is offered rpm first, AppImage second, never deb or unknown names | Integration | [desktop.test.ts:3181](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3181) |
+| 12 | craft download: a newer release after the review, and a cancelled dialog | Integration | [desktop.test.ts:3200](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3200) |
+| 13 | craft download: the URL is built by Moki, the extension is added, a failed write leaves nothing | Integration | [desktop.test.ts:3210](https://github.com/Orsi88/moki/blob/main/tests/desktop.test.ts#L3210) |
 
 ### Diagrams
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | diagram reviews and old HTML comments reopen from one existing store without changing sources | Integration | [diagram-comments.test.ts:23](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L23) |
-| 2 | diagram threads preserve author, original anchor and dates through edits, replies, colors and resolving | Integration | [diagram-comments.test.ts:37](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L37) |
-| 3 | source changes retain every review anchor, while saved view records the current source separately | Integration | [diagram-comments.test.ts:52](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L52) |
-| 4 | viewport-only entries reopen, follow file and folder renames and survive the last comment removal | Integration | [diagram-comments.test.ts:67](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L67) |
-| 5 | HTML and diagram APIs reject each other anchors and never edit another review kind | Integration | [diagram-comments.test.ts:82](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L82) |
-| 6 | diagram contracts reject malformed hashes, coordinates, regions, colors, resolving values and viewport bounds | Integration | [diagram-comments.test.ts:97](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L97) |
-| 7 | persisted view and anchors contain only the reviewed contract, without caller-supplied source or drafts | Integration | [diagram-comments.test.ts:112](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L112) |
-| 8 | legacy comment and reply limits also protect diagram reviews and malformed stored data is not replaced | Integration | [diagram-comments.test.ts:123](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-comments.test.ts#L123) |
-| 9 | diagram extensions preview as read-only source and a file read never calls a renderer | Integration | [diagram-render.test.ts:37](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L37) |
-| 10 | Kroki settings stay in their project and remote source transmission requires explicit HTTPS consent | Integration | [diagram-render.test.ts:63](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L63) |
-| 11 | Kroki POSTs only synthetic source to the four fixed SVG routes with bounded response handling | Integration | [diagram-render.test.ts:83](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L83) |
-| 12 | renderer redirects, non-SVG responses, large bodies, HTTP errors and timeouts fail without a fallback | Integration | [diagram-render.test.ts:102](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L102) |
-| 13 | source resource loaders are refused before rendering and local Mermaid makes no HTTP call | Integration | [diagram-render.test.ts:125](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L125) |
-| 14 | SVG export accepts drawing primitives and local references but refuses active XML, CSS and namespaces | Integration | [diagram-render.test.ts:145](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L145) |
-| 15 | export and copy validate PNGs and SVGs, use native destinations and preserve the source | Integration | [diagram-render.test.ts:155](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L155) |
-| 16 | diagram service caps simultaneous Kroki renders and releases slots after completion | Integration | [diagram-render.test.ts:184](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L184) |
-| 17 | an Excalidraw file opens as a drawing and only a scene can be saved back | Integration | [diagram-render.test.ts:200](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-render.test.ts#L200) |
-| 18 | diagram fit and manual zoom keep the supported magnification range | Unit | [diagram-viewport.test.ts:5](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-viewport.test.ts#L5) |
-| 19 | zooming around a cursor preserves its normalized diagram coordinates | Unit | [diagram-viewport.test.ts:18](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-viewport.test.ts#L18) |
-| 20 | diagram comments use normalized bounds unaffected by viewport position | Unit | [diagram-viewport.test.ts:30](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/diagram-viewport.test.ts#L30) |
+| 1 | diagram reviews and old HTML comments reopen from one existing store without changing sources | Integration | [diagram-comments.test.ts:23](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L23) |
+| 2 | diagram threads preserve author, original anchor and dates through edits, replies, colors and resolving | Integration | [diagram-comments.test.ts:37](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L37) |
+| 3 | source changes retain every review anchor, while saved view records the current source separately | Integration | [diagram-comments.test.ts:52](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L52) |
+| 4 | viewport-only entries reopen, follow file and folder renames and survive the last comment removal | Integration | [diagram-comments.test.ts:67](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L67) |
+| 5 | HTML and diagram APIs reject each other anchors and never edit another review kind | Integration | [diagram-comments.test.ts:82](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L82) |
+| 6 | diagram contracts reject malformed hashes, coordinates, regions, colors, resolving values and viewport bounds | Integration | [diagram-comments.test.ts:97](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L97) |
+| 7 | persisted view and anchors contain only the reviewed contract, without caller-supplied source or drafts | Integration | [diagram-comments.test.ts:112](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L112) |
+| 8 | legacy comment and reply limits also protect diagram reviews and malformed stored data is not replaced | Integration | [diagram-comments.test.ts:123](https://github.com/Orsi88/moki/blob/main/tests/diagram-comments.test.ts#L123) |
+| 9 | diagram extensions preview as read-only source and a file read never calls a renderer | Integration | [diagram-render.test.ts:37](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L37) |
+| 10 | Kroki settings stay in their project and remote source transmission requires explicit HTTPS consent | Integration | [diagram-render.test.ts:63](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L63) |
+| 11 | Kroki POSTs only synthetic source to the four fixed SVG routes with bounded response handling | Integration | [diagram-render.test.ts:83](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L83) |
+| 12 | renderer redirects, non-SVG responses, large bodies, HTTP errors and timeouts fail without a fallback | Integration | [diagram-render.test.ts:102](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L102) |
+| 13 | source resource loaders are refused before rendering and local Mermaid makes no HTTP call | Integration | [diagram-render.test.ts:125](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L125) |
+| 14 | SVG export accepts drawing primitives and local references but refuses active XML, CSS and namespaces | Integration | [diagram-render.test.ts:145](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L145) |
+| 15 | export and copy validate PNGs and SVGs, use native destinations and preserve the source | Integration | [diagram-render.test.ts:155](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L155) |
+| 16 | diagram service caps simultaneous Kroki renders and releases slots after completion | Integration | [diagram-render.test.ts:184](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L184) |
+| 17 | an Excalidraw file opens as a drawing and only a scene can be saved back | Integration | [diagram-render.test.ts:200](https://github.com/Orsi88/moki/blob/main/tests/diagram-render.test.ts#L200) |
+| 18 | diagram fit and manual zoom keep the supported magnification range | Unit | [diagram-viewport.test.ts:5](https://github.com/Orsi88/moki/blob/main/tests/diagram-viewport.test.ts#L5) |
+| 19 | zooming around a cursor preserves its normalized diagram coordinates | Unit | [diagram-viewport.test.ts:18](https://github.com/Orsi88/moki/blob/main/tests/diagram-viewport.test.ts#L18) |
+| 20 | diagram comments use normalized bounds unaffected by viewport position | Unit | [diagram-viewport.test.ts:30](https://github.com/Orsi88/moki/blob/main/tests/diagram-viewport.test.ts#L30) |
 
 ### Routines
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the next daily run is 08:00 in that time zone, including summer time | Unit | [routines.test.ts:52](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L52) |
-| 2 | a missed slot runs once; skip and next still run an on-time slot | Unit | [routines.test.ts:56](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L56) |
-| 3 | weekly days, month-end and intervals use their configured values | Unit | [routines.test.ts:65](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L65) |
-| 4 | the first snapshot is a baseline, identical content is unchanged | Unit | [routines.test.ts:70](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L70) |
-| 5 | a changed item starts its AI in the background and becomes reviewable only after the delivered analysis | Integration | [routines.test.ts:77](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L77) |
-| 6 | closing a notification removes only that one | Integration | [routines.test.ts:101](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L101) |
-| 7 | internal and system notification preferences are independent | Integration | [routines.test.ts:113](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L113) |
-| 8 | a workspace switch interrupts the check without writing into the other workspace | Integration | [routines.test.ts:125](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L125) |
-| 9 | an edit made during a scheduled read is preserved | Integration | [routines.test.ts:141](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L141) |
-| 10 | an AI limit of zero is retained and prevents AI launch without losing the change | Integration | [routines.test.ts:150](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L150) |
-| 11 | a conflict in the second file leaves both files untouched | Integration | [routines.test.ts:161](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L161) |
-| 12 | the exact reviewed changes can apply, including empty text; the journal is not another proposal | Integration | [routines.test.ts:174](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L174) |
-| 13 | invalid proposal ids and executable target files are refused | Integration | [routines.test.ts:186](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L186) |
-| 14 | a failed analysis cannot become an approvable proposal | Integration | [routines.test.ts:197](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L197) |
-| 15 | archiving keeps history available while removing the routine from the active list | Integration | [routines.test.ts:205](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L205) |
-| 16 | an interrupted file application recovers its journal without repeating writes | Integration | [routines.test.ts:213](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L213) |
-| 17 | an MCP tool error is a failed read and never becomes a baseline | Integration | [routines.test.ts:227](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L227) |
-| 18 | a query follows every record it returns: new, changed and gone, with the project name in its arguments | Integration | [routines.test.ts:235](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L235) |
-| 19 | a folder source reports new, edited and deleted files and refuses paths outside the project | Integration | [routines.test.ts:253](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L253) |
-| 20 | a files source follows only the files it names | Integration | [routines.test.ts:271](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L271) |
-| 21 | MCP JSON and matching Azure DevOps envelopes remain data, including instruction-like strings | Integration | [routines.test.ts:285](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L285) |
-| 22 | an unrecognized, mismatched or truncated MCP envelope is never extracted as JSON | Integration | [routines.test.ts:295](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L295) |
-| 23 | a hierarchical Azure query reads unique items and detects revisions, additions and removals | Integration | [routines.test.ts:308](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L308) |
-| 24 | hierarchical query endpoints are deduplicated across bounded item batches | Integration | [routines.test.ts:339](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L339) |
-| 25 | an incomplete or invalid item batch cannot replace the last successful baseline | Integration | [routines.test.ts:354](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L354) |
-| 26 | a later item batch failure never records a partial baseline | Integration | [routines.test.ts:379](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L379) |
-| 27 | empty trees are valid while invalid references and reached query limits stop before item reads | Integration | [routines.test.ts:395](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L395) |
-| 28 | flat query results and explicit advanced fields retain their existing interpretation | Integration | [routines.test.ts:415](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L415) |
-| 29 | a workspace switch during item hydration interrupts before the next batch | Integration | [routines.test.ts:429](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/routines.test.ts#L429) |
+| 1 | the next daily run is 08:00 in that time zone, including summer time | Unit | [routines.test.ts:52](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L52) |
+| 2 | a missed slot runs once; skip and next still run an on-time slot | Unit | [routines.test.ts:56](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L56) |
+| 3 | weekly days, month-end and intervals use their configured values | Unit | [routines.test.ts:65](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L65) |
+| 4 | the first snapshot is a baseline, identical content is unchanged | Unit | [routines.test.ts:70](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L70) |
+| 5 | a changed item starts its AI in the background and becomes reviewable only after the delivered analysis | Integration | [routines.test.ts:77](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L77) |
+| 6 | closing a notification removes only that one | Integration | [routines.test.ts:101](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L101) |
+| 7 | internal and system notification preferences are independent | Integration | [routines.test.ts:113](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L113) |
+| 8 | a workspace switch interrupts the check without writing into the other workspace | Integration | [routines.test.ts:125](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L125) |
+| 9 | an edit made during a scheduled read is preserved | Integration | [routines.test.ts:141](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L141) |
+| 10 | an AI limit of zero is retained and prevents AI launch without losing the change | Integration | [routines.test.ts:150](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L150) |
+| 11 | a conflict in the second file leaves both files untouched | Integration | [routines.test.ts:161](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L161) |
+| 12 | the exact reviewed changes can apply, including empty text; the journal is not another proposal | Integration | [routines.test.ts:174](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L174) |
+| 13 | invalid proposal ids and executable target files are refused | Integration | [routines.test.ts:186](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L186) |
+| 14 | a failed analysis cannot become an approvable proposal | Integration | [routines.test.ts:197](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L197) |
+| 15 | archiving keeps history available while removing the routine from the active list | Integration | [routines.test.ts:205](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L205) |
+| 16 | an interrupted file application recovers its journal without repeating writes | Integration | [routines.test.ts:213](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L213) |
+| 17 | an MCP tool error is a failed read and never becomes a baseline | Integration | [routines.test.ts:227](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L227) |
+| 18 | a query follows every record it returns: new, changed and gone, with the project name in its arguments | Integration | [routines.test.ts:235](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L235) |
+| 19 | a folder source reports new, edited and deleted files and refuses paths outside the project | Integration | [routines.test.ts:253](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L253) |
+| 20 | a files source follows only the files it names | Integration | [routines.test.ts:271](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L271) |
+| 21 | MCP JSON and matching Azure DevOps envelopes remain data, including instruction-like strings | Integration | [routines.test.ts:285](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L285) |
+| 22 | an unrecognized, mismatched or truncated MCP envelope is never extracted as JSON | Integration | [routines.test.ts:295](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L295) |
+| 23 | a hierarchical Azure query reads unique items and detects revisions, additions and removals | Integration | [routines.test.ts:308](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L308) |
+| 24 | hierarchical query endpoints are deduplicated across bounded item batches | Integration | [routines.test.ts:339](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L339) |
+| 25 | an incomplete or invalid item batch cannot replace the last successful baseline | Integration | [routines.test.ts:354](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L354) |
+| 26 | a later item batch failure never records a partial baseline | Integration | [routines.test.ts:379](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L379) |
+| 27 | empty trees are valid while invalid references and reached query limits stop before item reads | Integration | [routines.test.ts:395](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L395) |
+| 28 | flat query results and explicit advanced fields retain their existing interpretation | Integration | [routines.test.ts:415](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L415) |
+| 29 | a workspace switch during item hydration interrupts before the next batch | Integration | [routines.test.ts:429](https://github.com/Orsi88/moki/blob/main/tests/routines.test.ts#L429) |
 
 ## Interface tests
 
@@ -788,268 +786,268 @@ Run with `npm run test:ui`. Each area is a block of `tests/ui/app.spec.ts`; its 
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | Moki restores document tabs, active mode and scroll after leaving, reloading and deleting a file | Interface | [ui/app.spec.ts:64](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L64) |
-| 2 | Moki restores scroll after PDF pages load asynchronously | Interface | [ui/app.spec.ts:137](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L137) |
-| 3 | Moki quick notes stay available over a project, collapsed sidebar and settings without replacing the current view | Interface | [ui/app.spec.ts:164](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L164) |
-| 4 | Moki themed confirmations wait for a decision, trap focus and preserve the file when cancelled | Interface | [ui/app.spec.ts:246](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L246) |
-| 5 | Moki dialogs follow all palettes in both modes and update an already-open notebook | Interface | [ui/app.spec.ts:310](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L310) |
+| 1 | Moki restores document tabs, active mode and scroll after leaving, reloading and deleting a file | Interface | [ui/app.spec.ts:64](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L64) |
+| 2 | Moki restores scroll after PDF pages load asynchronously | Interface | [ui/app.spec.ts:137](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L137) |
+| 3 | Moki quick notes stay available over a project, collapsed sidebar and settings without replacing the current view | Interface | [ui/app.spec.ts:164](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L164) |
+| 4 | Moki themed confirmations wait for a decision, trap focus and preserve the file when cancelled | Interface | [ui/app.spec.ts:246](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L246) |
+| 5 | Moki dialogs follow all palettes in both modes and update an already-open notebook | Interface | [ui/app.spec.ts:310](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L310) |
 
 ### Settings (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | Templates scrolls and its controls share one size | Interface | [ui/app.spec.ts:392](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L392) |
-| 2 | a chosen logo shows in the form and in the preview | Interface | [ui/app.spec.ts:414](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L414) |
-| 3 | a watermark text shows on the preview page | Interface | [ui/app.spec.ts:423](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L423) |
-| 4 | templates are a list: a new one tagged with a project applies only to it | Interface | [ui/app.spec.ts:428](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L428) |
-| 5 | Skills is one list like the other tabs: filter tabs, search, a detail; Add a skill has its own page | Interface | [ui/app.spec.ts:451](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L451) |
-| 6 | an agent shows what it needs and delivers; your copy edits it, MCPs and AI included | Interface | [ui/app.spec.ts:475](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L475) |
-| 7 | your agent: description and instructions in text fields, skills searched and added, one Save; tags say which projects it reaches | Interface | [ui/app.spec.ts:501](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L501) |
-| 8 | an operation links agents with arrows: approval, which output answers which input, saved in the list | Interface | [ui/app.spec.ts:550](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L550) |
+| 1 | Templates scrolls and its controls share one size | Interface | [ui/app.spec.ts:392](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L392) |
+| 2 | a chosen logo shows in the form and in the preview | Interface | [ui/app.spec.ts:414](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L414) |
+| 3 | a watermark text shows on the preview page | Interface | [ui/app.spec.ts:423](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L423) |
+| 4 | templates are a list: a new one tagged with a project applies only to it | Interface | [ui/app.spec.ts:428](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L428) |
+| 5 | Skills is one list like the other tabs: filter tabs, search, a detail; Add a skill has its own page | Interface | [ui/app.spec.ts:451](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L451) |
+| 6 | an agent shows what it needs and delivers; your copy edits it, MCPs and AI included | Interface | [ui/app.spec.ts:475](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L475) |
+| 7 | your agent: description and instructions in text fields, skills searched and added, one Save; tags say which projects it reaches | Interface | [ui/app.spec.ts:501](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L501) |
+| 8 | an operation links agents with arrows: approval, which output answers which input, saved in the list | Interface | [ui/app.spec.ts:550](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L550) |
 
 ### Tags (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | a project tag brings the other project into the activity context | Interface | [ui/app.spec.ts:692](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L692) |
-| 2 | ES translates the workspace picker and the rest of the app, survives reload, and keeps EN and PT-BR working | Interface | [ui/app.spec.ts:718](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L718) |
+| 1 | a project tag brings the other project into the activity context | Interface | [ui/app.spec.ts:692](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L692) |
+| 2 | ES translates the workspace picker and the rest of the app, survives reload, and keeps EN and PT-BR working | Interface | [ui/app.spec.ts:718](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L718) |
 
 ### Workspaces (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the app starts on the workspace picker; a new workspace opens empty and can be switched back | Interface | [ui/app.spec.ts:784](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L784) |
-| 2 | a hidden project is deleted for good only after typing delete | Interface | [ui/app.spec.ts:844](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L844) |
-| 3 | creating a project opens directly without setup or AI planning | Interface | [ui/app.spec.ts:867](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L867) |
-| 4 | a loose note is created from the fixed rail; saved notes open inside the app and in the notebook tabs | Interface | [ui/app.spec.ts:882](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L882) |
+| 1 | the app starts on the workspace picker; a new workspace opens empty and can be switched back | Interface | [ui/app.spec.ts:784](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L784) |
+| 2 | a hidden project is deleted for good only after typing delete | Interface | [ui/app.spec.ts:844](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L844) |
+| 3 | creating a project opens directly without setup or AI planning | Interface | [ui/app.spec.ts:867](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L867) |
+| 4 | a loose note is created from the fixed rail; saved notes open inside the app and in the notebook tabs | Interface | [ui/app.spec.ts:882](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L882) |
 
 ### Project tree (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | right click on a tree item copies its full path | Interface | [ui/app.spec.ts:947](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L947) |
-| 2 | the ⋯ menu creates a file that opens to be written, and a folder at the project root | Interface | [ui/app.spec.ts:957](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L957) |
-| 3 | the sidebar is in blocks: folders, Tracking and Other files, then Project settings and MCPs; the Operations card is in the project panel | Interface | [ui/app.spec.ts:993](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L993) |
-| 4 | the file sidebar resizes, collapses and remembers its width independently of the right panel | Interface | [ui/app.spec.ts:1033](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1033) |
-| 5 | a linked folder shows first in the tree, live, with Open in the IDE; its files open in the app | Interface | [ui/app.spec.ts:1088](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1088) |
-| 6 | typing / in a note lists the formatting commands; a checklist continues on Enter | Interface | [ui/app.spec.ts:1116](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1116) |
-| 7 | the star turns a note into a golden favorite, first in the notes folder | Interface | [ui/app.spec.ts:1161](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1161) |
-| 8 | a project note opens inside the app, and in its notebook with every note of the project as a tab | Interface | [ui/app.spec.ts:1193](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1193) |
+| 1 | right click on a tree item copies its full path | Interface | [ui/app.spec.ts:947](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L947) |
+| 2 | the ⋯ menu creates a file that opens to be written, and a folder at the project root | Interface | [ui/app.spec.ts:957](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L957) |
+| 3 | the sidebar is in blocks: folders, Tracking and Other files, then Project settings and MCPs; the Operations card is in the project panel | Interface | [ui/app.spec.ts:993](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L993) |
+| 4 | the file sidebar resizes, collapses and remembers its width independently of the right panel | Interface | [ui/app.spec.ts:1033](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1033) |
+| 5 | a linked folder shows first in the tree, live, with Open in the IDE; its files open in the app | Interface | [ui/app.spec.ts:1088](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1088) |
+| 6 | typing / in a note lists the formatting commands; a checklist continues on Enter | Interface | [ui/app.spec.ts:1116](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1116) |
+| 7 | the star turns a note into a golden favorite, first in the notes folder | Interface | [ui/app.spec.ts:1161](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1161) |
+| 8 | a project note opens inside the app, and in its notebook with every note of the project as a tab | Interface | [ui/app.spec.ts:1193](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1193) |
 
 ### Operations in a project (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | an operation is started from its form, and moves on as each agent delivers its files | Interface | [ui/app.spec.ts:1270](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1270) |
-| 2 | an operation starts from the assistant card: its steps keep their agent and each AI is changed with the same pick | Interface | [ui/app.spec.ts:1373](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1373) |
-| 3 | a result picks the arrow: rejected goes to the fixer and back to the review; no valid result asks the user | Interface | [ui/app.spec.ts:1397](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1397) |
+| 1 | an operation is started from its form, and moves on as each agent delivers its files | Interface | [ui/app.spec.ts:1270](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1270) |
+| 2 | an operation starts from the assistant card: its steps keep their agent and each AI is changed with the same pick | Interface | [ui/app.spec.ts:1373](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1373) |
+| 3 | a result picks the arrow: rejected goes to the fixer and back to the review; no valid result asks the user | Interface | [ui/app.spec.ts:1397](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1397) |
 
 ### Terminals outlive the project screen (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | leaving the project does not close its terminal; opening it again brings the tab back | Interface | [ui/app.spec.ts:1458](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1458) |
-| 2 | the + of the tabs opens categories in place; File creates an empty spreadsheet in Inbox and shows it | Interface | [ui/app.spec.ts:1481](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1481) |
-| 3 | the + menu stays inside the window when the + is at its right edge, on every level | Interface | [ui/app.spec.ts:1503](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1503) |
-| 4 | the + menu offers the ArtCraft apps: 16 apps, launcher first, and a Download button for each | Interface | [ui/app.spec.ts:1530](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1530) |
+| 1 | leaving the project does not close its terminal; opening it again brings the tab back | Interface | [ui/app.spec.ts:1458](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1458) |
+| 2 | the + of the tabs opens categories in place; File creates an empty spreadsheet in Inbox and shows it | Interface | [ui/app.spec.ts:1481](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1481) |
+| 3 | the + menu stays inside the window when the + is at its right edge, on every level | Interface | [ui/app.spec.ts:1503](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1503) |
+| 4 | the + menu offers the ArtCraft apps: 16 apps, launcher first, and a Download button for each | Interface | [ui/app.spec.ts:1530](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1530) |
 
 ### MCP servers list (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | a server is made global or given to chosen projects from its row | Interface | [ui/app.spec.ts:1566](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1566) |
-| 2 | an HTTP server takes an optional OAuth client (id and callback port) under Headers, saved without any secret | Interface | [ui/app.spec.ts:1603](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1603) |
+| 1 | a server is made global or given to chosen projects from its row | Interface | [ui/app.spec.ts:1566](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1566) |
+| 2 | an HTTP server takes an optional OAuth client (id and callback port) under Headers, saved without any secret | Interface | [ui/app.spec.ts:1603](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1603) |
 
 ### PDF comments (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | every PDF toolbar control has the same height | Interface | [ui/app.spec.ts:1696](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1696) |
-| 2 | a selection is commented right on the page; the comment stays beside it, joined by a line | Interface | [ui/app.spec.ts:1709](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1709) |
-| 3 | notes can be inserted between PDF pages, edited and restored | Interface | [ui/app.spec.ts:1769](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1769) |
-| 4 | a .md file opens in its editor and is commented there; the comment is kept inside the file, invisible to other viewers | Interface | [ui/app.spec.ts:1849](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1849) |
-| 5 | visual Markdown editing keeps headings, bold, lists and Windows line endings | Interface | [ui/app.spec.ts:1913](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1913) |
-| 6 | visual editing preserves original spacing and comments when a heading touches a list | Interface | [ui/app.spec.ts:1941](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1941) |
-| 7 | visual editing preserves adjacent headings and list with Windows line endings | Interface | [ui/app.spec.ts:1964](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1964) |
-| 8 | the native viewer has an icon and PDF properties stay visible and save | Interface | [ui/app.spec.ts:1976](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L1976) |
+| 1 | every PDF toolbar control has the same height | Interface | [ui/app.spec.ts:1696](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1696) |
+| 2 | a selection is commented right on the page; the comment stays beside it, joined by a line | Interface | [ui/app.spec.ts:1709](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1709) |
+| 3 | notes can be inserted between PDF pages, edited and restored | Interface | [ui/app.spec.ts:1769](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1769) |
+| 4 | a .md file opens in its editor and is commented there; the comment is kept inside the file, invisible to other viewers | Interface | [ui/app.spec.ts:1849](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1849) |
+| 5 | visual Markdown editing keeps headings, bold, lists and Windows line endings | Interface | [ui/app.spec.ts:1913](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1913) |
+| 6 | visual editing preserves original spacing and comments when a heading touches a list | Interface | [ui/app.spec.ts:1941](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1941) |
+| 7 | visual editing preserves adjacent headings and list with Windows line endings | Interface | [ui/app.spec.ts:1964](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1964) |
+| 8 | the native viewer has an icon and PDF properties stay visible and save | Interface | [ui/app.spec.ts:1976](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L1976) |
 
 ### Activities (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | a new activity is created in Settings, starred, and comes first when opening the AI tool | Interface | [ui/app.spec.ts:2032](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2032) |
-| 2 | text-only activities require a request and keep it through editing | Interface | [ui/app.spec.ts:2059](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2059) |
-| 3 | multiple skills survive saving and reopening, and the prepared request includes them all | Interface | [ui/app.spec.ts:2079](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2079) |
-| 4 | an agent can be created with instructions and no skills | Interface | [ui/app.spec.ts:2103](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2103) |
+| 1 | a new activity is created in Settings, starred, and comes first when opening the AI tool | Interface | [ui/app.spec.ts:2032](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2032) |
+| 2 | text-only activities require a request and keep it through editing | Interface | [ui/app.spec.ts:2059](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2059) |
+| 3 | multiple skills survive saving and reopening, and the prepared request includes them all | Interface | [ui/app.spec.ts:2079](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2079) |
+| 4 | an agent can be created with instructions and no skills | Interface | [ui/app.spec.ts:2103](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2103) |
 
 ### Settings without a project (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | Skills lists the skills of Moki; without a project only the upload can add (for every project) | Interface | [ui/app.spec.ts:2135](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2135) |
+| 1 | Skills lists the skills of Moki; without a project only the upload can add (for every project) | Interface | [ui/app.spec.ts:2135](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2135) |
 
 ### Favorites (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | agents, operations, templates and skills are starred from their cards and come first | Interface | [ui/app.spec.ts:2181](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2181) |
+| 1 | agents, operations, templates and skills are starred from their cards and come first | Interface | [ui/app.spec.ts:2181](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2181) |
 
 ### My AIs and the project panel (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the default AI is set in My AIs and an activity choosing another one keeps it | Interface | [ui/app.spec.ts:2227](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2227) |
-| 2 | one Call catalog lists activities, agents, skills and operations, by kind | Interface | [ui/app.spec.ts:2264](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2264) |
-| 3 | the Call catalog search counts what each kind finds and reports an empty result | Interface | [ui/app.spec.ts:2282](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2282) |
-| 4 | the panel shows the project name and description; they are edited in the project settings | Interface | [ui/app.spec.ts:2297](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2297) |
-| 5 | an activity request appears in executions and follows its registered run | Interface | [ui/app.spec.ts:2317](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2317) |
-| 6 | calling an activity retains required files, optional agent and destination choices | Interface | [ui/app.spec.ts:2348](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2348) |
+| 1 | the default AI is set in My AIs and an activity choosing another one keeps it | Interface | [ui/app.spec.ts:2227](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2227) |
+| 2 | one Call catalog lists activities, agents, skills and operations, by kind | Interface | [ui/app.spec.ts:2264](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2264) |
+| 3 | the Call catalog search counts what each kind finds and reports an empty result | Interface | [ui/app.spec.ts:2282](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2282) |
+| 4 | the panel shows the project name and description; they are edited in the project settings | Interface | [ui/app.spec.ts:2297](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2297) |
+| 5 | an activity request appears in executions and follows its registered run | Interface | [ui/app.spec.ts:2317](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2317) |
+| 6 | calling an activity retains required files, optional agent and destination choices | Interface | [ui/app.spec.ts:2348](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2348) |
 
 ### Run details panel (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the executions card shows all finished activity and operation runs in the right tabs | Interface | [ui/app.spec.ts:2369](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2369) |
-| 2 | shows only the selected activity or operation and distinguishes repeated file names | Interface | [ui/app.spec.ts:2405](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2405) |
+| 1 | the executions card shows all finished activity and operation runs in the right tabs | Interface | [ui/app.spec.ts:2369](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2369) |
+| 2 | shows only the selected activity or operation and distinguishes repeated file names | Interface | [ui/app.spec.ts:2405](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2405) |
 
 ### Tree rename (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | Rename types the name over the row, keeps the extension, and the open tab follows with its text | Interface | [ui/app.spec.ts:2498](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2498) |
-| 2 | F2 starts renaming and Esc goes back; a refused name is explained under the row and the field stays open | Interface | [ui/app.spec.ts:2536](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2536) |
-| 3 | a note is renamed by its title: its file, and the links to it, stay | Interface | [ui/app.spec.ts:2565](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2565) |
-| 4 | what keeps its name shows Rename disabled, with the reason under it; F2 there says why | Interface | [ui/app.spec.ts:2579](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2579) |
+| 1 | Rename types the name over the row, keeps the extension, and the open tab follows with its text | Interface | [ui/app.spec.ts:2498](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2498) |
+| 2 | F2 starts renaming and Esc goes back; a refused name is explained under the row and the field stays open | Interface | [ui/app.spec.ts:2536](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2536) |
+| 3 | a note is renamed by its title: its file, and the links to it, stay | Interface | [ui/app.spec.ts:2565](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2565) |
+| 4 | what keeps its name shows Rename disabled, with the reason under it; F2 there says why | Interface | [ui/app.spec.ts:2579](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2579) |
 
 ### Start screen rename (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | a loose note is renamed from its right-click menu, in place, without moving in the list | Interface | [ui/app.spec.ts:2649](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2649) |
-| 2 | a project note is renamed by its title (F2), and its file stays | Interface | [ui/app.spec.ts:2669](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2669) |
-| 3 | a project gets a new name; its folder and id stay | Interface | [ui/app.spec.ts:2685](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2685) |
+| 1 | a loose note is renamed from its right-click menu, in place, without moving in the list | Interface | [ui/app.spec.ts:2649](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2649) |
+| 2 | a project note is renamed by its title (F2), and its file stays | Interface | [ui/app.spec.ts:2669](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2669) |
+| 3 | a project gets a new name; its folder and id stay | Interface | [ui/app.spec.ts:2685](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2685) |
 
 ### Markdown selection (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | selecting from the start moves nothing: the Comment button floats, disabled, with the reason | Interface | [ui/app.spec.ts:2729](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2729) |
-| 2 | a selection inside one paragraph is still copied with Ctrl+C; the box opens only from the button | Interface | [ui/app.spec.ts:2744](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2744) |
-| 3 | the button goes away when the selection does | Interface | [ui/app.spec.ts:2766](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2766) |
+| 1 | selecting from the start moves nothing: the Comment button floats, disabled, with the reason | Interface | [ui/app.spec.ts:2729](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2729) |
+| 2 | a selection inside one paragraph is still copied with Ctrl+C; the box opens only from the button | Interface | [ui/app.spec.ts:2744](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2744) |
+| 3 | the button goes away when the selection does | Interface | [ui/app.spec.ts:2766](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2766) |
 
 ### Comments in the editor (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the editor shows the comments beside the text, joined to their words | Interface | [ui/app.spec.ts:2823](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2823) |
-| 2 | text with formatting inside is commented from the editor, and saved at once | Interface | [ui/app.spec.ts:2830](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2830) |
-| 3 | a selection over two paragraphs, or in code, cannot be commented: the reason is in the button | Interface | [ui/app.spec.ts:2847](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2847) |
-| 4 | a comment is answered, recolored and deleted from the editor; the words stay | Interface | [ui/app.spec.ts:2856](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2856) |
-| 5 | a comment made while editing saves the edits typed before it | Interface | [ui/app.spec.ts:2877](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2877) |
+| 1 | the editor shows the comments beside the text, joined to their words | Interface | [ui/app.spec.ts:2823](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2823) |
+| 2 | text with formatting inside is commented from the editor, and saved at once | Interface | [ui/app.spec.ts:2830](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2830) |
+| 3 | a selection over two paragraphs, or in code, cannot be commented: the reason is in the button | Interface | [ui/app.spec.ts:2847](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2847) |
+| 4 | a comment is answered, recolored and deleted from the editor; the words stay | Interface | [ui/app.spec.ts:2856](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2856) |
+| 5 | a comment made while editing saves the edits typed before it | Interface | [ui/app.spec.ts:2877](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2877) |
 
 ### One view for Markdown (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | Ctrl+E shows the Markdown source, editable as text and copied whole | Interface | [ui/app.spec.ts:2935](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2935) |
-| 2 | a change made outside Moki while editing is never overwritten: keep mine, or see the new version | Interface | [ui/app.spec.ts:2956](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2956) |
-| 3 | every file opens editable in the formatted editor, with no note, whatever it holds | Interface | [ui/app.spec.ts:2982](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2982) |
-| 4 | a large file opens editable in its source; the reading view shows it formatted | Interface | [ui/app.spec.ts:2992](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L2992) |
-| 5 | a click in a link puts the caret there; Ctrl+click opens it | Interface | [ui/app.spec.ts:3001](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3001) |
+| 1 | Ctrl+E shows the Markdown source, editable as text and copied whole | Interface | [ui/app.spec.ts:2935](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2935) |
+| 2 | a change made outside Moki while editing is never overwritten: keep mine, or see the new version | Interface | [ui/app.spec.ts:2956](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2956) |
+| 3 | every file opens editable in the formatted editor, with no note, whatever it holds | Interface | [ui/app.spec.ts:2982](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2982) |
+| 4 | a large file opens editable in its source; the reading view shows it formatted | Interface | [ui/app.spec.ts:2992](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L2992) |
+| 5 | a click in a link puts the caret there; Ctrl+click opens it | Interface | [ui/app.spec.ts:3001](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3001) |
 
 ### Tables in the editor (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | rows and columns are added and removed from the table's bubble, and saved | Interface | [ui/app.spec.ts:3051](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3051) |
-| 2 | the header row cannot get a row above it nor be deleted: a Markdown table needs it | Interface | [ui/app.spec.ts:3078](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3078) |
-| 3 | Tab in the last cell adds a row; a row and then the table are deleted | Interface | [ui/app.spec.ts:3088](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3088) |
+| 1 | rows and columns are added and removed from the table's bubble, and saved | Interface | [ui/app.spec.ts:3051](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3051) |
+| 2 | the header row cannot get a row above it nor be deleted: a Markdown table needs it | Interface | [ui/app.spec.ts:3078](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3078) |
+| 3 | Tab in the last cell adds a row; a row and then the table are deleted | Interface | [ui/app.spec.ts:3088](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3088) |
 
 ### Requests (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | each request shows the activity it came from and its scenario, or that it was a free request | Interface | [ui/app.spec.ts:3133](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3133) |
-| 2 | the requests are filtered by activity, and the filter is there only when they come from more than one place | Interface | [ui/app.spec.ts:3153](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3153) |
-| 3 | Moki call pastes into the current AI terminal and waits for Enter | Interface | [ui/app.spec.ts:3168](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3168) |
+| 1 | each request shows the activity it came from and its scenario, or that it was a free request | Interface | [ui/app.spec.ts:3133](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3133) |
+| 2 | the requests are filtered by activity, and the filter is there only when they come from more than one place | Interface | [ui/app.spec.ts:3153](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3153) |
+| 3 | Moki call pastes into the current AI terminal and waits for Enter | Interface | [ui/app.spec.ts:3168](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3168) |
 
 ### Project defaults (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the settings open from the project menu and the panel, one section per kind | Interface | [ui/app.spec.ts:3265](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3265) |
-| 2 | a default agent and skill with instructions: a new AI takes the role, uses the skill and waits | Interface | [ui/app.spec.ts:3281](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3281) |
-| 3 | an AI can still open without the project defaults | Interface | [ui/app.spec.ts:3316](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3316) |
-| 4 | one activity that needs no files as the only default starts by itself; defaults come first in Call | Interface | [ui/app.spec.ts:3323](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3323) |
-| 5 | activities and templates are linked here or in the workspace settings, the same tags seen from both sides | Interface | [ui/app.spec.ts:3340](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3340) |
-| 6 | bring to this project: one upload is sorted by kind, linked here and marked in the workspace settings | Interface | [ui/app.spec.ts:3381](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3381) |
+| 1 | the settings open from the project menu and the panel, one section per kind | Interface | [ui/app.spec.ts:3265](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3265) |
+| 2 | a default agent and skill with instructions: a new AI takes the role, uses the skill and waits | Interface | [ui/app.spec.ts:3281](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3281) |
+| 3 | an AI can still open without the project defaults | Interface | [ui/app.spec.ts:3316](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3316) |
+| 4 | one activity that needs no files as the only default starts by itself; defaults come first in Call | Interface | [ui/app.spec.ts:3323](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3323) |
+| 5 | activities and templates are linked here or in the workspace settings, the same tags seen from both sides | Interface | [ui/app.spec.ts:3340](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3340) |
+| 6 | bring to this project: one upload is sorted by kind, linked here and marked in the workspace settings | Interface | [ui/app.spec.ts:3381](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3381) |
 
 ### Tab groups and split views (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | every AI opens its own group; a group is renamed and colored like a browser tab group | Interface | [ui/app.spec.ts:3455](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3455) |
-| 2 | a deliverable of a terminal's run opens in its group by itself, marked new, without taking the screen | Interface | [ui/app.spec.ts:3476](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3476) |
-| 3 | the screen splits: each view has its group and its own tabs; a tab is dragged to the other view | Interface | [ui/app.spec.ts:3495](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3495) |
-| 4 | a note on top (over Settings) is resized from its bottom-right corner | Interface | [ui/app.spec.ts:3519](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3519) |
-| 5 | with many tabs, only the tabs scroll: the split and New buttons stay fixed at the end, same size | Interface | [ui/app.spec.ts:3536](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3536) |
-| 6 | routine settings: intuitive navigation, complete schedules and responsive form | Interface | [ui/app.spec.ts:3581](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3581) |
-| 7 | routine notifications: opening a proposal never applies it, exact changes require confirmation | Interface | [ui/app.spec.ts:3668](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3668) |
-| 8 | templates: upload a base file, see it in the list and tell the AI what to follow | Interface | [ui/app.spec.ts:3714](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/app.spec.ts#L3714) |
+| 1 | every AI opens its own group; a group is renamed and colored like a browser tab group | Interface | [ui/app.spec.ts:3455](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3455) |
+| 2 | a deliverable of a terminal's run opens in its group by itself, marked new, without taking the screen | Interface | [ui/app.spec.ts:3476](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3476) |
+| 3 | the screen splits: each view has its group and its own tabs; a tab is dragged to the other view | Interface | [ui/app.spec.ts:3495](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3495) |
+| 4 | a note on top (over Settings) is resized from its bottom-right corner | Interface | [ui/app.spec.ts:3519](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3519) |
+| 5 | with many tabs, only the tabs scroll: the split and New buttons stay fixed at the end, same size | Interface | [ui/app.spec.ts:3536](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3536) |
+| 6 | routine settings: intuitive navigation, complete schedules and responsive form | Interface | [ui/app.spec.ts:3581](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3581) |
+| 7 | routine notifications: opening a proposal never applies it, exact changes require confirmation | Interface | [ui/app.spec.ts:3668](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3668) |
+| 8 | templates: upload a base file, see it in the list and tell the AI what to follow | Interface | [ui/app.spec.ts:3714](https://github.com/Orsi88/moki/blob/main/tests/ui/app.spec.ts#L3714) |
 
 ### Rendering (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | My AIs distributes cards across the available width | Interface | [ui/diagrams.spec.ts:59](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/diagrams.spec.ts#L59) |
-| 2 | local Mermaid supports zoom, hand movement and persistent region discussions without changing its source | Interface | [ui/diagrams.spec.ts:77](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/diagrams.spec.ts#L77) |
-| 3 | a configured loopback Kroki renders each format and returned SVG is sanitized | Interface | [ui/diagrams.spec.ts:149](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/diagrams.spec.ts#L149) |
-| 4 | project links navigate headings, Markdown and PDF comments, pages and note mentions without rewriting sources | Interface | [ui/internal-links.spec.ts:13](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/internal-links.spec.ts#L13) |
-| 5 | an AI-written .md opens in the formatted editor, keeps what it cannot draw and saves only the edited paragraph | Interface | [ui/md-edit.spec.ts:78](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/md-edit.spec.ts#L78) |
-| 6 | a large .md opens editable in its source, with a note that says why | Interface | [ui/md-edit.spec.ts:111](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/md-edit.spec.ts#L111) |
-| 7 | a file changed outside Moki while it was being edited shows the conflict notice with its two choices | Interface | [ui/md-edit.spec.ts:129](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/md-edit.spec.ts#L129) |
+| 1 | My AIs distributes cards across the available width | Interface | [ui/diagrams.spec.ts:59](https://github.com/Orsi88/moki/blob/main/tests/ui/diagrams.spec.ts#L59) |
+| 2 | local Mermaid supports zoom, hand movement and persistent region discussions without changing its source | Interface | [ui/diagrams.spec.ts:77](https://github.com/Orsi88/moki/blob/main/tests/ui/diagrams.spec.ts#L77) |
+| 3 | a configured loopback Kroki renders each format and returned SVG is sanitized | Interface | [ui/diagrams.spec.ts:149](https://github.com/Orsi88/moki/blob/main/tests/ui/diagrams.spec.ts#L149) |
+| 4 | project links navigate headings, Markdown and PDF comments, pages and note mentions without rewriting sources | Interface | [ui/internal-links.spec.ts:13](https://github.com/Orsi88/moki/blob/main/tests/ui/internal-links.spec.ts#L13) |
+| 5 | an AI-written .md opens in the formatted editor, keeps what it cannot draw and saves only the edited paragraph | Interface | [ui/md-edit.spec.ts:78](https://github.com/Orsi88/moki/blob/main/tests/ui/md-edit.spec.ts#L78) |
+| 6 | a large .md opens editable in its source, with a note that says why | Interface | [ui/md-edit.spec.ts:111](https://github.com/Orsi88/moki/blob/main/tests/ui/md-edit.spec.ts#L111) |
+| 7 | a file changed outside Moki while it was being edited shows the conflict notice with its two choices | Interface | [ui/md-edit.spec.ts:129](https://github.com/Orsi88/moki/blob/main/tests/ui/md-edit.spec.ts#L129) |
 
 ### Activities and runs (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the execution files show each run by its title and only its deliverables | Interface | [ui/hudson.spec.ts:55](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/hudson.spec.ts#L55) |
-| 2 | Hudson proposes, the person unchecks one, and only the kept steps are applied | Interface | [ui/hudson.spec.ts:65](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/hudson.spec.ts#L65) |
+| 1 | the execution files show each run by its title and only its deliverables | Interface | [ui/hudson.spec.ts:55](https://github.com/Orsi88/moki/blob/main/tests/ui/hudson.spec.ts#L55) |
+| 2 | Hudson proposes, the person unchecks one, and only the kept steps are applied | Interface | [ui/hudson.spec.ts:65](https://github.com/Orsi88/moki/blob/main/tests/ui/hudson.spec.ts#L65) |
 
 ### Notes (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | improving the writing is a suggestion: the differences show, and only Accept changes the note | Interface | [ui/note-assist.spec.ts:71](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/note-assist.spec.ts#L71) |
-| 2 | research adds its section at the end of the note when accepted | Interface | [ui/note-assist.spec.ts:96](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/note-assist.spec.ts#L96) |
-| 3 | a loose note: the title is renamed in place in the header, beside the project it can be sent to; no title field, no source pencil | Interface | [ui/note-assist.spec.ts:107](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/note-assist.spec.ts#L107) |
+| 1 | improving the writing is a suggestion: the differences show, and only Accept changes the note | Interface | [ui/note-assist.spec.ts:71](https://github.com/Orsi88/moki/blob/main/tests/ui/note-assist.spec.ts#L71) |
+| 2 | research adds its section at the end of the note when accepted | Interface | [ui/note-assist.spec.ts:96](https://github.com/Orsi88/moki/blob/main/tests/ui/note-assist.spec.ts#L96) |
+| 3 | a loose note: the title is renamed in place in the header, beside the project it can be sent to; no title field, no source pencil | Interface | [ui/note-assist.spec.ts:107](https://github.com/Orsi88/moki/blob/main/tests/ui/note-assist.spec.ts#L107) |
 
 ### Projects (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | execution phases are separate buttons, and the plus is not one of them | Interface | [ui/notes-layout.spec.ts:57](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/notes-layout.spec.ts#L57) |
-| 2 | start-screen sections keep their headings and scroll on their own | Interface | [ui/notes-layout.spec.ts:65](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/notes-layout.spec.ts#L65) |
-| 3 | a formatted note can be edited, with the title beside the project destination | Interface | [ui/notes-layout.spec.ts:90](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/notes-layout.spec.ts#L90) |
+| 1 | execution phases are separate buttons, and the plus is not one of them | Interface | [ui/notes-layout.spec.ts:57](https://github.com/Orsi88/moki/blob/main/tests/ui/notes-layout.spec.ts#L57) |
+| 2 | start-screen sections keep their headings and scroll on their own | Interface | [ui/notes-layout.spec.ts:65](https://github.com/Orsi88/moki/blob/main/tests/ui/notes-layout.spec.ts#L65) |
+| 3 | a formatted note can be edited, with the title beside the project destination | Interface | [ui/notes-layout.spec.ts:90](https://github.com/Orsi88/moki/blob/main/tests/ui/notes-layout.spec.ts#L90) |
 
 ### Launching AI tools (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | a screenshot pasted into an AI terminal is saved and its path typed; a text paste stays text | Interface | [ui/terminal-images.spec.ts:48](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/terminal-images.spec.ts#L48) |
-| 2 | a file dragged from the project tree onto an AI terminal is typed by its full path, not copied | Interface | [ui/terminal-images.spec.ts:77](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/terminal-images.spec.ts#L77) |
+| 1 | a screenshot pasted into an AI terminal is saved and its path typed; a text paste stays text | Interface | [ui/terminal-images.spec.ts:48](https://github.com/Orsi88/moki/blob/main/tests/ui/terminal-images.spec.ts#L48) |
+| 2 | a file dragged from the project tree onto an AI terminal is typed by its full path, not copied | Interface | [ui/terminal-images.spec.ts:77](https://github.com/Orsi88/moki/blob/main/tests/ui/terminal-images.spec.ts#L77) |
 
 ### Documentation (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | the project screen, with a story open in the editor | Interface | [ui/wiki-shots.spec.ts:128](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/wiki-shots.spec.ts#L128) |
-| 2 | Call: one list of activities, agents, skills and operations | Interface | [ui/wiki-shots.spec.ts:136](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/wiki-shots.spec.ts#L136) |
-| 3 | a note with a quick assistant suggestion | Interface | [ui/wiki-shots.spec.ts:144](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/wiki-shots.spec.ts#L144) |
-| 4 | Hudson organizing the files a run left | Interface | [ui/wiki-shots.spec.ts:158](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/wiki-shots.spec.ts#L158) |
+| 1 | the project screen, with a story open in the editor | Interface | [ui/wiki-shots.spec.ts:128](https://github.com/Orsi88/moki/blob/main/tests/ui/wiki-shots.spec.ts#L128) |
+| 2 | Call: one list of activities, agents, skills and operations | Interface | [ui/wiki-shots.spec.ts:136](https://github.com/Orsi88/moki/blob/main/tests/ui/wiki-shots.spec.ts#L136) |
+| 3 | a note with a quick assistant suggestion | Interface | [ui/wiki-shots.spec.ts:144](https://github.com/Orsi88/moki/blob/main/tests/ui/wiki-shots.spec.ts#L144) |
+| 4 | Hudson organizing the files a run left | Interface | [ui/wiki-shots.spec.ts:158](https://github.com/Orsi88/moki/blob/main/tests/ui/wiki-shots.spec.ts#L158) |
 
 ### Document editors (UI)
 
 | # | Scenario | Kind | Where |
 |---|---|---|---|
-| 1 | native Office edits/comments, runnable isolated HTML and the IDE rail shortcut work in the desktop app | Interface | [ui/workspace-features.spec.ts:38](https://github.com/Orsi88/moki/blob/release/0.5.7/tests/ui/workspace-features.spec.ts#L38) |
+| 1 | native Office edits/comments, runnable isolated HTML and the IDE rail shortcut work in the desktop app | Interface | [ui/workspace-features.spec.ts:38](https://github.com/Orsi88/moki/blob/main/tests/ui/workspace-features.spec.ts#L38) |

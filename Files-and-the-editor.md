@@ -1,6 +1,4 @@
-> Generated from [docs/files-and-editor.md](https://github.com/Orsi88/moki/blob/release/0.5.7/docs/files-and-editor.md): edit it there, changes made in the wiki are replaced. Em português: [Arquivos e editor](Arquivos-e-editor).
->
-> **In development:** published from the branch `release/0.5.7`; some of it is not in a release yet.
+> Generated from [docs/files-and-editor.md](https://github.com/Orsi88/moki/blob/main/docs/files-and-editor.md): edit it there, changes made in the wiki are replaced. Em português: [Arquivos e editor](Arquivos-e-editor).
 
 # Files and the editor
 
