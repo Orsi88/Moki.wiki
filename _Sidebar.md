@@ -20,7 +20,7 @@
 - [Routines and notifications](Routines-and-notifications)
 - [Project links](Project-links)
 
-**QA work**
+**Capabilities and workflows**
 
 - [QA skills and agents](QA-skills-and-agents)
 - [Activities](Activities)
@@ -76,7 +76,7 @@
 - [Rotinas e notificações](Rotinas-e-notificações)
 - [Links do projeto](Links-do-projeto)
 
-**Trabalho de QA**
+**Capacidades e fluxos**
 
 - [Skills de QA e agentes](Skills-de-QA-e-agentes)
 - [Atividades](Atividades)

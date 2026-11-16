@@ -8,7 +8,7 @@
 - **Solte um arquivo numa pasta** da árvore para copiá-lo para lá; **arraste um arquivo** da árvore para outra pasta para movê-lo.
 - **Botão direito** (ou o menu ⋯) para: novo arquivo ou pasta, **renomear** (F2), mostrar na pasta, copiar o caminho ou um link, **exportar uma cópia** (só arquivos: salva onde você escolher, sem mudanças), **usar no terminal** (arquivos do Contexto e de Notas: a IA lê como contexto para o que você pedir em seguida), e **apagar** — para a lixeira.
 - **Levar um Markdown comentado para outro Moki:** exporte uma cópia e envie; a outra pessoa solta o arquivo na janela ou numa pasta. Os comentários, com autores e datas, vão dentro do `.md`. Comentários de HTML e de diagramas ficam guardados com o projeto e não vão com a cópia.
-- As pastas fixas (Contexto, Entrada, Notas, Temporários, Arquivos de execuções) são esvaziadas, nunca removidas. Os arquivos que a IA salva aparecem na árvore assim que chegam.
+- As pastas fixas (Contexto, Entrada, Notas, Temporários, Entregas) são esvaziadas, nunca removidas. Os arquivos que a IA salva aparecem na árvore assim que chegam.
 
 ## Markdown: um editor para ler, escrever e comentar
 
@@ -24,7 +24,9 @@ Um `.md` abre num editor formatado ([TipTap](https://tiptap.dev)): títulos, lis
 
 ### Comentários
 
-Selecione um trecho dentro de um parágrafo e um botão **Comentário** aparece ao lado. Os comentários ficam ao lado do texto, ligados às palavras, com cor, respostas, edição e exclusão. Eles moram dentro do próprio arquivo, invisíveis para outros leitores de Markdown, então viajam junto com ele.
+Selecione um trecho — num parágrafo ou atravessando vários — e um botão **Comentário** aparece ao lado. Os comentários ficam ao lado do texto, ligados às palavras, com cor, respostas, edição e exclusão. Eles moram dentro do próprio arquivo, invisíveis para outros leitores de Markdown, então viajam junto com ele.
+
+**Marcadores.** **Clique com o botão direito no texto selecionado** para marcá-lo — ⭐ Importante, 🔍 Revisar, ➕ Completar ou um seu (**Configurações › Marcadores**) — sem caixa de comentário. O ícone fica na margem esquerda, ao lado do trecho marcado (clique nele para trocar o marcador, adicionar um comentário ou remover); ele fica escrito no começo do texto do comentário, `[🔍 Revisar] …`, então viaja com o comentário em todo formato que aceita comentário (Markdown, Word, Excel, PDF, HTML e diagramas), o Word mostra do jeito que está escrito e as IAs leem: peça "revise o que marquei com 🔍" e elas acham. Editar o texto mantém o marcador. Um trecho marcado vira uma área na cor do marcador, com borda arredondada e o ícone no canto; dá para adicionar um comentário depois. Um marcador sobre vários parágrafos vira uma área só em volta deles. Um marcador sem comentário não ocupa cartão na coluna de comentários. No PDF ou numa página HTML, **Marcar área** deixa arrastar um retângulo; ao soltar aparecem os marcadores e **Comentar…**. No HTML a área fica presa ao elemento debaixo dela, então acompanha a página quando a janela muda de tamanho.
 
 ### Diagramas e desenhos
 
@@ -70,12 +72,17 @@ Quando o código-fonte muda, o visualizador é atualizado pelo mecanismo de obse
 
 O Kroki é um serviço separado, não uma dependência JavaScript embarcada no Moki. O [guia oficial de instalação](https://docs.kroki.io/kroki/setup/about-docker-podman/) cobre Docker no Windows e Docker ou Podman no Linux; alguns motores usam contêineres auxiliares. O Moki não instala nem inicia esses serviços automaticamente. Se um servidor configurado estiver indisponível, o código-fonte do arquivo e o restante do Moki continuam acessíveis.
 
+## Código-fonte
+
+Arquivos de código (`.ts`, `.js`, `.py`, `.java`, `.cs`, `.go`, `.css`, `.sql`, `.sh` e muitos outros) abrem **só para leitura**, com as cores de uma IDE e números de linha. Clique no número de uma linha para selecioná-la; **Abrir na IDE** abre o VS Code ou o Cursor no projeto, naquela linha, onde o código é alterado. **Shift+clique** em outro número seleciona um bloco de linhas; a seleção pode ser **comentada** ou **marcada**, como um trecho de documento: um bloco marcado vira uma área na cor do marcador, com o ícone no canto. Comentários e marcadores no código ficam guardados no projeto, à parte do arquivo, então o código nunca muda; quando as linhas mudam de lugar, eles seguem a primeira linha. **Criar nota daqui** cria uma nota do projeto com as linhas selecionadas (em bloco de código da linguagem, com link de volta para o arquivo e as linhas) e a prende a elas: um 📝 ao lado das linhas abre a nota, e desvincular mantém a nota em Notas. Arquivos de configuração (`.yaml`, `.xml`, `.txt`) continuam como texto editável.
+
 ## Imagens e outros arquivos
 
 **Imagens** abrem num visualizador. O botão ↗ abre um arquivo no programa dele; **⋯ › Abrir com…** deixa escolher qual para Excel, Word e PDF, e lembra a escolha.
 
 ## Abas, grupos e telas divididas
 
+- Quando as abas não cabem, setinhas discretas ‹ › aparecem nas pontas da linha, só do lado em que há abas escondidas, para rolar até elas (a roda do mouse também rola a linha).
 - As abas **reabrem** na mesma ordem quando você volta a um projeto, com o arquivo ativo, o modo de visualização e a posição da rolagem.
 - Cada terminal de IA começa o seu próprio **grupo**, com nome e cor; os arquivos que ele entrega abrem no grupo dele com uma bolinha até você olhar. Botão direito num grupo para renomear, trocar a cor ou fechar os arquivos; botão direito numa aba para movê-la para outro grupo.
 - O botão de **dividir** (canto superior direito) divide a tela em até quatro visões, cada uma com seus grupos e abas — o terminal de um lado e o arquivo que você revisa do outro. Arraste abas entre as visões e os divisores para redimensionar.

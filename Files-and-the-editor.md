@@ -8,7 +8,7 @@
 - **Drop a file on a folder** of the tree to copy it there; **drag a file** of the tree onto another folder to move it.
 - **Right-click** (or the ⋯ menu) for: new file or folder, **rename** (F2), show in the folder, copy the path or a link, **export a copy** (files only: saved where you choose, unchanged), **use in the terminal** (Context and Notes files: the AI reads it as context for what you ask next), and **delete** — to the trash.
 - **Take a commented Markdown file to another Moki:** export a copy and send it; the other person drops it on their window or a folder. The comments, with their authors and dates, travel inside the `.md`. HTML and diagram comments are kept with the project, so they do not go with the copy.
-- The fixed folders (Context, Inbox, Notes, Temporary, Execution files) are emptied, never removed. Files the AI saves show up in the tree as they land.
+- The fixed folders (Context, Inbox, Notes, Temporary, Deliveries) are emptied, never removed. Files the AI saves show up in the tree as they land.
 
 ## Markdown: one editor for reading, writing and commenting
 
@@ -24,7 +24,9 @@ A `.md` file opens in a formatted editor ([TipTap](https://tiptap.dev)): heading
 
 ### Comments
 
-Select text inside one paragraph and a **Comment** button floats next to it. Comments sit beside the text, joined to their words, with a color, replies, edit and delete. They live inside the file itself, invisible to other Markdown viewers, so they travel with it.
+Select text — in one paragraph or across several — and a **Comment** button floats next to it. Comments sit beside the text, joined to their words, with a color, replies, edit and delete. They live inside the file itself, invisible to other Markdown viewers, so they travel with it.
+
+**Markers.** **Right-click on selected text** to mark it — ⭐ Important, 🔍 To review, ➕ To complete or one of your own (**Settings › Markers**) — with no comment box. Its icon sits in the left margin, beside the marked text (click it to change the marker, add a comment or remove it); it is written at the start of the comment's text, `[🔍 To review] …`, so it travels with the comment in every format that takes comments (Markdown, Word, Excel, PDF, HTML and diagrams), Word shows it as written, and the AIs read it: ask "review what I marked 🔍" and they find it. Editing the text keeps the marker. A marked passage becomes an area in the marker's color, with a rounded border and the icon in its corner; a comment can be added to it later. A marker over several paragraphs becomes one area around them. A marker without a comment has no card in the comment column. In a PDF or an HTML page, **Mark an area** lets you drag a rectangle; letting go shows the markers and **Comment…**. In an HTML page the area holds on to the element under it, so it follows the page when the window is resized.
 
 ### Diagrams and drawings
 
@@ -70,12 +72,17 @@ When the source changes, the viewer updates through the existing file watcher. C
 
 Kroki is a separate service, not a JavaScript dependency embedded in Moki. Its official [deployment guide](https://docs.kroki.io/kroki/setup/about-docker-podman/) covers Docker on Windows and Docker or Podman on Linux; some engines use companion containers. Moki does not install or start those services automatically. If a configured server is unavailable, the file's source and the rest of Moki remain accessible.
 
+## Source code
+
+Code files (`.ts`, `.js`, `.py`, `.java`, `.cs`, `.go`, `.css`, `.sql`, `.sh` and many more) open **read-only** with the colors of an IDE and line numbers. Click a line number to select it, then **Open in the IDE** opens VS Code or Cursor on the project at that line, where the code is changed. **Shift+click** another number to select a block of lines; the selection can be **commented on** or **marked**, like a passage of a document: a marked block becomes an area in its marker's color with the icon in its corner. Comments and markers on code are kept in the project, apart from the file, so the code never changes; when lines move, they follow their first line. **Create a note from here** makes a note of the project with the selected lines (fenced in their language, with a link back to the file and lines) and ties it to them: a 📝 pin beside the lines opens it, and untying it keeps the note in Notes. Configuration files (`.yaml`, `.xml`, `.txt`) stay editable text.
+
 ## Images and other files
 
 **Images** open in a viewer. The ↗ button opens a file in its own program; **⋯ › Open with…** lets you choose which one for Excel, Word and PDF, and remembers it.
 
 ## Tabs, groups and split views
 
+- When the tabs do not fit, discreet ‹ › arrows show at the ends of the row, only on the side with hidden tabs, to scroll to them (the mouse wheel scrolls the row too).
 - Tabs **reopen** in their order when you come back to a project, with the active file, the view mode and the scroll position.
 - Every AI terminal starts its own **group**, with a name and a color; the files it delivers open in its group with a dot until you look at them. Right-click a group to rename it, change its color or close its files; right-click a tab to move it to another group.
 - The **split** button (top right) divides the screen into up to four views, each with its own groups and tabs — the terminal on one side and the file you review on the other. Drag tabs between views and the dividers to resize.
