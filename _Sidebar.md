@@ -18,6 +18,7 @@
 - [Runs and deliverables](Runs-and-deliverables)
 - [Settings](Settings)
 - [Routines and notifications](Routines-and-notifications)
+- [Mycroft](Mycroft)
 - [Project links](Project-links)
 
 **Capabilities and workflows**
@@ -74,6 +75,7 @@
 - [Execuções e entregas](Execuções-e-entregas)
 - [Configurações](Configurações)
 - [Rotinas e notificações](Rotinas-e-notificações)
+- [Ensinar o Moki com o Mycroft](Ensinar-o-Moki-com-o-Mycroft)
 - [Links do projeto](Links-do-projeto)
 
 **Capacidades e fluxos**
